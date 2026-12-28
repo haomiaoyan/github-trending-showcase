@@ -98,10 +98,10 @@
     var gallery = $('gallery');
     gallery.className = 'gallery' + (state.view === 'list' ? ' list-view' : '');
     $('emptyState').hidden = list.length > 0;
-    gallery.innerHTML = list.map(function (p) {
+    gallery.innerHTML = list.map(function (p, idx) {
       var img = firstImage(p);
       var checked = state.selected.indexOf(p.id) !== -1;
-      return '<article class="card" data-id="' + esc(p.id) + '">' +
+      return '<article class="card" data-id="' + esc(p.id) + '" style="--i:' + idx + '">' +
         '<div class="card-preview">' + previewHTML(p, img) +
         '<span class="preview-badge">#' + p.rank + ' · ' + esc(p.gain) + '</span></div>' +
         '<div class="card-body">' +
@@ -223,6 +223,13 @@
   function bindEvents() {
     $('searchInput').addEventListener('input', function (e) { state.query = e.target.value; renderCards(); });
     $('imageOnly').addEventListener('change', function (e) { state.imageOnly = e.target.checked; renderCards(); });
+    $('gallery').addEventListener('mousemove', function (e) {
+      var card = e.target.closest ? e.target.closest('.card') : null;
+      if (!card) return;
+      var rect = card.getBoundingClientRect();
+      card.style.setProperty('--mx', (e.clientX - rect.left) + 'px');
+      card.style.setProperty('--my', (e.clientY - rect.top) + 'px');
+    });
     document.querySelectorAll('.view-switch button').forEach(function (b) {
       b.addEventListener('click', function () {
         state.view = b.getAttribute('data-view');

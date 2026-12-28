@@ -2,7 +2,7 @@
 
 把 GitHub Trending 榜单变成**看得懂的项目卡片**：不打开原仓库，就能快速了解每个项目在做什么、能用来干什么、长什么样、怎么上手。
 
-线上预览：`https://haomiaoyan.github.io/github-trending-showcase/`
+线上预览：[https://haomiaoyan.github.io/github-trending-showcase/](https://haomiaoyan.github.io/github-trending-showcase/)
 
 ## 收录内容
 
@@ -34,7 +34,7 @@
 python -m http.server 8765
 ```
 
-打开 `http://127.0.0.1:8765/`。不要直接双击 `index.html`，否则浏览器会阻止 `fetch('data/projects.json')`。
+打开 [http://127.0.0.1:8765/](http://127.0.0.1:8765/)。不要直接双击 `index.html`，否则浏览器会阻止 `fetch('data/projects.json')`。
 
 ## 更新数据
 
