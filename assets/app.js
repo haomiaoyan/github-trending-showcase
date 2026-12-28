@@ -34,13 +34,13 @@
 
   function initTheme() {
     var saved = localStorage.getItem('gt-theme');
-    if (saved) document.documentElement.setAttribute('data-theme', saved);
-    else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
-      document.documentElement.setAttribute('data-theme', 'dark');
-    }
-    $('themeBtn').addEventListener('click', function () {
-      var cur = document.documentElement.getAttribute('data-theme');
-      var next = cur === 'dark' ? 'light' : 'dark';
+    var theme = saved || ((window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) ? 'dark' : 'light');
+    document.documentElement.setAttribute('data-theme', theme);
+    var toggle = $('themeToggle');
+    // 月牙态（未选中）= 深色主题；太阳态（选中）= 浅色主题
+    toggle.checked = theme === 'light';
+    toggle.addEventListener('change', function () {
+      var next = toggle.checked ? 'light' : 'dark';
       document.documentElement.setAttribute('data-theme', next);
       localStorage.setItem('gt-theme', next);
     });
