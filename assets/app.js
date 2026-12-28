@@ -65,7 +65,8 @@
     var names = ['全部'].concat(Object.keys(cats).sort());
     $('categoryFilters').innerHTML = names.map(function (n) {
       return '<button type="button" class="chip' + (n === state.category ? ' active' : '') +
-        '" data-cat="' + esc(n) + '">' + esc(n) + (n === '全部' ? '' : ' ' + cats[n]) + '</button>';
+        '" data-cat="' + esc(n) + '">' + esc(n) +
+        '<span class="chip-cnt">' + (n === '全部' ? total : cats[n]) + '</span></button>';
     }).join('');
     $('categoryFilters').querySelectorAll('.chip').forEach(function (b) {
       b.addEventListener('click', function () {
@@ -75,17 +76,37 @@
     });
   }
 
+  function closePeriodMenu() {
+    $('periodMenu').hidden = true;
+    $('periodTrigger').setAttribute('aria-expanded', 'false');
+  }
+
   function renderPeriodTabs() {
-    var tabs = $('periodTabs');
-    if (!state.snapshots.length) { tabs.hidden = true; return; }
-    tabs.hidden = false;
-    tabs.innerHTML = state.snapshots.map(function (s) {
-      return '<button type="button" class="period-tab' + (s.date === state.date ? ' active' : '') +
-        '" data-date="' + esc(s.date) + '">' + esc(s.date.slice(5)) +
-        '<span class="cnt">' + s.count + '</span></button>';
+    var snaps = state.snapshots;
+    if (!snaps.length) { $('periodSelect').hidden = true; return; }
+    var idx = -1;
+    snaps.forEach(function (s, i) { if (s.date === state.date) idx = i; });
+    var count = state.data.projects.length || (idx >= 0 ? snaps[idx].count : 0);
+    $('periodLabel').innerHTML = esc(state.date || snaps[0].date) +
+      '<span class="badge">' + count + ' 个</span>';
+    $('periodCount').textContent = '共 ' + snaps.length + ' 期可回看';
+    $('prevPeriod').disabled = idx >= snaps.length - 1;
+    $('nextPeriod').disabled = idx <= 0;
+    var menu = $('periodMenu');
+    menu.innerHTML = snaps.map(function (s) {
+      var active = s.date === state.date;
+      return '<button type="button" role="option" aria-selected="' + active +
+        '" class="period-option' + (active ? ' active' : '') +
+        '" data-date="' + esc(s.date) + '">' +
+        '<span class="op-date">' + esc(s.date) + '</span>' +
+        '<span class="op-meta">' + esc(s.top || '') + '</span>' +
+        '<span class="op-count">' + s.count + ' 个</span></button>';
     }).join('');
-    tabs.querySelectorAll('.period-tab').forEach(function (b) {
-      b.addEventListener('click', function () { loadSnapshot(b.getAttribute('data-date')); });
+    menu.querySelectorAll('.period-option').forEach(function (b) {
+      b.addEventListener('click', function () {
+        closePeriodMenu();
+        loadSnapshot(b.getAttribute('data-date'));
+      });
     });
   }
 
@@ -283,7 +304,26 @@
     document.body.style.overflow = '';
   }
 
+  function stepPeriod(dir) {
+    var idx = -1;
+    state.snapshots.forEach(function (s, i) { if (s.date === state.date) idx = i; });
+    var next = idx + dir;
+    if (next >= 0 && next < state.snapshots.length) loadSnapshot(state.snapshots[next].date);
+  }
+
   function bindEvents() {
+    $('periodTrigger').addEventListener('click', function (e) {
+      e.stopPropagation();
+      var menu = $('periodMenu');
+      var open = menu.hidden;
+      menu.hidden = !open;
+      $('periodTrigger').setAttribute('aria-expanded', String(open));
+    });
+    document.addEventListener('click', function (e) {
+      if (!e.target.closest || !e.target.closest('#periodSelect')) closePeriodMenu();
+    });
+    $('prevPeriod').addEventListener('click', function () { stepPeriod(1); });
+    $('nextPeriod').addEventListener('click', function () { stepPeriod(-1); });
     $('searchInput').addEventListener('input', function (e) { state.query = e.target.value; renderCards(); });
     $('imageOnly').addEventListener('change', function (e) { state.imageOnly = e.target.checked; renderCards(); });
     $('gallery').addEventListener('mousemove', function (e) {
@@ -306,7 +346,14 @@
     [$('detailModal'), $('compareModal')].forEach(function (m) {
       m.addEventListener('click', function (e) { if (e.target === m) closeModals(); });
     });
-    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeModals(); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') { closePeriodMenu(); closeModals(); }
+      if (e.key === '/' && document.activeElement !== $('searchInput') &&
+          !/INPUT|TEXTAREA/.test(document.activeElement.tagName)) {
+        e.preventDefault();
+        $('searchInput').focus();
+      }
+    });
     var lastCols = 0, resizeTimer = null;
     window.addEventListener('resize', function () {
       clearTimeout(resizeTimer);
