@@ -32,6 +32,11 @@ jobs:
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
         run: python scripts/fetch_projects.py --live
 
+      - name: Backfill missing README excerpts and images
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/fetch_projects.py --backfill-excerpts
+
       - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"

@@ -8,6 +8,7 @@ Stdlib only. Usage:
     python scripts/fetch_projects.py --date 2026-12-27      # from an Obsidian note
     python scripts/fetch_projects.py --all-vault            # scan all dated notes
     python scripts/fetch_projects.py --backfill             # build historical snapshots from Obsidian notes
+    python scripts/fetch_projects.py --backfill-excerpts    # fill missing README excerpts/images in snapshots
 
 History is stored as immutable per-date JSON files under data/snapshots/, indexed by
 data/index.json. No backend is needed: the Git repository itself is the archive.
@@ -259,6 +260,54 @@ def backfill_from_vault(vault, curated_by_repo):
         write_snapshot(payload)
 
 
+def backfill_excerpts(token=None):
+    """Fetch current README text/images for historical projects that lack them."""
+    if not SNAPSHOT_DIR.exists():
+        return
+    files = sorted(SNAPSHOT_DIR.glob("*.json"))
+    missing = set()
+    for fp in files:
+        try:
+            d = json.loads(fp.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        for p in d.get("projects", []):
+            if not (p.get("readme_excerpt") or "").strip() or not p.get("images"):
+                missing.add(p["repo"])
+    print("Backfilling README excerpts/images for %d unique repos" % len(missing))
+    cache = {}
+    for i, repo in enumerate(sorted(missing), 1):
+        print("[%d/%d] %s" % (i, len(missing), repo))
+        meta = fetch_repo_meta(repo, token)
+        branch = meta.get("default_branch") or "main"
+        readme, branch = fetch_readme(repo, branch, token)
+        cache[repo] = {
+            "excerpt": readme[:1500],
+            "images": extract_images(readme, repo, branch) if readme else [],
+        }
+        time.sleep(0.15)
+    for fp in files:
+        try:
+            d = json.loads(fp.read_text(encoding="utf-8"))
+        except Exception:
+            continue
+        changed = False
+        for p in d.get("projects", []):
+            c = cache.get(p["repo"])
+            if not c:
+                continue
+            if not (p.get("readme_excerpt") or "").strip() and c["excerpt"]:
+                p["readme_excerpt"] = c["excerpt"]
+                changed = True
+            if not p.get("images") and c["images"]:
+                p["images"] = c["images"]
+                changed = True
+        if changed:
+            fp.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
+            print("Updated", fp.name)
+    rebuild_index()
+
+
 def fetch_repo_meta(repo, token=None):
     url = "https://api.github.com/repos/" + repo
     try:
@@ -374,6 +423,8 @@ def main():
     mode.add_argument("--date", help="Single date YYYY-MM-DD from Obsidian vault")
     mode.add_argument("--all-vault", action="store_true", help="Scan all dated notes in Obsidian vault")
     mode.add_argument("--backfill", action="store_true", help="Build historical snapshots from Obsidian notes")
+    mode.add_argument("--backfill-excerpts", action="store_true",
+                      help="Fill missing README excerpts and images in historical snapshots")
     ap.add_argument("--vault", default=DEFAULT_VAULT)
     ap.add_argument("--download-images", action="store_true")
     ap.add_argument("--token", default=os.environ.get("GITHUB_TOKEN"))
@@ -395,6 +446,9 @@ def main():
 
     if args.backfill:
         backfill_from_vault(args.vault, existing)
+        return
+    if args.backfill_excerpts:
+        backfill_excerpts(args.token)
         return
 
     if args.live:
