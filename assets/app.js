@@ -82,15 +82,50 @@
     });
   }
 
+  function fallbackHeight(p) {
+    var h = 0;
+    for (var i = 0; i < p.id.length; i++) h = (h * 31 + p.id.charCodeAt(i)) % 1000;
+    return 180 + (h % 5) * 26;
+  }
+
   function previewHTML(p, img) {
+    var fbStyle = ' style="--fb-h:' + fallbackHeight(p) + 'px' + (img ? ';display:none' : '') + '"';
+    var fb = '<div class="preview-fallback"' + fbStyle + '><div class="glyph">' + esc(p.category.slice(0, 1)) +
+      '</div><div class="cap">' + (img ? '预览图暂时无法加载' : esc(p.category) + ' · 暂无 README 截图') + '</div></div>';
     if (img) {
       return '<img src="' + esc(img) + '" alt="' + esc(p.repo) + ' 效果预览" loading="lazy" referrerpolicy="no-referrer"' +
-        ' onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'flex\'">' +
-        '<div class="preview-fallback" style="display:none"><div class="glyph">' + esc(p.category.slice(0, 1)) +
-        '</div><div class="cap">预览图暂时无法加载，点击查看详情</div></div>';
+        ' onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'flex\'">' + fb;
     }
-    return '<div class="preview-fallback"><div class="glyph">' + esc(p.category.slice(0, 1)) +
-      '</div><div class="cap">' + esc(p.category) + ' · 暂无 README 截图</div></div>';
+    return fb;
+  }
+
+  function columnCount() {
+    if (state.view === 'list') return 1;
+    var w = window.innerWidth;
+    return w >= 1280 ? 4 : (w >= 860 ? 3 : 2);
+  }
+
+  function cardHTML(p, idx) {
+    var img = firstImage(p);
+    var checked = state.selected.indexOf(p.id) !== -1;
+    var owner = (p.repo || '').split('/')[0];
+    return '<article class="card" data-id="' + esc(p.id) + '" style="--i:' + idx + '">' +
+      '<div class="card-preview">' + previewHTML(p, img) +
+        '<span class="preview-badge">#' + p.rank + '</span>' +
+        '<button type="button" class="card-pick' + (checked ? ' on' : '') + '" data-id="' + esc(p.id) +
+        '" title="' + (checked ? '取消对比' : '加入对比') + '" aria-label="加入对比">' + (checked ? '✓' : '+') + '</button>' +
+      '</div>' +
+      '<div class="card-body">' +
+        '<h3 class="card-title"><a href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(p.repo) + ' ↗</a></h3>' +
+        '<p class="card-tagline">' + esc(p.tagline) + '</p>' +
+        '<div class="card-foot">' +
+          '<span class="owner">' + esc(owner) + (p.needs_curation ? ' <span class="pending-tag">待补充</span>' : '') + '</span>' +
+          '<div class="foot-right">' +
+            (p.language ? '<span><span class="lang-dot" style="background:' + langColor(p.language) + '"></span> ' + esc(p.language) + '</span>' : '') +
+            '<span class="gain">★ ' + esc((p.gain || '').replace('+', '')) + '</span>' +
+          '</div>' +
+        '</div>' +
+      '</div></article>';
   }
 
   function renderCards() {
@@ -98,49 +133,34 @@
     var gallery = $('gallery');
     gallery.className = 'gallery' + (state.view === 'list' ? ' list-view' : '');
     $('emptyState').hidden = list.length > 0;
-    gallery.innerHTML = list.map(function (p, idx) {
-      var img = firstImage(p);
-      var checked = state.selected.indexOf(p.id) !== -1;
-      return '<article class="card" data-id="' + esc(p.id) + '" style="--i:' + idx + '">' +
-        '<div class="card-preview">' + previewHTML(p, img) +
-        '<span class="preview-badge">#' + p.rank + ' · ' + esc(p.gain) + '</span></div>' +
-        '<div class="card-body">' +
-          '<div class="card-top">' +
-            '<span class="rank">#' + p.rank + '</span>' +
-            '<div class="meta">' +
-              (p.language ? '<span><span class="lang-dot" style="background:' + langColor(p.language) + '"></span> ' + esc(p.language) + '</span>' : '') +
-              '<span>⭐ ' + esc(p.stars) + '</span><span>' + esc(p.category) + '</span>' +
-              (p.needs_curation ? '<span class="pending-tag">待补充解读</span>' : '') +
-            '</div>' +
-          '</div>' +
-          '<h3 class="card-title"><a href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(p.repo) + ' ↗</a></h3>' +
-          '<p class="card-tagline">' + esc(p.tagline) + '</p>' +
-          '<ul class="card-features">' + (p.features || []).slice(0, 2).map(function (f) {
-            return '<li>' + esc(f) + '</li>';
-          }).join('') + '</ul>' +
-          '<div class="card-foot">' +
-            '<div class="links">' +
-              '<button type="button" class="btn btn-ghost detail-btn" data-id="' + esc(p.id) + '">查看详情</button>' +
-              '<a href="' + esc(p.url) + '" target="_blank" rel="noopener">GitHub</a>' +
-            '</div>' +
-            '<label><input type="checkbox" class="cmp-check" data-id="' + esc(p.id) + '"' + (checked ? ' checked' : '') + '> 对比</label>' +
-          '</div>' +
-        '</div></article>';
+    var cols = columnCount();
+    var buckets = [];
+    for (var c = 0; c < cols; c++) buckets.push([]);
+    list.forEach(function (p, idx) { buckets[idx % cols].push(cardHTML(p, idx)); });
+    gallery.innerHTML = buckets.map(function (b) {
+      return '<div class="masonry-col">' + b.join('') + '</div>';
     }).join('');
 
-    gallery.querySelectorAll('.detail-btn').forEach(function (b) {
-      b.addEventListener('click', function () { openDetail(b.getAttribute('data-id')); });
+    gallery.querySelectorAll('.card').forEach(function (card) {
+      card.addEventListener('click', function (e) {
+        if (e.target.closest('a') || e.target.closest('.card-pick')) return;
+        openDetail(card.getAttribute('data-id'));
+      });
     });
-    gallery.querySelectorAll('.cmp-check').forEach(function (c) {
-      c.addEventListener('click', function (e) { e.stopPropagation(); });
-      c.addEventListener('change', function () {
-        var id = c.getAttribute('data-id');
-        if (c.checked) {
-          if (state.selected.length >= 4) { c.checked = false; return; }
-          state.selected.push(id);
-        } else {
+    gallery.querySelectorAll('.card-pick').forEach(function (b) {
+      b.addEventListener('click', function (e) {
+        e.stopPropagation();
+        var id = b.getAttribute('data-id');
+        if (state.selected.indexOf(id) !== -1) {
           state.selected = state.selected.filter(function (x) { return x !== id; });
+        } else {
+          if (state.selected.length >= 4) return;
+          state.selected.push(id);
         }
+        var checked = state.selected.indexOf(id) !== -1;
+        b.classList.toggle('on', checked);
+        b.textContent = checked ? '✓' : '+';
+        b.title = checked ? '取消对比' : '加入对比';
         updateCompareBtn();
       });
     });
@@ -244,6 +264,15 @@
       m.addEventListener('click', function (e) { if (e.target === m) closeModals(); });
     });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeModals(); });
+    var lastCols = 0, resizeTimer = null;
+    window.addEventListener('resize', function () {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(function () {
+        var c = columnCount();
+        if (c !== lastCols) { lastCols = c; renderCards(); }
+      }, 140);
+    });
+    lastCols = columnCount();
   }
 
   function boot() {
