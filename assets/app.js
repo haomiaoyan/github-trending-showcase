@@ -250,18 +250,25 @@
         ' onerror="this.parentElement.style.display=\'none\'">' +
         (im.caption ? '<figcaption>' + esc(im.caption) + '</figcaption>' : '') + '</figure>';
     }).join('');
+    var excerpt = (p.readme_excerpt || '').trim();
+    var hasExcerpt = excerpt.length > 0;
+    var details = (p.details || '').trim();
+    var showDetails = details && details !== (p.tagline || '').trim() &&
+      !/^[\d,.]+[kKmM]?$/.test(details) && details.indexOf('尚未补充中文结构化解读') === -1;
     $('modalBody').innerHTML =
       '<h2 id="modalTitle">' + esc(p.repo) + '</h2>' +
       '<p class="modal-sub">#' + p.rank + ' · ' + esc(p.gain) + ' · ' + esc(p.language || '—') +
       ' · ⭐ ' + esc(p.stars) + ' · ' + esc(p.category) + '</p>' +
       '<p class="tagline-box">' + esc(p.tagline) + '</p>' +
       (imgs ? '<div class="section"><h3>效果预览</h3><div class="gallery-grid">' + imgs + '</div></div>' : '') +
-      (p.needs_curation ? '<p class="pending-note">该项目由每日自动任务抓取，中文结构化解读待补充。以下为 README 原文摘录。</p>' : '') +
+      (p.needs_curation ? '<p class="pending-note">' +
+        (hasExcerpt ? '该项目由每日自动任务抓取，中文结构化解读待补充。以下为 README 原文摘录。'
+                    : '该项目为历史榜单归档，中文结构化解读与 README 摘录待补充。可点击上方按钮查看项目主页。') +
+        '</p>' : '') +
       (p.features && p.features.length ? '<div class="section"><h3>核心功能</h3>' + ul(p.features) + '</div>' : '') +
       (p.use_cases && p.use_cases.length ? '<div class="section"><h3>适用场景</h3>' + ul(p.use_cases) + '</div>' : '') +
-      '<div class="section"><h3>详细介绍</h3><p>' + esc(p.details) + '</p></div>' +
-      ((!p.features || !p.features.length) && p.readme_excerpt ?
-        '<div class="section"><h3>README 摘录</h3><pre class="readme-excerpt">' + esc(p.readme_excerpt.slice(0, 1200)) + '</pre></div>' : '') +
+      (showDetails ? '<div class="section"><h3>详细介绍</h3><p>' + esc(details) + '</p></div>' : '') +
+      (hasExcerpt ? '<div class="section"><h3>README 摘录</h3><pre class="readme-excerpt">' + esc(excerpt.slice(0, 1200)) + '</pre></div>' : '') +
       (p.highlights && p.highlights.length ? '<div class="section"><h3>主要特点</h3>' + ul(p.highlights) + '</div>' : '') +
       (p.how_to_use && p.how_to_use.length ? '<div class="section"><h3>使用方法</h3>' + ul(p.how_to_use, 'steps') + '</div>' : '') +
       '<div class="modal-links">' +

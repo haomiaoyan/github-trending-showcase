@@ -138,13 +138,26 @@ def parse_note_table(text):
         lang = cell(3)
         if lang in ("—", "-", ""):
             lang = ""
+        # Notes vary: some have a "较上次" delta column, so locate gain/stars/tagline dynamically.
+        tail = [cell(i) for i in range(4, len(cells))]
+        gain, stars, tagline = "", "", ""
+        gi = next((i for i, v in enumerate(tail) if v and re.search(r"[+\-\u2212]\s*[\d,]+", v)), -1)
+        if gi >= 0:
+            gain = tail[gi]
+            rest = tail[gi + 1:]
+            si = next((i for i, v in enumerate(rest) if re.match(r"^[\d,.]+[kKmM]?$", v)), -1)
+            if si >= 0:
+                stars = rest[si]
+                tagline = rest[si + 1] if len(rest) > si + 1 else ""
+            else:
+                tagline = rest[0] if rest else ""
         rows.append({
             "rank": int(m.group(1)),
             "repo": m.group(2),
             "language": lang,
-            "gain": cell(4),
-            "stars": cell(5),
-            "tagline": cell(6),
+            "gain": gain,
+            "stars": stars,
+            "tagline": tagline,
         })
     return rows
 
