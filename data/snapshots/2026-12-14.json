@@ -21,8 +21,30 @@
       "highlights": [],
       "how_to_use": [],
       "details": "+12",
-      "images": [],
-      "needs_curation": true
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/stablyai/orca/main/docs/assets/readme-downloads.svg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/stablyai/orca/main/docs/assets/readme-hero.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/stablyai/orca/main/docs/assets/readme-features/bots.poster.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/stablyai/orca/main/docs/assets/readme-features/chat-or-terminal.poster.jpg",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
+      "readme_excerpt": "<h1 align=\"center\">\n  <a href=\"https://orca.dev\"><img src=\"resources/build/icon.png\" alt=\"Orca\" width=\"64\" valign=\"middle\" /></a> Orca\n</h1>\n\n<p align=\"center\">\n  <a href=\"https://github.com/stablyai/orca\"><img src=\"https://img.shields.io/github/stars/stablyai/orca?style=flat&amp;label=%E2%98%85&amp;color=08C\" alt=\"GitHub stars\" /></a>\n  <a href=\"https://github.com/stablyai/orca/releases\"><img src=\"docs/assets/readme-downloads.svg\" alt=\"Total downloads across all releases\" /></a>\n  <img src=\"https://img.shields.io/badge/license-MIT-08C?style=flat\" alt=\"License: MIT\" />\n  <a href=\"https://discord.gg/fzjDKHxv8Q\"><img src=\"https://img.shields.io/badge/Discord-5865F2?logo=discord&logoColor=white\" alt=\"Join the Orca Discord\" /></a>\n  <a href=\"https://x.com/orca_build\"><img src=\"https://img.shields.io/badge/X-000000?logo=x&logoColor=white\" alt=\"Follow Orca on X\" /></a>\n  <img src=\"https://img.shields.io/badge/macOS%20%7C%20Windows%20%7C%20Linux-4493F8?style=flat-square\" alt=\"Supported platforms: macOS, Windows, and Linux\" />\n</p>\n\n<p align=\"center\">\n  <sub><a href=\"docs/readme/README.zh-CN.md\">中文</a> · <a href=\"docs/readme/README.ja.md\">日本語</a> · <a href=\"docs/readme/README.ko.md\">한국어</a> · <a href=\"docs/readme/README.es.md\">Español</a> · <a href=\"docs/readme/README.fr.md\">Français</a> · <a href=\"docs/readme/README.pt.md\">Português</a> · <a href=\"docs/readme/README.tr.md\">Türkçe</a> · <a href=\"docs/readme/README.ru.md\">Русский</a> · <a href=\"docs/readme/README.uk.md\">Українська</a>"
     },
     {
       "id": "Niko1221__Strata",
@@ -61,8 +83,20 @@
       "highlights": [],
       "how_to_use": [],
       "details": "+475",
-      "images": [],
-      "needs_curation": true
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/magnitudedev/magnitude/main/assets/benchmarks/machines-light.svg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/magnitudedev/magnitude/main/assets/brand/icon-light.svg",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
+      "readme_excerpt": "<p align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/brand/icon-dark.svg\">\n    <source media=\"(prefers-color-scheme: light)\" srcset=\"assets/brand/icon-light.svg\">\n    <img alt=\"Magnitude icon\" src=\"assets/brand/icon-light.svg\" width=\"120\">\n  </picture>\n</p>\n\n<h1 align=\"center\">Magnitude</h1>\n\n<p align=\"center\"><strong>Run powerful open models on the hardware you already own</strong></p>\n\n<p align=\"center\">\n  <a href=\"https://magnitude.dev/download\"><img src=\"https://img.shields.io/badge/-Download-gray?style=flat-square&labelColor=0369a1&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmZmZmIiBzdHJva2Utd2lkdGg9IjIuMjUiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCI%2BPHBhdGggZD0iTTEyIDN2MTIiLz48cGF0aCBkPSJtNyAxMCA1IDUgNS01Ii8%2BPHBhdGggZD0iTTQgMTd2MmEyIDIgMCAwIDAgMiAyaDEyYTIgMiAwIDAgMCAyLTJ2LTIiLz48L3N2Zz4%3D\" alt=\"Download Magnitude\"></a>\n  <a href=\"https://docs.magnitude.dev\"><img src=\"https://img.shields.io/badge/%F0%9F%93%95-Docs-0369a1?style=flat-square&labelColor=0369a1&color=gray\" alt=\"Documentation\"></a>\n  <a href=\"https://discord.gg/EHt48pPWdC\"><img src=\"https://img.shields.io/badge/-Discord-gray?style=flat-square&logo=discord&logoColor=white&labelColor=5865F2\" alt=\"Discord\"></a>\n  <a href=\"https://x.com/usemagnitude\"><img src=\"https://img.shields.io/badge/-Twitter-gray?style=flat-square&logo=x&logoColor=white"
     },
     {
       "id": "hindsightai__hindsight",
@@ -81,8 +115,30 @@
       "highlights": [],
       "how_to_use": [],
       "details": "新进",
-      "images": [],
-      "needs_curation": true
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/hindsightai/hindsight/main/./hindsight-docs/static/img/hindsight-github-banner.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hindsightai/hindsight/main/./hindsight-docs/static/img/hindsight-overview.webp",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hindsightai/hindsight/main/./hindsight-docs/static/img/hindsight-benchmarks.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hindsightai/hindsight/main/./hindsight-docs/static/img/per-user-memory-requirements.png",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
+      "readme_excerpt": "<div align=\"center\">\n\n![Hindsight Banner](./hindsight-docs/static/img/hindsight-github-banner.png)\n\n[Documentation](https://hindsight.ai/oss) • [Integrations](https://hindsight.ai/oss/integrations) • [Cookbook](https://hindsight.ai/oss/cookbook) • [Benchmarks](https://benchmarks.hindsight.ai/) • [Paper](https://arxiv.org/abs/2512.12818) • [Hindsight Cloud](https://ui.hindsight.ai)\n\n[![Release](https://github.com/hindsightai/hindsight/actions/workflows/release.yml/badge.svg)](https://github.com/hindsightai/hindsight/actions/workflows/release.yml)\n[![Version](https://img.shields.io/pypi/v/hindsight-api?logo=python&logoColor=white&label=version&color=blue)](https://pypi.org/project/hindsight-api/)\n[![PyPI Downloads](https://img.shields.io/pypi/dm/hindsight-client?logo=pypi&logoColor=white&label=PyPI&color=blue)](https://pypi.org/project/hindsight-client/)\n[![NPM Downloads](https://img.shields.io/npm/dm/%40vectorize-io%2Fhindsight-client?logo=npm&logoColor=white&label=NPM&color=blue)](https://www.npmjs.com/package/@vectorize-io/hindsight-client)\n[![Slack Community](https://img.shields.io/badge/Slack-Join%20Community-4A154B?logo=slack)](https://hindsight.ai/slack)\n[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)\n<br/>\n<p align=\"center\">\n <a href=\"https://www.star-history.com/hindsightai/hindsight\"><img src=\"https://api.star-history.com/badge?repo=hindsightai/hindsight&type=rank\" alt=\"Star History Rank\" /> <img src=\"https:/"
     },
     {
       "id": "tt-a1i__archify",
@@ -122,7 +178,8 @@
       "how_to_use": [],
       "details": "新进",
       "images": [],
-      "needs_curation": true
+      "needs_curation": true,
+      "readme_excerpt": "# icm-architect\n\nAn agent skill that designs any process, idea, or problem into an **ICM workspace** (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open [Agent Skills](https://agentskills.io) format, so it works in any agent that reads `SKILL.md` (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others) and in any model you hand the folder to.\n\nICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files at the right moment, does the work of a multi-agent framework, and a person can open any folder and see what state the system is in.\n\n- Paper: [Interpretable Context Methodology: Folder Structure as Agent Architecture](https://arxiv.org/abs/2603.16021) (Van Clief & McDermott)\n- Community: [Clief Notes](https://www.skool.com/cliefnotes)\n\n## What it does\n\nTwo modes:\n\n- **Build**: extracts the structure already present in how you describe your work (the stages, the checks, what's stable vs. per-run), picks a form, and scaffolds the smallest workspace that carries it.\n- **Restructure**: audits an existing folder, classifies every file (catalog / contract / factory / product / dead), finds what points at each one, proposes a migration map for approval, then migrates and validates.\n\nEvery ICM is built from three primitives: a **s"
     },
     {
       "id": "langbot-app__LangBot",
@@ -161,8 +218,20 @@
       "highlights": [],
       "how_to_use": [],
       "details": "−851",
-      "images": [],
-      "needs_curation": true
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/VoltAgent/awesome-design-md/main/./assets/design-md-pro.svg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://awesome.re/badge.svg",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
+      "readme_excerpt": "\n<a href=\"https://getdesign.md/design-md-pro\">\n     <img width=\"1500\" alt=\"DESIGN.md Pro\" src=\"./assets/design-md-pro.svg\" />\n</a>\n\n\n<br/>\n<br/>\n\n<div align=\"center\">\n    <strong>Curated collection of DESIGN.md analysis by developer focused websites.</strong>\n    <br />\n    <br />\n\n</div>\n\n<div align=\"center\">\n\n[![Awesome](https://awesome.re/badge.svg)](https://awesome.re)\n![DESIGN.md Count](https://img.shields.io/badge/DESIGN.md%20count-134-10b981?style=classic)\n[![Last Update](https://img.shields.io/github/last-commit/VoltAgent/awesome-design-md?label=Last%20update&style=classic)](https://github.com/VoltAgent/awesome-design-md)\n[![Discord](https://img.shields.io/discord/1361559153780195478.svg?label=&logo=discord&logoColor=ffffff&color=7389D8&labelColor=6A7EC2)](https://s.voltagent.dev/discord)\n[![Official MCP Servers](https://img.shields.io/badge/Official-MCP%20Servers-c2410c?style=classic&logo=github&logoColor=white&labelColor=24292f)](https://github.com/VoltAgent/official-mcp-servers)\n\n<p align=\"center\">\n <a href=\"https://www.star-history.com/voltagent/awesome-design-md\">\n  <picture>\n   <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=VoltAgent/awesome-design-md&type=rank&theme=dark\" />\n   <source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/badge?repo=VoltAgent/awesome-design-md&type=rank\" />\n   <img alt=\"Star History Rank\" src=\"https://api.star-history.com/badge?repo=VoltAgent/awesome-design-md&t"
     },
     {
       "id": "thesysdev__openui",
@@ -181,8 +250,30 @@
       "highlights": [],
       "how_to_use": [],
       "details": "−659",
-      "images": [],
-      "needs_curation": true
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/./assets/demo.gif",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/./assets/banner.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/thesysdev/openui/main/./assets/burn-the-chat-strip.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://github.com/thesysdev/openui/actions/workflows/build-js.yml/badge.svg",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
+      "readme_excerpt": "<div align=\"center\">\n\n<a href=\"https://www.burnthechat.com/?utm_source=github&utm_medium=readme&utm_campaign=burn_the_chat\" target=\"_blank\" rel=\"noopener noreferrer\">\n  <img\n    src=\"./assets/burn-the-chat-strip.png\"\n    alt=\"Burn The Chat. Join the OpenUI Buildathon.\"\n    width=\"100%\"\n  >\n</a>\n\n<a href=\"https://www.openui.com\" target=\"_blank\" rel=\"noopener noreferrer\">\n  <img \n    src=\"./assets/banner.png\" \n    alt=\"OpenUI - The Open Standard for Generative UI\" \n    width=\"100%\" \n    style=\"cursor: pointer;\"\n  >\n</a>\n\n# OpenUI - The Open Standard for Generative UI\n\n<p align=\"center\">\n  <a href=\"https://github.com/thesysdev/openui/actions/workflows/build-js.yml\"><img alt=\"Build\" src=\"https://github.com/thesysdev/openui/actions/workflows/build-js.yml/badge.svg\"></a>\n  <a href=\"./LICENSE\"><img alt=\"License: MIT\" src=\"https://img.shields.io/badge/License-MIT-blue.svg\"></a>\n  <a href=\"https://discord.com/invite/Pbv5PsqUSv\"><img alt=\"Discord\" src=\"https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fdiscord.com%2Fapi%2Fv10%2Finvites%2FPbv5PsqUSv%3Fwith_counts%3Dtrue&query=%24.approximate_presence_count&label=Discord&suffix=%20online&logo=discord&logoColor=white&color=5865F2\"></a>\n</p>\n\n<a href=\"https://trendshift.io/repositories/22357\" target=\"_blank\"><img src=\"https://trendshift.io/api/badge/repositories/22357\" alt=\"thesysdev%2Fopenui | Trendshift\" style=\"width: 250px; height: 55px;\" width=\"250\" height=\"55\"/></a>\n\n</div>\n\nOpenUI is a full-stack, framework-agnostic Generati"
     },
     {
       "id": "BitterSecurity__Decepticon",
@@ -201,8 +292,30 @@
       "highlights": [],
       "how_to_use": [],
       "details": "+140",
-      "images": [],
-      "needs_curation": true
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/web-preview/01-workspace.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/web-preview/02-operation-plan.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/assets/web-preview/03-browser-view.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/benchmark/visualization/score-light.svg?v=contrast-2",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
+      "readme_excerpt": "<a href=\"README.md\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-English-blue?style=for-the-badge&amp;labelColor=30363d\"/>\n    <img src=\"https://img.shields.io/badge/Language-English-blue?style=for-the-badge\" alt=\"English\"/>\n  </picture>\n</a>\n<a href=\"README_KO.md\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-한국어-red?style=for-the-badge&amp;labelColor=30363d\"/>\n    <img src=\"https://img.shields.io/badge/Language-한국어-red?style=for-the-badge\" alt=\"한국어\"/>\n  </picture>\n</a>\n<a href=\"README_TR.md\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-Türkçe-teal?style=for-the-badge&amp;labelColor=30363d\"/>\n    <img src=\"https://img.shields.io/badge/Language-Türkçe-teal?style=for-the-badge\" alt=\"Türkçe\"/>\n  </picture>\n</a>\n<a href=\"https://zdoc.app/de/BitterSecurity/Decepticon\" title=\"Deutsch — external automatic translation\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/badge/Language-Deutsch-B8860B?style=for-the-badge&amp;labelColor=30363d\"/>\n    <img src=\"https://img.shields.io/badge/Language-Deutsch-B8860B?style=for-the-badge\" alt=\"Deutsch\"/>\n  </picture>\n</a>\n<a href=\"https://zdoc.app/es/BitterSecurity/Decepticon\" title=\"Español — external automatic translation\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"https://img.shields.io/"
     },
     {
       "id": "mksglu__context-mode",
@@ -241,8 +354,30 @@
       "highlights": [],
       "how_to_use": [],
       "details": "+35",
-      "images": [],
-      "needs_curation": true
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/basalt-lockup-light.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/docs/img/frontend.webp",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/donate/github.svg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jesdga95/basalt/main/assets/donate/kofi.svg",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
+      "readme_excerpt": "<p align=\"center\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/basalt-lockup-dark.png\"><img src=\"assets/basalt-lockup-light.png\" alt=\"Basalt\" width=\"480\"></picture></p>\n\nBasalt is a local inference engine for large language models: **Qwen3.8-Flash-Next**, **DeepSeek-V4.1-Flash**, **Qwen3.8-27B**, **Qwen4-35B-A3B**, **Qwen3.6-35B-A3B** (opt-in), **Hy4.1-flash**, **Hy4-flash**, **Inkling 2 Mini**, **ERNIE-5.5-Flash**, **Gemma 4**, **GLM-5.3-Flash**, **Mistral 5 Nano** and **Muse Glimmer 1.5**. It runs\non an NVIDIA Blackwell GPU (sm_120) on Linux and Windows x64, and on the integrated Blackwell of the DGX Spark and the RTX Spark\n(Arm64, sm_121), with what does not fit in VRAM\n(the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: [basaltllm.com](https://basaltllm.com).\n\n<p align=\"center\"><img src=\"docs/img/frontend.webp\" alt=\"The Basalt web UI while a reply streams\" width=\"720\"></p>\n\n**Help wanted:** spare Blackwell compute for testing? See [Contributing](CONTRIBUTING.md#other-ways-to-help).\n\nQuestions, help or just hanging out: join the [Discord](https://discord.gg/HMakYWw9G6).\n\n<p align=\"center\">\n  <a href=\"https://github.com/sponsors/jesdga95\"><img src=\"assets/donate/github.svg\" height=\"44\" alt=\"Sponsor on GitHub\"></a>\n  <a href=\"https://ko-fi.com/jesdga\"><img src=\"assets/donate/kofi.svg\" height=\"44\" alt=\"Support on Ko-fi\"></a>\n  <a href=\"https://paypal.me/jesdga"
     },
     {
       "id": "PurpleDoubleD__locally-uncensored",
@@ -261,8 +396,30 @@
       "highlights": [],
       "how_to_use": [],
       "details": "+185",
-      "images": [],
-      "needs_curation": true
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/demo.gif",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/screenshots/chat_generate_dark.webp",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/screenshots/create_gallery_dark.webp",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/PurpleDoubleD/locally-uncensored/master/docs/screenshots/coding_review_dark.webp",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
+      "readme_excerpt": "<div align=\"center\">\n\n<img src=\"logos/LU-monogram-bw.png\" alt=\"Locally Uncensored\" width=\"80\">\n\n# Locally Uncensored\n\n**The all-in-one local AI studio for your desktop. Chat, images, video and a coding agent in one app. Install it, pick a model, go.**\n\nFree and open source. In local mode everything runs on your own machine. No Docker, no terminal, no config files. The platforms are listed under [Download](#download).\n\n[![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)\n[![GitHub stars](https://img.shields.io/github/stars/PurpleDoubleD/locally-uncensored?style=social)](https://github.com/PurpleDoubleD/locally-uncensored/stargazers)\n[![GitHub last commit](https://img.shields.io/github/last-commit/PurpleDoubleD/locally-uncensored)](https://github.com/PurpleDoubleD/locally-uncensored/commits)\n[![OpenSSF Scorecard](https://api.scorecard.dev/projects/github.com/PurpleDoubleD/locally-uncensored/badge)](https://scorecard.dev/viewer/?uri=github.com/PurpleDoubleD/locally-uncensored)\n[![CodeQL](https://github.com/PurpleDoubleD/locally-uncensored/actions/workflows/codeql.yml/badge.svg)](https://github.com/PurpleDoubleD/locally-uncensored/actions/workflows/codeql.yml)\n[![GitHub Discussions](https://img.shields.io/github/discussions/PurpleDoubleD/locally-uncensored)](https://github.com/PurpleDoubleD/locally-uncensored/discussions)\n[![Discord](https://img.shields.io/discord/1496087522042843146?style=flat-square&logo=discord&l"
     },
     {
       "id": "unslothai__unsloth",
@@ -281,8 +438,30 @@
       "highlights": [],
       "how_to_use": [],
       "details": "−241",
-      "images": [],
-      "needs_curation": true
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth-desktop-qwen4.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/66e3d80db9971f10a9757c99_Symbol.svg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/unslothai/unsloth/main/images/made%20with%20unsloth.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
+      "readme_excerpt": "<h1 align=\"center\" style=\"margin:0;\">\n  <a href=\"https://unsloth.ai/docs#gh-light-mode-only\"><img alt=\"Unsloth logo\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20black%20text.png\" height=\"76\" style=\"max-width:100%;\"></a>\n  <a href=\"https://unsloth.ai/docs#gh-dark-mode-only\"><img alt=\"Unsloth logo\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth%20logo%20white%20text.png\" height=\"76\" style=\"max-width:100%;\"></a>\n</h1>\n<h3 align=\"center\" style=\"margin: 0; margin-top: 0;\">\nUnsloth is the first desktop app to run and train models.\n</h3>\n\n<p align=\"center\">\n  <a href=\"#-features\">Features</a> •\n  <a href=\"#-get-started\">Quickstart</a> •\n  <a href=\"#-free-notebooks\">Notebooks</a> •\n  <a href=\"https://unsloth.ai/docs\">Documentation</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://unsloth.ai/docs/desktop\">\n    <img height=\"400\" alt=\"unsloth desktop\" src=\"https://raw.githubusercontent.com/unslothai/unsloth/main/images/unsloth-desktop-qwen4.png\" />\n  </a>\n</p>\n\n## ⚡ Get started\nDownload the native Unsloth Desktop app for your operating system:\n<table>\n  <tr>\n    <td><b>Platform</b></td>\n    <td><b>Link</b></td>\n  </tr>\n  <tr>\n    <td><b>Windows (x64 and ARM64)</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth-Desktop-Windows.exe'>Download</a></td>\n  </tr>\n  <tr>\n    <td><b>macOS</b></td>\n    <td><a href='https://github.com/unslothai/unsloth/releases/latest/download/Unsloth"
     },
     {
       "id": "andrewyng__openworker",
@@ -321,8 +500,20 @@
       "highlights": [],
       "how_to_use": [],
       "details": "+523",
-      "images": [],
-      "needs_curation": true
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/docs/images/tui/overview.webp",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/koala73/worldmonitor/main/docs/images/worldmonitor-7-mar-2026.jpg",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
+      "readme_excerpt": "# World Monitor\n\n[简体中文](README.zh-CN.md) | [日本語](README.ja-JP.md) | [Русский](README.ru.md)\n\n**Real-time global intelligence dashboard** — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface.\nCurated news & OSINT feeds from attributed global providers, live conflict, maritime, aviation, market, cyber, and climate layers — one live map.\n\n**[▶ Open the free dashboard](https://www.worldmonitor.app/dashboard?utm_source=github&utm_medium=readme&utm_campaign=readme_funnel&utm_content=hero_free)**\n— no signup, no trial clock. &nbsp;·&nbsp;\n**[World Monitor Pro](https://www.worldmonitor.app/pro?utm_source=github&utm_medium=readme&utm_campaign=readme_funnel&utm_content=hero_pro#pricing)**\n— AI analyst, scheduled digests & alerts, higher MCP limits, from $39.99/mo.\n&nbsp;·&nbsp; Prefer your own infrastructure? [Self-host it](#quick-start) — AGPL-3.0, $0.\n\n[![GitHub stars](https://img.shields.io/github/stars/koala73/worldmonitor?style=social)](https://github.com/koala73/worldmonitor/stargazers)\n[![License: AGPL v3](https://img.shields.io/badge/License-AGPL%20v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)\n[![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)\n[![Last commit](https://img.shields.io/github/last-commit/koala73/worldmonitor)](https://github.com/koala73/worldmonitor/commits/main)\n[![Latest release](https://img.sh"
     },
     {
       "id": "Infisical__infisical",
@@ -341,8 +532,20 @@
       "highlights": [],
       "how_to_use": [],
       "details": "−519",
-      "images": [],
-      "needs_curation": true
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/Infisical/infisical/main/img/infisical_github_repo4.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Infisical/infisical/main/img/logoname-black.svg",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
+      "readme_excerpt": "<h1 align=\"center\">\n  <picture>\n    <source media=\"(prefers-color-scheme: dark)\" srcset=\"/img/logoname-white.svg\">\n    <img width=\"300\" src=\"/img/logoname-black.svg\" alt=\"infisical\">\n  </picture>\n</h1>\n<p align=\"center\">\n  <p align=\"center\"><b>The open-source security infrastructure platform</b>: Manage secrets, certificates, keys, privileged access, and AI agent access in one platform.</p>\n</p>\n\n<h4 align=\"center\">\n  <a href=\"https://community.infisical.com/\">Community</a> |\n  <a href=\"https://infisical.com/\">Infisical Cloud</a> |\n  <a href=\"https://infisical.com/docs/self-hosting/overview\">Self-Hosting</a> |\n  <a href=\"https://infisical.com/docs/documentation/getting-started/introduction\">Docs</a> |\n  <a href=\"https://www.infisical.com\">Website</a> |\n  <a href=\"https://x.com/infisical\">X</a> |\n  <a href=\"https://infisical.com/careers\">Hiring (Remote/SF)</a>\n</h4>\n\n<h4 align=\"center\">\n  <a href=\"https://github.com/Infisical/infisical/blob/main/LICENSE\">\n    <img src=\"https://img.shields.io/badge/license-MIT-blue.svg\" alt=\"Infisical is released under the MIT license.\" />\n  </a>\n  <a href=\"https://github.com/Infisical/infisical/releases\">\n    <img src=\"https://img.shields.io/github/v/release/Infisical/infisical?label=Release&color=brightgreen\" alt=\"Latest Infisical release\" />\n  </a>\n  <a href=\"https://cloudsmith.io/~infisical/repos/\">\n    <img src=\"https://img.shields.io/badge/Downloads-6.95M-orange\" alt=\"Cloudsmith downloads\" />\n  </a>\n  <a href=\"https://community.infisical."
     },
     {
       "id": "jackwener__OpenCLI",
@@ -361,8 +564,30 @@
       "highlights": [],
       "how_to_use": [],
       "details": "新进",
-      "images": [],
-      "needs_curation": true
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/jackwener/OpenCLI/main/assets/thordata.svg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jackwener/OpenCLI/main/assets/ipcrazy.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jackwener/OpenCLI/main/assets/crazyrouter.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jackwener/OpenCLI/main/assets/niuproxy-logo-light.png",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
+      "readme_excerpt": "# OpenCLI\n\n> **Convert any website into a CLI & run Browser Use on your logged-in Chrome.**\n> Turn websites and browser sessions into deterministic interfaces for humans and AI agents.\n> Or run Browser Use against any page — navigate, fill forms, click, extract, automate.\n\n[![GitHub Stars](https://img.shields.io/github/stars/jackwener/OpenCLI?style=flat-square&logo=github)](https://github.com/jackwener/OpenCLI)\n[![中文文档](https://img.shields.io/badge/docs-%E4%B8%AD%E6%96%87-0F766E?style=flat-square)](./README.zh-CN.md)\n[![npm](https://img.shields.io/npm/v/@jackwener/opencli?style=flat-square)](https://www.npmjs.com/package/@jackwener/opencli)\n[![Chrome Web Store](https://img.shields.io/badge/Chrome_Web_Store-Install_extension-4285F4?style=flat-square&logo=googlechrome&logoColor=white)](https://chromewebstore.google.com/detail/opencli/ildkmabpimmkaediidaifkhjpohdnifk)\n[![Node.js Version](https://img.shields.io/node/v/@jackwener/opencli?style=flat-square)](https://nodejs.org)\n[![License](https://img.shields.io/npm/l/@jackwener/opencli?style=flat-square)](./LICENSE)\n\n<table>\n  <tr>\n    <td width=\"252\" valign=\"middle\">\n      <a href=\"https://niuproxy.com/?utm_source=OpenCLI&amp;utm_medium=OpenCLI&amp;ref=OpenCLI\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/niuproxy-logo-dark.png\"><source media=\"(prefers-color-scheme: light)\" srcset=\"assets/niuproxy-logo-light.png\"><img src=\"assets/niuproxy-logo-light.png\" width=\"240\" height=\"80\" alt=\"NiuProxy\"></picture></a"
     },
     {
       "id": "jundot__omlx",

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-28",
-  "source_date": "2026-12-27",
+  "generated_at": "2026-12-28 07:05",
+  "source_date": "2026-12-28",
   "source_period": "weekly",
   "source_metric": "本周真实新增 star",
   "projects": [
@@ -10,11 +10,12 @@
       "url": "https://github.com/Ray-lea/Argus",
       "readme_url": "https://github.com/Ray-lea/Argus/blob/main/README.md",
       "rank": 1,
-      "gain": "+11,333",
-      "source_date": "2026-12-27",
+      "gain": "+11,111",
+      "source_date": "2026-12-28",
       "language": "Rust",
-      "stars": "38.8k",
-      "category": "系统工具",
+      "stars": "40.5k",
+      "forks": 1311,
+      "readme_excerpt": "<div align=\"center\">\n\n<img src=\"resources/logo.svg\" width=\"112\" height=\"112\" alt=\"Argus 标志\">\n\n# Argus\n\n**快速、现代、信息丰富的 Windows 任务管理器**\n\n<!-- languages:start · node scripts/lang-bar.mjs -->\n<p align=\"center\">\n  <a href=\"#argus\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/languages/zh-CN-active-dark.svg\"><img src=\"docs/images/languages/zh-CN-active-light.svg\" alt=\"简体中文\" height=\"32\"></picture></a>\n  <a href=\"readme/README.zh-TW.md\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/languages/zh-TW-inactive-dark.svg\"><img src=\"docs/images/languages/zh-TW-inactive-light.svg\" alt=\"繁體中文\" height=\"32\"></picture></a>\n  <a href=\"readme/README.en.md\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/languages/en-inactive-dark.svg\"><img src=\"docs/images/languages/en-inactive-light.svg\" alt=\"English\" height=\"32\"></picture></a>\n  <a href=\"readme/README.es.md\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/languages/es-inactive-dark.svg\"><img src=\"docs/images/languages/es-inactive-light.svg\" alt=\"Español\" height=\"32\"></picture></a>\n  <a href=\"readme/README.de.md\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/languages/de-inactive-dark.svg\"><img src=\"docs/images/languages/de-inactive-light.svg\" alt=\"Deutsch\" height=\"32\"></picture></a>\n  <a href=\"readme/README.ja.md\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/languages/ja-inactive-dark",
       "tagline": "Rust + GPUI 重写的现代 Windows 任务管理器，操作快一个数量级，还能回看 30 天资源历史。",
       "features": [
         "页面切换与排序 28–52 ms，冷启动 739 ms（系统任务管理器分别为 127–871 ms 与 2970 ms）",
@@ -38,10 +39,21 @@
         "在设置中可开启替代系统任务管理器，以及内核传感器以读取 CPU 温度"
       ],
       "details": "Argus 是本周榜的常驻冠军。它不只是把系统任务管理器做得更好看，而是补上了 Windows 自带工具缺失的三类能力：长周期历史（30 天 vs 60 秒）、硬件读数（温度/功耗/SMART）和系统排查（文件占用/端口连接/资源泄漏）。README 中给出了与系统任务管理器的逐项中位耗时对比，空闲电脑上差距约 4–10 倍，繁忙时系统任务管理器排序要等 2.5 秒而 Argus 仍在 100 ms 内。基于 Rust 与 GPUI Kit 构建，内存占用以自身分配计约 33–40 MiB，但 0.9.1 版本在部分显卡驱动环境下会额外产生 150–250 MiB 的图形栈缓存，若在意可在「设置 → 动画」关闭硬件加速。",
+      "category": "系统工具",
       "images": [
-        {"url": "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/screenshot-dark.png", "alt": "Argus 深色界面", "caption": "进程页与顶部 CPU/内存/磁盘/网络/GPU 实时曲线"},
-        {"url": "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/screenshot-light.png", "alt": "Argus 浅色界面", "caption": "浅色主题下的进程列表"}
-      ]
+        {
+          "url": "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/screenshot-dark.png",
+          "alt": "Argus 深色界面",
+          "caption": "进程页与顶部 CPU/内存/磁盘/网络/GPU 实时曲线"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/screenshot-light.png",
+          "alt": "Argus 浅色界面",
+          "caption": "浅色主题下的进程列表"
+        }
+      ],
+      "needs_curation": false,
+      "branch": "main"
     },
     {
       "id": "Leonxlnx__cinetic",
@@ -49,11 +61,12 @@
       "url": "https://github.com/Leonxlnx/cinetic",
       "readme_url": "https://github.com/Leonxlnx/cinetic/blob/main/README.md",
       "rank": 2,
-      "gain": "+8,807",
-      "source_date": "2026-12-27",
+      "gain": "+8,024",
+      "source_date": "2026-12-28",
       "language": "TypeScript",
-      "stars": "13.8k",
-      "category": "创意与动效",
+      "stars": "14.7k",
+      "forks": 931,
+      "readme_excerpt": "<h1 align=\"center\">\n  <a href=\"https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3.1-launch.mp4\">\n    <img src=\"https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3.1-launch.gif\" alt=\"Cinetic 3.1. A butterfly flies out of the word video and the letters follow the cursor.\" width=\"752\">\n  </a>\n</h1>\n\n<p align=\"center\">\n  <a href=\"https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3.1-launch.mp4\"><b>Watch with sound</b></a> · 40 seconds · 1080p60 ·\n  <a href=\"https://github.com/Leonxlnx/cinetic/blob/media/cinetic-v3.1-launch.en.vtt\">Captions</a> ·\n  <a href=\"https://github.com/Leonxlnx/cinetic/blob/media/cinetic-v3.1-launch.credits.md\">Credits</a> ·\n  <a href=\"https://github.com/Leonxlnx/cinetic/releases/download/v3.1.0/Cinetic-3.1-Source.zip\">Film source</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/sponsors/Leonxlnx\"><img src=\".github/sponsor.svg\" alt=\"Sponsor Leon Lin on GitHub\"></a>\n</p>\n\n**Cinetic Studio** is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film **and the code to change it**.\n\n**New in 3.1** · Put a moving shot inside a word, bend type along a path and [time each word to your voice](skills/cinetic-studio/assets/phrasing.html). The [motion design guide](skills/cinetic-studio/references/motion-design.md) shows how ",
       "tagline": "给编码 Agent 的动效设计技能：一句 brief 生成带音乐、配音和可编辑源码的发布短片。",
       "features": [
         "Cinetic Studio 帮 Agent 写脚本、做动画、卡音乐并检查导出",
@@ -77,62 +90,34 @@
         "给 Agent 一句 brief（如「做一个 20 秒功能片，含音乐与可编辑源码」）即可"
       ],
       "details": "Cinetic 把「用代码做电影级动效」封装成 Agent 可执行的技能包。与只输出视频的生成工具不同，它的核心卖点是成片 + 可编辑源码：你可以改一个词、换一个配色、重渲染单帧，甚至复用官方的 10 章节发布片源码。本地渲染依赖 Python 3.10+ 与 FFmpeg（libx264/ffprobe），并可用 numpy、scipy、skia-python 等做绘图、音频与审片。项目还附带可直接打开的交互式研究页（studies.html、phrasing.html），不装环境也能先在浏览器里体验动效与卡点。",
+      "category": "创意与动效",
       "images": [
-        {"url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3.1-launch.gif", "alt": "Cinetic 3.1 发布短片演示", "caption": "40 秒 1080p60 发布片预览：文字与动画跟随光标流动"},
-        {"url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif", "alt": "Cinetic v3 发布片预览", "caption": "初代 v3 发布片预览"}
-      ]
-    },
-    {
-      "id": "google__GNM",
-      "repo": "google/GNM",
-      "url": "https://github.com/google/GNM",
-      "readme_url": "https://github.com/google/GNM/blob/main/README.md",
-      "rank": 3,
-      "gain": "+7,764",
-      "source_date": "2026-12-27",
-      "language": "Python",
-      "stars": "10.2k",
-      "category": "3D 与视觉",
-      "tagline": "Google 开源的参数化 3D 人体模型与感知栈，从高精度头部到全身统一模型。",
-      "features": [
-        "GNM Shape：GNM Head 高保真统计头部模型（皮肤、眼球、牙齿、舌头可控）与 GNM Body 全身预览",
-        "GNM Head Prediction：把单张 RGB 图或单目视频拟合为带表情的 3D 头部网格",
-        "支持 NumPy / JAX / PyTorch / TensorFlow 多框架后端",
-        "Apache 2.0 许可，商用与非商用皆可用"
+        {
+          "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3.1-launch.gif",
+          "alt": "Cinetic 3.1 发布短片演示",
+          "caption": "40 秒 1080p60 发布片预览：文字与动画跟随光标流动"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif",
+          "alt": "Cinetic v3 发布片预览",
+          "caption": "初代 v3 发布片预览"
+        }
       ],
-      "use_cases": [
-        "计算机视觉与图形学中的人脸/人体几何重建",
-        "虚拟形象、数字人、OpenXR 角色驱动",
-        "生成式 AI 中的人体先验与形态参数采样"
-      ],
-      "highlights": [
-        "GNM 发音同 genome，定位为最准确完整的 3D 参数化人体模型生态",
-        "2026-12-21 刚发布全身模型预览，12-17 发布首个感知栈组件",
-        "配套技术报告（arXiv:2607.23687）与项目主页"
-      ],
-      "how_to_use": [
-        "准备 Python 3.12+ 干净环境（mamba create -n gnm python=3.12）",
-        "按平台装 LLVM 与 ffmpeg（Windows 需 conda-forge 的 libllvm-c19）",
-        "git clone 后 pip install -e \".[all]\"，再按 GNM Shape / Prediction 子文档运行示例"
-      ],
-      "details": "GNM（Generative aNthropometric Model）是 Google 发布的 3D 形态测量模型家族，目标是成为计算机视觉、图形学和生成式 AI 中人体几何与外观的基础表示。当前开源两部分：GNM Shape 提供可控的统计 3D 头模与全身预览（含解耦的骨骼与软组织身份、面部表情、关节姿态），GNM Head Prediction 提供从无约束图像和单目视频到 3D 网格的推理与优化套件，可直接输出 OpenXR 角色。模型支持四大数值框架，采用宽松的 Apache 2.0 许可。",
-      "images": [
-        {"url": "https://raw.githubusercontent.com/google/GNM/main/gnm/shape/assets/readme/gnm_head_teaser.gif", "alt": "GNM Head 演示", "caption": "高保真参数化头部模型与可控表情"},
-        {"url": "https://raw.githubusercontent.com/google/GNM/main/gnm/shape/assets/readme/gnm_body_demo.gif", "alt": "GNM Body 演示", "caption": "全身、头部与手部的统一 3D 模型预览"},
-        {"url": "https://raw.githubusercontent.com/google/GNM/main/gnm/prediction/assets/teaser.png", "alt": "GNM Prediction 流程", "caption": "输入视频 → 2D 关键点 → 拟合 3D 头部 → OpenXR 角色"}
-      ]
+      "needs_curation": false,
+      "branch": "main"
     },
     {
       "id": "kalil0321__reverse-api-engineer",
       "repo": "kalil0321/reverse-api-engineer",
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "readme_url": "https://github.com/kalil0321/reverse-api-engineer/blob/main/README.md",
-      "rank": 4,
-      "gain": "+6,164",
-      "source_date": "2026-12-27",
+      "rank": 3,
+      "gain": "+7,331",
+      "source_date": "2026-12-28",
       "language": "Python",
-      "stars": "13.0k",
-      "category": "开发工具",
+      "stars": "14.2k",
+      "forks": 1321,
+      "readme_excerpt": "<p align=\"center\"><a href=\"https://reverseapi.dev\"><img src=\"https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/reverse-api-banner.png\" width=\"100%\" alt=\"Turn websites into APIs\"></a></p>\n\n<p align=\"center\">English · <a href=\"https://github.com/kalil0321/reverse-api-engineer/blob/main/README.zh.md\">简体中文</a> · <a href=\"https://github.com/kalil0321/reverse-api-engineer/blob/main/README.tr.md\">Türkçe</a></p>\n\n<p align=\"center\">Say what you want from a website that has no API. Browse it yourself, or let an agent do it.<br>rae reads the requests behind the pages, writes a client in your language and checks that it works.</p>\n\n```bash\nuv tool install reverse-api-engineer\nreverse-api-engineer\n```\n\n<p align=\"center\">Runs on your machine, with the agents you already use: Claude Code, Codex, Cursor, OpenCode, Copilot and others.</p>\n\n<p align=\"center\"><b><a href=\"https://reverseapi.dev/docs/quick-start/\">Quick start</a></b> · <a href=\"https://reverseapi.dev/docs/\">Docs</a> · <a href=\"https://github.com/kalil0321/reverse-api-engineer/blob/main/CHANGELOG.md\">Changelog</a> · <a href=\"https://github.com/kalil0321/reverse-api-engineer/blob/main/CONTRIBUTING.md\">Contributing</a> · <a href=\"https://github.com/kalil0321/reverse-api-engineer/blob/main/LICENSE\">MIT license</a></p>\n\nrae [hides recognized credentials](https://reverseapi.dev/docs/configuration/agent/#hidden-credentials) from the model by default.\nUse [`purge`](https://reverseapi.dev/docs/configuration/outp",
       "tagline": "把没有 API 的网站逆向成类型化 API 客户端，可以自己浏览，也可以交给 Agent 自动完成。",
       "features": [
         "读取网页背后的真实请求，生成目标语言的类型化客户端并验证可用",
@@ -156,22 +141,175 @@
         "说明想从哪个网站获取什么数据，自己浏览或让 Agent 代劳"
       ],
       "details": "reverse-api-engineer（rae）解决的是「这个网站没有 API，但我想像有 API 一样用它」的问题。它观察页面背后的网络请求，理解认证与参数结构，生成你所选语言的类型化客户端，并实际执行校验。它既支持人工浏览录制，也能作为 Agent 工具嵌入 Claude Code / Codex / Cursor 等编码环境，由 Agent 自主探索目标站点。安全设计上默认对模型隐藏已识别凭证，并可用 purge 清理本地录制和对话记录。",
+      "category": "开发工具",
       "images": [
-        {"url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/reverse-api-banner.png", "alt": "rae 项目横幅", "caption": "Turn websites into APIs"},
-        {"url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/rae-agent-steam.gif", "alt": "把 Steam 图表页转为 API 客户端", "caption": "rae 自动将 Steam 图表页逆向为可用的 API 客户端"}
-      ]
+        {
+          "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/reverse-api-banner.png",
+          "alt": "rae 项目横幅",
+          "caption": "Turn websites into APIs"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/rae-agent-steam.gif",
+          "alt": "把 Steam 图表页转为 API 客户端",
+          "caption": "rae 自动将 Steam 图表页逆向为可用的 API 客户端"
+        }
+      ],
+      "needs_curation": false,
+      "branch": "main"
+    },
+    {
+      "id": "google__GNM",
+      "repo": "google/GNM",
+      "url": "https://github.com/google/GNM",
+      "readme_url": "https://github.com/google/GNM/blob/main/README.md",
+      "rank": 4,
+      "gain": "+6,797",
+      "source_date": "2026-12-28",
+      "language": "Python",
+      "stars": "10.8k",
+      "forks": 994,
+      "readme_excerpt": "<h1 align=\"center\">GNM: Generative aNthropometric Model and Ecosystem</h1>\n\n<h3 align=\"center\">\n  [ <a href=\"https://google.github.io/GNM/\">🌐 Project Webpage</a> ]\n</h3>\n\n![GNM Teaser Image](assets/readme/gnm_logo.png)\n\nWelcome to the **GNM Ecosystem** repository. GNM - pronounced as genome\n(/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most\naccurate and complete 3D parametric human model.\n\n3D Morphable Models (3DMMs) are widely used across computer vision, computer\ngraphics, and generative AI for representing human geometry and appearance. GNM\nintroduces a state-of-the-art family of parametric statistical human models and\nits associated perception stack.\n\nOur roadmap includes releasing a comprehensive suite of statistical models\ncomplemented by perception and analysis technology. Our open-source release\ncurrently includes **GNM Shape** (**GNM Head**, our high-fidelity statistical 3D\nmodel of the human head, and a preview of **GNM Body**, our unified 3D model of\nthe full human body, head, and hands) and **GNM Head Prediction**, our monocular\ninference and fitting suite.\n\nThe ecosystem is released under the Apache 2.0 permissive license suitable for\nboth non-commercial and commercial applications.\n\n## News\n\n  - [2026-12-21]: 🧍🏃🧘 We are proud to release a preview of the human body model! Check it out on our [webpage](https://google.github.io/GNM/body/index.html) and start building now with the [GNM Body guide](gnm/shape/README_BODY.md)!\n  - [2026-12-17]: ❄️",
+      "tagline": "Google 开源的参数化 3D 人体模型与感知栈，从高精度头部到全身统一模型。",
+      "features": [
+        "GNM Shape：GNM Head 高保真统计头部模型（皮肤、眼球、牙齿、舌头可控）与 GNM Body 全身预览",
+        "GNM Head Prediction：把单张 RGB 图或单目视频拟合为带表情的 3D 头部网格",
+        "支持 NumPy / JAX / PyTorch / TensorFlow 多框架后端",
+        "Apache 2.0 许可，商用与非商用皆可用"
+      ],
+      "use_cases": [
+        "计算机视觉与图形学中的人脸/人体几何重建",
+        "虚拟形象、数字人、OpenXR 角色驱动",
+        "生成式 AI 中的人体先验与形态参数采样"
+      ],
+      "highlights": [
+        "GNM 发音同 genome，定位为最准确完整的 3D 参数化人体模型生态",
+        "2026-12-21 刚发布全身模型预览，12-17 发布首个感知栈组件",
+        "配套技术报告（arXiv:2607.23687）与项目主页"
+      ],
+      "how_to_use": [
+        "准备 Python 3.12+ 干净环境（mamba create -n gnm python=3.12）",
+        "按平台装 LLVM 与 ffmpeg（Windows 需 conda-forge 的 libllvm-c19）",
+        "git clone 后 pip install -e \".[all]\"，再按 GNM Shape / Prediction 子文档运行示例"
+      ],
+      "details": "GNM（Generative aNthropometric Model）是 Google 发布的 3D 形态测量模型家族，目标是成为计算机视觉、图形学和生成式 AI 中人体几何与外观的基础表示。当前开源两部分：GNM Shape 提供可控的统计 3D 头模与全身预览（含解耦的骨骼与软组织身份、面部表情、关节姿态），GNM Head Prediction 提供从无约束图像和单目视频到 3D 网格的推理与优化套件，可直接输出 OpenXR 角色。模型支持四大数值框架，采用宽松的 Apache 2.0 许可。",
+      "category": "3D 与视觉",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/google/GNM/main/gnm/shape/assets/readme/gnm_head_teaser.gif",
+          "alt": "GNM Head 演示",
+          "caption": "高保真参数化头部模型与可控表情"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/google/GNM/main/gnm/shape/assets/readme/gnm_body_demo.gif",
+          "alt": "GNM Body 演示",
+          "caption": "全身、头部与手部的统一 3D 模型预览"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/google/GNM/main/gnm/prediction/assets/teaser.png",
+          "alt": "GNM Prediction 流程",
+          "caption": "输入视频 → 2D 关键点 → 拟合 3D 头部 → OpenXR 角色"
+        }
+      ],
+      "needs_curation": false,
+      "branch": "main"
+    },
+    {
+      "id": "Thysrael__Horizon",
+      "repo": "Thysrael/Horizon",
+      "url": "https://github.com/Thysrael/Horizon",
+      "readme_url": "https://github.com/Thysrael/Horizon/blob/main/README.md",
+      "rank": 5,
+      "gain": "+4,365",
+      "source_date": "2026-12-28",
+      "language": "Python",
+      "stars": "21.7k",
+      "forks": 2888,
+      "readme_excerpt": "",
+      "tagline": "自建 AI 新闻雷达：聚合多源信息、按你的口味打分去重，生成中英双语每日简报。",
+      "features": [
+        "聚合 RSS、Hacker News、Reddit、Telegram、X、GitHub Trending、财经新闻等",
+        "Processing Profiles：自定义 0–10 评分标准、输出结构与去重规则",
+        "结合历史简报、网络背景与社区讨论补充上下文",
+        "多通道分发：Markdown 归档、GitHub Pages 日报站、邮件、飞书/钉钉/Slack、微信"
+      ],
+      "use_cases": [
+        "每天自动获得一份按个人关注点裁剪的技术/财经简报",
+        "把多个信息源合并去重，避免被单一话题刷屏",
+        "把简报同步到微信、飞书或邮箱，在常用工具里阅读"
+      ],
+      "highlights": [
+        "内置 tech-news / tech-blog / finance-news / ai-creator 等预设 profile",
+        "自定义 profile 只需复制文件夹改 Markdown，无需改 Python",
+        "支持 Agent Skill 安装（npx skills add Thysrael/Horizon --skill horizon -g）"
+      ],
+      "how_to_use": [
+        "git clone 后 uv sync（需 Python 3.11.5+）",
+        "uv run horizon-wizard 交互式配置兴趣与信息源",
+        "uv run horizon 生成简报；或用 npx skills add 让 AI 助手代配"
+      ],
+      "details": "Horizon 把「信息过载」当成一个可工程化的问题：先汇聚你关注的各类信源，再用可编辑的 Processing Profile 对每条内容按自定义标准打分、去重，最后按不同内容类型生成不同结构的摘要（突发新闻讲「为什么重要」，工程博客讲「能用什么」）。支持中英等多语言、配额控制防止单话题挤占篇幅，并可发布成 GitHub Pages 日报站或推送到邮箱、微信、飞书等。v2.1 新增 Bluesky、GitHub Trending 与企业微信推送。",
+      "category": "效率工具",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/overview_en.png",
+          "alt": "Horizon 每日简报总览",
+          "caption": "按评分排序的每日简报"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/one_news_en.png",
+          "alt": "单条新闻详情",
+          "caption": "上下文、摘要与社区讨论"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/feishu_en.png",
+          "alt": "飞书推送效果",
+          "caption": "飞书通知卡片"
+        }
+      ],
+      "needs_curation": false,
+      "branch": "main"
+    },
+    {
+      "id": "openhackai__OpenHack",
+      "repo": "openhackai/OpenHack",
+      "url": "https://github.com/openhackai/OpenHack",
+      "readme_url": "https://github.com/openhackai/OpenHack/blob/main/README.md",
+      "rank": 6,
+      "gain": "+3,707",
+      "source_date": "2026-12-28",
+      "language": "TypeScript",
+      "stars": "6.3k",
+      "forks": 949,
+      "readme_excerpt": "# OpenHack\n\n<p align=\"center\">\n <a href=\"https://www.star-history.com/openhackai/openhack\">\n  <picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=rank&theme=dark\" /><source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=rank\" /><img alt=\"Star History Rank\" src=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=rank\" /></picture> <picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=trending&theme=dark\" /><source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=trending\" /><img alt=\"GitHub Trending Repository of the Day\" src=\"https://api.star-history.com/badge?repo=openhackai/OpenHack&type=trending\" /></picture>\n </a>\n</p>\n\nOpenHack is a local AI security scanner. Connect your AI provider, pick a project or a target, and review findings in a browser dashboard or your terminal.\n\n![OpenHack v2 demo showing onboarding, scanning, and reviewing findings](docs/assets/openhack-v2-demo.gif)\n\n- **Source scans** map your codebase, review it in focused passes, challenge each candidate finding, and judge the evidence. Confirmed findings come with a proof of concept to run yourself.\n- **[Pentests](#pentests)** test a running web app you are authorized to test from a Docker sandbox, reproduce each finding w",
+      "tagline": "The #1 Open Source Pentest Harness",
+      "category": "未分类",
+      "features": [],
+      "use_cases": [],
+      "highlights": [],
+      "how_to_use": [],
+      "details": "The #1 Open Source Pentest Harness",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/openhackai/OpenHack/main/docs/assets/openhack-v2-demo.gif",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
+      "branch": "main"
     },
     {
       "id": "fastrepl__anarlog",
       "repo": "fastrepl/anarlog",
       "url": "https://github.com/fastrepl/anarlog",
       "readme_url": "https://github.com/fastrepl/anarlog/blob/main/README.md",
-      "rank": 5,
-      "gain": "+3,827",
-      "source_date": "2026-12-27",
+      "rank": 7,
+      "gain": "+3,474",
+      "source_date": "2026-12-28",
       "language": "Rust",
-      "stars": "14.7k",
-      "category": "效率工具",
+      "stars": "15.0k",
+      "forks": 1101,
+      "readme_excerpt": "<div align=\"center\">\n\n<img width=\"110\" src=\"apps/desktop/packaging/icons/stable/128x128@2x.png\" alt=\"anarlog icon\" />\n\n<h1>anarlog</h1>\n\n<p><b>The local-first, open-source AI notepad for meetings.</b></p>\n\n<p>\n    <a href=\"https://anarlog.so\">Website</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://anarlog.so/download\">Download</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://docs.anarlog.so\">Docs</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://anarlog.so/eu\">EU &amp; GDPR</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://anarlog.so/security\">Security</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://anarlog.so/discord\">Discord</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://www.reddit.com/r/anarlog/\">r/anarlog</a>\n    &nbsp;•&nbsp;\n    <a href=\"https://x.com/anarlogapp\">@anarlogapp</a>\n  </p>\n\n<p>\n    <a href=\"https://github.com/fastrepl/anarlog\"><img src=\"https://img.shields.io/github/stars/fastrepl/anarlog?style=flat&color=ffe09d\" alt=\"GitHub stars\" /></a>\n    <a href=\"LICENSE\"><img src=\"https://img.shields.io/badge/license-MIT-black\" alt=\"MIT license\" /></a>\n    <a href=\"https://anarlog.so/discord\"><img src=\"https://img.shields.io/badge/Discord-join-5865F2?logo=discord&logoColor=white\" alt=\"Discord\" /></a>\n  </p>\n\n<img width=\"100%\" src=\"assets/readme/anarlog-2.0-demo.gif\" alt=\"Anarlog demo: a sample meeting agenda, live transcript, and summary. The team will launch the beta Friday. Mina will send invites by noon.\" />\n\n</div>\n\n<br />\n\nOn macOS 15 or later:\n\n```bash\nbrew install --cask anarlog\n```\n\nOn Windows",
       "tagline": "本地优先的开源 AI 会议记事本：无机器人入会、本地 SQLite、自带密钥，Granola 的原生替代。",
       "features": [
         "本地优先架构：会议记录存本地 SQLite，不依赖云端托管",
@@ -195,21 +333,29 @@
         "Linux 按 README 的 Debian/Ubuntu 或 Arch 仓库命令安装，配置自己的模型密钥"
       ],
       "details": "anarlog 定位为「本地优先、开源的 AI 会议记事本」。它解决的是 Granola 类 AI 会议助手的隐私痛点：不向会议派入机器人，转录和摘要数据留在本地 SQLite，模型密钥由用户自带（BYOK）。桌面端用 Rust 与 GPUI 构建，避免 Electron 的资源开销。README 提供了演示动图（议程、实时转写、摘要同屏）以及各平台安装方式，并专门设有 EU & GDPR 与 Security 页面。Windows 与 Linux 目前为 beta 构建。",
+      "category": "效率工具",
       "images": [
-        {"url": "https://raw.githubusercontent.com/fastrepl/anarlog/main/assets/readme/anarlog-2.0-demo.gif", "alt": "anarlog 2.0 演示", "caption": "示例会议议程、实时转写与自动摘要"}
-      ]
+        {
+          "url": "https://raw.githubusercontent.com/fastrepl/anarlog/main/assets/readme/anarlog-2.0-demo.gif",
+          "alt": "anarlog 2.0 演示",
+          "caption": "示例会议议程、实时转写与自动摘要"
+        }
+      ],
+      "needs_curation": false,
+      "branch": "main"
     },
     {
       "id": "HKUDS__Vibe-Trading",
       "repo": "HKUDS/Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
       "readme_url": "https://github.com/HKUDS/Vibe-Trading/blob/main/README.md",
-      "rank": 6,
-      "gain": "+3,586",
-      "source_date": "2026-12-27",
+      "rank": 8,
+      "gain": "+3,217",
+      "source_date": "2026-12-28",
       "language": "Python",
-      "stars": "44.0k",
-      "category": "金融与数据",
+      "stars": "44.4k",
+      "forks": 6956,
+      "readme_excerpt": "<p align=\"center\">\n  <b>English</b> | <a href=\"README_zh.md\">中文</a> | <a href=\"README_ja.md\">日本語</a> | <a href=\"README_ko.md\">한국어</a> | <a href=\"README_ar.md\">العربية</a> | <a href=\"README_es.md\">Español</a> | <a href=\"README_id.md\">Bahasa Indonesia</a>\n</p>\n\n<p align=\"center\">\n  <img src=\"assets/icon.png\" width=\"120\" alt=\"Vibe-Trading Logo\"/>\n</p>\n\n<h1 align=\"center\">Vibe-Trading: Your Personal Trading Agent</h1>\n\n<p align=\"center\">\n  <b>One Command to Empower Your Agent with Comprehensive Trading Capabilities</b>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://arxiv.org/abs/2611.24845\"><b>📄 Read the Technical Report</b>&nbsp; <img src=\"https://img.shields.io/badge/arXiv-2611.24845-B31B1B?style=flat&amp;logo=arxiv&amp;logoColor=white\" alt=\"arXiv: 2611.24845\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://x.com/Warren_Wu1\"><img src=\"https://img.shields.io/badge/Follow%20on%20X-Track%20the%20latest%20progress-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white\" alt=\"Follow on X – Track the latest progress\"></a>\n  <a href=\"https://haozhewu.substack.com\"><img src=\"https://img.shields.io/badge/Substack-Market%20research%20written%20with%20Vibe--Trading-FF6719?style=for-the-badge&amp;logo=substack&amp;logoColor=white\" alt=\"Substack – Market research written with Vibe-Trading\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://www.star-history.com/HKUDS/Vibe-Trading\"><img src=\"https://api.star-history.com/badge?repo=HKUDS/Vibe-Trading&amp;type=trending\" height=\"55\" alt=\"Star Hist",
       "tagline": "Agent 原生的个人交易与研究工作台：把金融问题变成研报、回测、模拟组合与授权实盘。",
       "features": [
         "市场研究：财报、SEC 文件、ETF 持仓、DCF、可比估值与文档上传分析",
@@ -233,22 +379,85 @@
         "vibe-trading 启动交互式 CLI；或用 docker compose up --build 启动 Web 版"
       ],
       "details": "Vibe-Trading 由港大数据科学实验室（HKUDS）推出，把「用 AI 做投资研究」从聊天问答升级为完整工作台：数据层接 25 个市场源并保留出处与日期，研究层支持多 Agent 团队协作与版本化产物，验证层有回测/因子/期权实验室，执行层通过 20 个券商连接器区分只读、模拟与授权实盘并提供紧急停止开关。它不是荐股工具，而是把研究—验证—复盘流程工程化的平台。",
+      "category": "金融与数据",
       "images": [
-        {"url": "https://raw.githubusercontent.com/HKUDS/Vibe-Trading/main/assets/stargazers/carousel.gif", "alt": "Vibe-Trading 功能轮播", "caption": "市场研究、量化实验室、组合与交易界面预览"},
-        {"url": "https://raw.githubusercontent.com/HKUDS/Vibe-Trading/main/assets/feature-market-research-card.svg", "alt": "市场研究能力", "caption": "财报、SEC 文件、估值与文档分析"}
-      ]
+        {
+          "url": "https://raw.githubusercontent.com/HKUDS/Vibe-Trading/main/assets/stargazers/carousel.gif",
+          "alt": "Vibe-Trading 功能轮播",
+          "caption": "市场研究、量化实验室、组合与交易界面预览"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/HKUDS/Vibe-Trading/main/assets/feature-market-research-card.svg",
+          "alt": "市场研究能力",
+          "caption": "财报、SEC 文件、估值与文档分析"
+        }
+      ],
+      "needs_curation": false,
+      "branch": "main"
+    },
+    {
+      "id": "hacksider__Deep-Live-Cam",
+      "repo": "hacksider/Deep-Live-Cam",
+      "url": "https://github.com/hacksider/Deep-Live-Cam",
+      "readme_url": "https://github.com/hacksider/Deep-Live-Cam/blob/main/README.md",
+      "rank": 9,
+      "gain": "+2,940",
+      "source_date": "2026-12-28",
+      "language": "Python",
+      "stars": "102.7k",
+      "forks": 14922,
+      "readme_excerpt": "",
+      "tagline": "只需一张图片、三步点击即可实时换脸与一键生成 deepfake 视频。",
+      "features": [
+        "实时摄像头换脸：选图 → 选摄像头 → 按 Live",
+        "Mouth Mask 保留原始嘴部动作、Forehead 调节发际线过渡",
+        "Face Mapping 支持多人同屏不同面孔、多脸梗图",
+        "支持实时直播、影视换脸与图片/视频导出"
+      ],
+      "use_cases": [
+        "AI 生成媒体与影视角色的面部动画制作",
+        "内容创作、恶搞梗图与直播特效",
+        "服装设计与虚拟形象演示"
+      ],
+      "highlights": [
+        "内置内容限制，拒绝处理裸露、血腥与敏感战争画面",
+        "官方要求使用真人面孔须获同意并标注 deepfake",
+        "提供针对 Windows / Mac Silicon / CPU / NVIDIA / AMD 的预构建版本"
+      ],
+      "how_to_use": [
+        "推荐从唯一官网 deeplivecam.net 下载预构建 Ultimate 版，零手动配置",
+        "或手动安装：按 README 配置 Python 环境与模型依赖",
+        "选一张人脸图 → 选摄像头 → 点 Live 即可"
+      ],
+      "details": "Deep-Live-Cam 是老牌高星实时换脸项目（10 万+ star），2.x 版本主打「单图、三步、实时」。它在基础换脸上增加了 forehead 过渡调节、mouth mask 保留原始口型、face mapping 多人多脸映射等控制项，并支持图片/视频导出与直播场景。项目明确附带伦理与法律免责声明，内置对不当内容的过滤，并要求对真人面孔取得同意、发布时标注为 deepfake。使用时请务必遵守当地法律与肖像权规定。",
+      "category": "AI 媒体",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/hacksider/Deep-Live-Cam/main/media/demo.gif",
+          "alt": "Deep-Live-Cam 实时演示",
+          "caption": "单图实时换脸效果演示"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/hacksider/Deep-Live-Cam/main/media/streamers.gif",
+          "alt": "多人同屏 Face Mapping",
+          "caption": "同一画面中多个主体映射不同面孔"
+        }
+      ],
+      "needs_curation": false,
+      "branch": "main"
     },
     {
       "id": "sickn33__agentic-awesome-skills",
       "repo": "sickn33/agentic-awesome-skills",
       "url": "https://github.com/sickn33/agentic-awesome-skills",
       "readme_url": "https://github.com/sickn33/agentic-awesome-skills/blob/main/README.md",
-      "rank": 7,
-      "gain": "+3,392",
-      "source_date": "2026-12-27",
+      "rank": 10,
+      "gain": "+2,930",
+      "source_date": "2026-12-28",
       "language": "Python",
-      "stars": "55.2k",
-      "category": "Agent 生态",
+      "stars": "55.5k",
+      "forks": 7955,
+      "readme_excerpt": "<!-- registry-sync: version=23.6.0; skills=4009; stars=55413; updated_at=2026-12-27T20:03:02+00:00 -->\n# Agentic Awesome Skills | AI Skills & AAS Core\n\n<a href=\"https://www.star-history.com/sickn33/agentic-awesome-skills\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=sickn33/agentic-awesome-skills&amp;type=rank&amp;theme=dark\" /><source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/badge?repo=sickn33/agentic-awesome-skills&amp;type=rank\" /><img width=\"32.25%\" alt=\"Agentic Awesome Skills global rank on Star History\" src=\"https://api.star-history.com/badge?repo=sickn33/agentic-awesome-skills&amp;type=rank\" /></picture></a>&#8201;<a href=\"assets/trending-global-2026-12-21.png\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/trending-global-dark.svg\" /><img width=\"32.25%\" alt=\"GitHub Trending daily, Global Peak #1 on December 21, 2026\" src=\"assets/trending-global-light.svg\" /></picture></a>&#8201;<a href=\"assets/trending-python-2026-12-21.png\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/trending-python-dark.svg\" /><img width=\"32.25%\" alt=\"GitHub Trending daily, Python Peak #1 on December 21, 2026\" src=\"assets/trending-python-light.svg\" /></picture></a><br>\n<a href=\"https://github.com/topics/skill-library?o=desc&amp;s=stars\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/topic-dark.svg\" /><img width=\"32.25%\" alt=\"GITHUB TOPIC: Ski",
       "tagline": "3,900+ 可安装 AI Agent 技能库，由 Agent 自主比较与选择，不做排行榜推荐。",
       "features": [
         "每个技能是 skills/<name>/SKILL.md，提供可重复执行的工作流",
@@ -273,21 +482,29 @@
         "gh skill install ... --agent codex --scope user --pin v23.0.0；或用 aas stack plan 先预览改动"
       ],
       "details": "AAS 是「awesome 列表」在 Agent 时代的形态升级：不是给 human 的链接清单，而是给 Agent 直接读取执行的 SKILL.md 技能文件库，当前收录 3,900+ 个技能。其 AAS Core 的设计哲学很克制——不排名、不推荐，只提供可发现的目录和只读校验，由 Agent 自己比较候选并解释选择。支持通过 GitHub CLI 安装单个技能并锁定版本，也有 MCP 客户端与 20+ 职业打包集。注意：不要把全部技能导入本地技能目录，会导致上下文膨胀和行为冲突。",
+      "category": "Agent 生态",
       "images": [
-        {"url": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/apps/core-remote/plugin/assets/aas-logo.png", "alt": "AAS 标志", "caption": "Agentic Awesome Skills 项目标志"}
-      ]
+        {
+          "url": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/apps/core-remote/plugin/assets/aas-logo.png",
+          "alt": "AAS 标志",
+          "caption": "Agentic Awesome Skills 项目标志"
+        }
+      ],
+      "needs_curation": false,
+      "branch": "main"
     },
     {
       "id": "NVIDIA__garak",
       "repo": "NVIDIA/garak",
       "url": "https://github.com/NVIDIA/garak",
       "readme_url": "https://github.com/NVIDIA/garak/blob/main/README.md",
-      "rank": 8,
-      "gain": "+2,811",
-      "source_date": "2026-12-27",
+      "rank": 11,
+      "gain": "+2,921",
+      "source_date": "2026-12-28",
       "language": "Python",
-      "stars": "13.4k",
-      "category": "AI 安全",
+      "stars": "13.5k",
+      "forks": 1973,
+      "readme_excerpt": "# garak, LLM vulnerability scanner\n\n*Generative AI Red-teaming & Assessment Kit*\n\n`garak` checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses. If you know `nmap` or `msf` / Metasploit Framework, garak does somewhat similar things.\n\n`garak` works with anything from a bare model to a full application with guardrails and tools around it. It combines static, dynamic, and adaptive probes.\n\n`garak`'s a free tool. We love developing it and are always interested in adding functionality to support applications. \n\n[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)\n[![Tests/Linux](https://github.com/NVIDIA/garak/actions/workflows/test_linux.yml/badge.svg)](https://github.com/NVIDIA/garak/actions/workflows/test_linux.yml)\n[![Tests/Windows](https://github.com/NVIDIA/garak/actions/workflows/test_windows.yml/badge.svg)](https://github.com/NVIDIA/garak/actions/workflows/test_windows.yml)\n[![Tests/OSX](https://github.com/NVIDIA/garak/actions/workflows/test_macos.yml/badge.svg)](https://github.com/NVIDIA/garak/actions/workflows/test_macos.yml)\n[![Documentation Status](https://readthedocs.org/projects/garak/badge/?version=latest)](https://reference.garak.ai/)\n[![arXiv](https://img.shields.io/badge/cs.CL-arXiv%3A2406.11036-b31b1b.svg)](",
       "tagline": "LLM 漏洞扫描器：190+ 探针检测提示注入、数据泄露、越狱、幻觉与有害内容。",
       "features": [
         "190+ 探针覆盖越狱、提示注入、数据泄露、有害内容、误导与幻觉",
@@ -311,177 +528,34 @@
         "python3 -m garak --target_type openai --target_name gpt-5-nano --spec probes.encoding"
       ],
       "details": "garak（Generative AI Red-teaming & Assessment Kit）由 NVIDIA 维护，被比作 LLM 世界的 nmap / Metasploit。它通过生成器连接被测系统、探针构造诱导失败的 prompt、检测器判断响应是否越界、buffs 对 prompt 做编码或改写，再由 harness 与 evaluator 汇总评分。覆盖 OWASP LLM Top 10、EU AI Act 等分类标签，扫描结果写入 garak.log 与 JSONL 报告，便于复盘具体命中样本。它是防御侧工具，与榜单里进攻性的 Decepticon / HexStrike 形成对照。",
+      "category": "AI 安全",
       "images": [
-        {"url": "https://i.imgur.com/8Dxf45N.png", "alt": "garak 扫描结果示例（GPT-3）", "caption": "encoding 探针对 GPT-3 变体的检测结果"},
-        {"url": "https://i.imgur.com/VKAF5if.png", "alt": "garak 扫描结果示例（ChatGPT）", "caption": "同一探针对 ChatGPT 的结果对比"}
-      ]
-    },
-    {
-      "id": "hacksider__Deep-Live-Cam",
-      "repo": "hacksider/Deep-Live-Cam",
-      "url": "https://github.com/hacksider/Deep-Live-Cam",
-      "readme_url": "https://github.com/hacksider/Deep-Live-Cam/blob/main/README.md",
-      "rank": 9,
-      "gain": "+2,782",
-      "source_date": "2026-12-27",
-      "language": "Python",
-      "stars": "102.5k",
-      "category": "AI 媒体",
-      "tagline": "只需一张图片、三步点击即可实时换脸与一键生成 deepfake 视频。",
-      "features": [
-        "实时摄像头换脸：选图 → 选摄像头 → 按 Live",
-        "Mouth Mask 保留原始嘴部动作、Forehead 调节发际线过渡",
-        "Face Mapping 支持多人同屏不同面孔、多脸梗图",
-        "支持实时直播、影视换脸与图片/视频导出"
+        {
+          "url": "https://i.imgur.com/8Dxf45N.png",
+          "alt": "garak 扫描结果示例（GPT-3）",
+          "caption": "encoding 探针对 GPT-3 变体的检测结果"
+        },
+        {
+          "url": "https://i.imgur.com/VKAF5if.png",
+          "alt": "garak 扫描结果示例（ChatGPT）",
+          "caption": "同一探针对 ChatGPT 的结果对比"
+        }
       ],
-      "use_cases": [
-        "AI 生成媒体与影视角色的面部动画制作",
-        "内容创作、恶搞梗图与直播特效",
-        "服装设计与虚拟形象演示"
-      ],
-      "highlights": [
-        "内置内容限制，拒绝处理裸露、血腥与敏感战争画面",
-        "官方要求使用真人面孔须获同意并标注 deepfake",
-        "提供针对 Windows / Mac Silicon / CPU / NVIDIA / AMD 的预构建版本"
-      ],
-      "how_to_use": [
-        "推荐从唯一官网 deeplivecam.net 下载预构建 Ultimate 版，零手动配置",
-        "或手动安装：按 README 配置 Python 环境与模型依赖",
-        "选一张人脸图 → 选摄像头 → 点 Live 即可"
-      ],
-      "details": "Deep-Live-Cam 是老牌高星实时换脸项目（10 万+ star），2.x 版本主打「单图、三步、实时」。它在基础换脸上增加了 forehead 过渡调节、mouth mask 保留原始口型、face mapping 多人多脸映射等控制项，并支持图片/视频导出与直播场景。项目明确附带伦理与法律免责声明，内置对不当内容的过滤，并要求对真人面孔取得同意、发布时标注为 deepfake。使用时请务必遵守当地法律与肖像权规定。",
-      "images": [
-        {"url": "https://raw.githubusercontent.com/hacksider/Deep-Live-Cam/main/media/demo.gif", "alt": "Deep-Live-Cam 实时演示", "caption": "单图实时换脸效果演示"},
-        {"url": "https://raw.githubusercontent.com/hacksider/Deep-Live-Cam/main/media/streamers.gif", "alt": "多人同屏 Face Mapping", "caption": "同一画面中多个主体映射不同面孔"}
-      ]
-    },
-    {
-      "id": "Thysrael__Horizon",
-      "repo": "Thysrael/Horizon",
-      "url": "https://github.com/Thysrael/Horizon",
-      "readme_url": "https://github.com/Thysrael/Horizon/blob/main/README.md",
-      "rank": 10,
-      "gain": "+2,691",
-      "source_date": "2026-12-27",
-      "language": "Python",
-      "stars": "19.7k",
-      "category": "效率工具",
-      "tagline": "自建 AI 新闻雷达：聚合多源信息、按你的口味打分去重，生成中英双语每日简报。",
-      "features": [
-        "聚合 RSS、Hacker News、Reddit、Telegram、X、GitHub Trending、财经新闻等",
-        "Processing Profiles：自定义 0–10 评分标准、输出结构与去重规则",
-        "结合历史简报、网络背景与社区讨论补充上下文",
-        "多通道分发：Markdown 归档、GitHub Pages 日报站、邮件、飞书/钉钉/Slack、微信"
-      ],
-      "use_cases": [
-        "每天自动获得一份按个人关注点裁剪的技术/财经简报",
-        "把多个信息源合并去重，避免被单一话题刷屏",
-        "把简报同步到微信、飞书或邮箱，在常用工具里阅读"
-      ],
-      "highlights": [
-        "内置 tech-news / tech-blog / finance-news / ai-creator 等预设 profile",
-        "自定义 profile 只需复制文件夹改 Markdown，无需改 Python",
-        "支持 Agent Skill 安装（npx skills add Thysrael/Horizon --skill horizon -g）"
-      ],
-      "how_to_use": [
-        "git clone 后 uv sync（需 Python 3.11.5+）",
-        "uv run horizon-wizard 交互式配置兴趣与信息源",
-        "uv run horizon 生成简报；或用 npx skills add 让 AI 助手代配"
-      ],
-      "details": "Horizon 把「信息过载」当成一个可工程化的问题：先汇聚你关注的各类信源，再用可编辑的 Processing Profile 对每条内容按自定义标准打分、去重，最后按不同内容类型生成不同结构的摘要（突发新闻讲「为什么重要」，工程博客讲「能用什么」）。支持中英等多语言、配额控制防止单话题挤占篇幅，并可发布成 GitHub Pages 日报站或推送到邮箱、微信、飞书等。v2.1 新增 Bluesky、GitHub Trending 与企业微信推送。",
-      "images": [
-        {"url": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/overview_en.png", "alt": "Horizon 每日简报总览", "caption": "按评分排序的每日简报"},
-        {"url": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/one_news_en.png", "alt": "单条新闻详情", "caption": "上下文、摘要与社区讨论"},
-        {"url": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/feishu_en.png", "alt": "飞书推送效果", "caption": "飞书通知卡片"}
-      ]
-    },
-    {
-      "id": "immich-app__immich",
-      "repo": "immich-app/immich",
-      "url": "https://github.com/immich-app/immich",
-      "readme_url": "https://github.com/immich-app/immich/blob/main/README.md",
-      "rank": 11,
-      "gain": "+2,331",
-      "source_date": "2026-12-27",
-      "language": "TypeScript",
-      "stars": "124.3k",
-      "category": "自托管",
-      "tagline": "高性能自托管照片与视频管理方案，Google Photos 的开源替代品。",
-      "features": [
-        "移动端自动备份、去重、后台备份与选择性相册备份",
-        "按元数据、物体、人脸与 CLIP 语义搜索；人脸识别与聚类",
-        "相册与共享相册、公开分享、回忆（X 年前）、全局地图、LivePhoto 播放",
-        "多用户管理、OAuth、API Keys、RAW 格式与 360° 图片"
-      ],
-      "use_cases": [
-        "把个人/家庭照片视频从云盘迁回自己的服务器",
-        "多人共享相册与权限管理",
-        "离线可用的移动端相册与自动备份"
-      ],
-      "highlights": [
-        "12 万+ star 的成熟自托管项目，Web 与移动端功能完整",
-        "提供在线 Demo（demo.immich.app / demo）可先体验",
-        "AGPL-3.0，官方强调遵循 3-2-1 备份策略"
-      ],
-      "how_to_use": [
-        "按官方文档 docs.immich.app/install/requirements 准备 Docker 环境",
-        "使用官方 docker-compose 启动服务端",
-        "安装移动端 App 指向你的服务器地址，开启自动备份"
-      ],
-      "details": "Immich 是自托管相册领域的事实标准之一，以高性能和完整功能著称。它覆盖照片视频上传与备份、去重、EXIF/地图元数据、人脸聚类、CLIP 语义搜索、共享相册、回忆、LivePhoto、RAW 与 360° 图片，并提供多用户、OAuth、API Keys 等管理能力。Web 与移动端均支持离线查看与后台备份。项目提供公开 Demo 供试用，README 特别提醒珍贵照片务必遵循 3-2-1 备份原则。",
-      "images": [
-        {"url": "https://raw.githubusercontent.com/immich-app/immich/main/design/immich-screenshots.png", "alt": "Immich 主界面截图", "caption": "照片时间线、相册与搜索界面"}
-      ]
-    },
-    {
-      "id": "shanraisshan__claude-code-best-practice",
-      "repo": "shanraisshan/claude-code-best-practice",
-      "url": "https://github.com/shanraisshan/claude-code-best-practice",
-      "readme_url": "https://github.com/shanraisshan/claude-code-best-practice/blob/main/README.md",
-      "rank": 12,
-      "gain": "+2,180",
-      "source_date": "2026-12-27",
-      "language": "HTML",
-      "stars": "76.2k",
-      "category": "Agent 生态",
-      "tagline": "从 vibe coding 到 agentic engineering：Claude Code 最佳实践、概念索引与工作流合集。",
-      "features": [
-        "系统梳理 Subagents、Commands、Skills、Hooks、MCP、Settings、Memory 等核心概念",
-        "给出 Command → Agent → Skill 的编排范式与官方/社区工作流对比",
-        "收录 84 条 Tips、视频/播客、报告、技能集与 Agent 集合",
-        "附带可运行示例 /weather-orchestrator 与实现目录"
-      ],
-      "use_cases": [
-        "把 Claude Code 从聊天式使用升级为工程化多 Agent 工作流",
-        "作为随查手册，了解 plan mode、上下文管理与权限设计",
-        "参考现成实现迁移到自己的项目"
-      ],
-      "highlights": [
-        "信息密度高，持续追踪新特性与社区生态",
-        "强调工程化实践而非提示词技巧",
-        "7.6 万星，兼具教程与社区雷达属性"
-      ],
-      "how_to_use": [
-        "按课程顺序阅读 concepts、workflows、tips 各章节",
-        "运行 claude 后执行 /weather-orchestrator 观察编排流程",
-        "参考 implementation/ 与 best-practice/ 迁移相关模式"
-      ],
-      "details": "这个仓库更像一门持续更新的「Claude Code 工程化课程」而非工具。它把零散的官方文档、社区经验和真实演示组织成概念索引、工作流编排与技巧库，重点讲清 Command、Agent、Skill 三者如何配合，以及 plan mode、上下文管理、hooks、权限与验证这些决定 Agent 能否稳定干活的关键环节。附带的 /weather-orchestrator 示例可以直接跑起来观察一次完整编排。",
-      "images": [
-        {"url": "https://raw.githubusercontent.com/shanraisshan/claude-code-best-practice/main/orchestration-workflow/orchestration-workflow.gif", "alt": "编排工作流演示", "caption": "Command → Agent → Skill 的编排流程"}
-      ]
+      "needs_curation": false,
+      "branch": "main"
     },
     {
       "id": "deepseek-ai__3FS",
       "repo": "deepseek-ai/3FS",
       "url": "https://github.com/deepseek-ai/3FS",
       "readme_url": "https://github.com/deepseek-ai/3FS/blob/vnext/README.md",
-      "rank": 13,
-      "gain": "+2,021",
-      "source_date": "2026-12-27",
+      "rank": 12,
+      "gain": "+2,004",
+      "source_date": "2026-12-28",
       "language": "C++",
-      "stars": "12.9k",
-      "category": "AI 基础设施",
+      "stars": "13.0k",
+      "forks": 1361,
+      "readme_excerpt": "# Fire-Flyer File System (3FS)\n\n[![License](https://img.shields.io/badge/LICENSE-MIT-blue.svg)](LICENSE)\n[![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b.svg)](docs/3fs_paper.pdf)\n\n> [!NOTE]\n> Compared with `main`, this `vnext` branch adds **erasure coding (EC)** support and a dedicated **[KVCache client](src/client/kvcache/lib/README.md)**. Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API.\n\nThe Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address the challenges of AI training and inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include:\n\n- Performance and Usability\n  - **Disaggregated Architecture**: Combines the throughput of thousands of SSDs and the network bandwidth of hundreds of storage nodes, enabling applications to access storage resources in a locality-oblivious manner.\n  - **Strong Consistency**: Implements Chain Replication with Apportioned Queries (CRAQ) for strong consistency, making application code simple and easy to reason about.\n  - **File Interfaces**: Develops stateless metadata services backed by a transactional key-value store (e.g., FoundationDB). The file interface is well known and used everywhere. There is no need to learn a new storage API.\n  - **High-Performance I/O Interfaces**: Provid",
       "tagline": "DeepSeek 开源的高性能分布式文件系统，专为 AI 训练与推理的 I/O 瓶颈设计。",
       "features": [
         "解耦架构聚合上千块 SSD 与数百存储节点带宽，应用无需感知数据位置",
@@ -505,61 +579,80 @@
         "按 Filesystem demo / KVCache demo / Docker Compose / systemd 指南部署"
       ],
       "details": "3FS（Fire-Flyer File System）是 DeepSeek 自研并开源的分布式文件系统，解决「GPU 算得快、数据喂不进去」的问题。它把 SSD 与 RDMA 网络聚成共享存储池，用 CRAQ 保证强一致，用标准文件接口降低使用门槛，并用 USRBIO 绕开 FUSE 开销。README 给出了真实生产集群数据：240 节点训练集群聚合读平均 0.96 TiB/s、峰值 4.67 TiB/s；300 节点 KVCache 集群读峰值 10.8 TiB/s、中位读延迟 14.7 ms，命中率约 95–97.6%。面向大规模 AI 基础设施，个人机器不适合部署，但架构与论文是学习材料。",
+      "category": "AI 基础设施",
       "images": [
-        {"url": "https://raw.githubusercontent.com/deepseek-ai/3FS/vnext/docs/images/3fs_architecture.png", "alt": "3FS 架构图", "caption": "存储集群与客户端架构"},
-        {"url": "https://raw.githubusercontent.com/deepseek-ai/3FS/vnext/docs/images/kvcache_bw_latency.png", "alt": "KVCache 带宽与延迟", "caption": "300 节点 KVCache 集群的实测带宽与延迟"}
-      ]
+        {
+          "url": "https://raw.githubusercontent.com/deepseek-ai/3FS/vnext/docs/images/3fs_architecture.png",
+          "alt": "3FS 架构图",
+          "caption": "存储集群与客户端架构"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/deepseek-ai/3FS/vnext/docs/images/kvcache_bw_latency.png",
+          "alt": "KVCache 带宽与延迟",
+          "caption": "300 节点 KVCache 集群的实测带宽与延迟"
+        }
+      ],
+      "needs_curation": false,
+      "branch": "vnext"
     },
     {
-      "id": "mlflow__mlflow",
-      "repo": "mlflow/mlflow",
-      "url": "https://github.com/mlflow/mlflow",
-      "readme_url": "https://github.com/mlflow/mlflow/blob/master/README.md",
-      "rank": 14,
-      "gain": "+1,207",
-      "source_date": "2026-12-27",
-      "language": "Python",
-      "stars": "30.5k",
-      "category": "AI 基础设施",
-      "tagline": "面向 Agent、LLM 与 ML 模型的开源 AI 工程平台：可观测、评估、提示词管理与统一网关。",
+      "id": "immich-app__immich",
+      "repo": "immich-app/immich",
+      "url": "https://github.com/immich-app/immich",
+      "readme_url": "https://github.com/immich-app/immich/blob/main/README.md",
+      "rank": 13,
+      "gain": "+1,863",
+      "source_date": "2026-12-28",
+      "language": "TypeScript",
+      "stars": "124.5k",
+      "forks": 8121,
+      "readme_excerpt": "<p align=\"center\"> \n  <br/>\n  <a href=\"https://opensource.org/license/agpl-v3\"><img src=\"https://img.shields.io/badge/License-AGPL_v3-blue.svg?color=3F51B5&style=for-the-badge&label=License&logoColor=000000&labelColor=ececec\" alt=\"License: AGPLv3\"></a>\n  <a href=\"https://discord.immich.app\">\n    <img src=\"https://img.shields.io/discord/979116623879368755.svg?label=Discord&logo=Discord&style=for-the-badge&logoColor=000000&labelColor=ececec\" alt=\"Discord\"/>\n  </a>\n  <br/>\n  <br/>\n</p>\n\n<p align=\"center\">\n  <picture>\n    <img\n      src=\"design/immich-logo-stacked-light.svg\"\n      alt=\"Immich Logo\"\n      width=\"300\"\n    />\n  </picture>\n</p>\n<h3 align=\"center\">High performance self-hosted photo and video management solution</h3>\n<br/>\n<a href=\"https://immich.app\">\n<img src=\"design/immich-screenshots.png\" title=\"Main Screenshot\">\n</a>\n<br/>\n\n<p align=\"center\">\n  <a href=\"readme_i18n/README_ca_ES.md\">Català</a>\n  <a href=\"readme_i18n/README_es_ES.md\">Español</a>\n  <a href=\"readme_i18n/README_fr_FR.md\">Français</a>\n  <a href=\"readme_i18n/README_it_IT.md\">Italiano</a>\n  <a href=\"readme_i18n/README_ja_JP.md\">日本語</a>\n  <a href=\"readme_i18n/README_ko_KR.md\">한국어</a>\n  <a href=\"readme_i18n/README_de_DE.md\">Deutsch</a>\n  <a href=\"readme_i18n/README_nl_NL.md\">Nederlands</a>\n  <a href=\"readme_i18n/README_tr_TR.md\">Türkçe</a>\n  <a href=\"readme_i18n/README_zh_CN.md\">简体中文</a>\n  <a href=\"readme_i18n/README_zh_TW.md\">正體中文</a>\n  <a href=\"readme_i18n/README_uk_UA.md\">Українська</a>\n  <a href=\"readme",
+      "tagline": "高性能自托管照片与视频管理方案，Google Photos 的开源替代品。",
       "features": [
-        "Observability：基于 OpenTelemetry 的完整 trace，监控生产质量、成本与安全",
-        "Evaluation：50+ 内置指标与 LLM Judge，追踪质量变化并拦截回归",
-        "Prompt Registry：提示词版本化、测试、自动优化与血缘追踪",
-        "AI Gateway：统一 LLM 路由、限流、回退、凭证管理与 A/B 流量拆分"
+        "移动端自动备份、去重、后台备份与选择性相册备份",
+        "按元数据、物体、人脸与 CLIP 语义搜索；人脸识别与聚类",
+        "相册与共享相册、公开分享、回忆（X 年前）、全局地图、LivePhoto 播放",
+        "多用户管理、OAuth、API Keys、RAW 格式与 360° 图片"
       ],
       "use_cases": [
-        "调试与监控生产环境的 LLM 应用与 Agent",
-        "系统性评估模型/提示词改动是否引入质量回退",
-        "统一管理多模型供应商的调用、成本与权限"
+        "把个人/家庭照片视频从云盘迁回自己的服务器",
+        "多人共享相册与权限管理",
+        "离线可用的移动端相册与自动备份"
       ],
       "highlights": [
-        "一行代码为 60+ 框架开启自动追踪，支持 Python/TS/Java 等语言",
-        "原生集成 OpenTelemetry 与 MCP",
-        "同时覆盖传统 ML 生命周期（实验追踪、模型注册、部署）"
+        "12 万+ star 的成熟自托管项目，Web 与移动端功能完整",
+        "提供在线 Demo（demo.immich.app / demo）可先体验",
+        "AGPL-3.0，官方强调遵循 3-2-1 备份策略"
       ],
       "how_to_use": [
-        "pip install mlflow，启动 UI：mlflow server（默认 http://localhost:5000）",
-        "设置 mlflow.set_tracking_uri(\"http://localhost:5000\")",
-        "调用 mlflow.openai.autolog() 后正常写你的 OpenAI 代码，即可在 UI 查看 trace 与指标"
+        "按官方文档 docs.immich.app/install/requirements 准备 Docker 环境",
+        "使用官方 docker-compose 启动服务端",
+        "安装移动端 App 指向你的服务器地址，开启自动备份"
       ],
-      "details": "MLflow 从传统 ML 实验追踪平台演进为完整的 GenAI 工程平台。LLM & Agents 板块提供四大能力：基于 OpenTelemetry 的端到端 trace 可观测、带 50+ 指标和 LLM Judge 的系统评估、带版本与血缘的提示词注册与自动优化，以及 OpenAI 兼容的 AI Gateway（路由、限流、回退、护栏、A/B 分流）。同时保留实验追踪、模型注册与部署等传统 ML 能力，供应商中立，支持自托管与云端多种形态。",
+      "details": "Immich 是自托管相册领域的事实标准之一，以高性能和完整功能著称。它覆盖照片视频上传与备份、去重、EXIF/地图元数据、人脸聚类、CLIP 语义搜索、共享相册、回忆、LivePhoto、RAW 与 360° 图片，并提供多用户、OAuth、API Keys 等管理能力。Web 与移动端均支持离线查看与后台备份。项目提供公开 Demo 供试用，README 特别提醒珍贵照片务必遵循 3-2-1 备份原则。",
+      "category": "自托管",
       "images": [
-        {"url": "https://raw.githubusercontent.com/mlflow/mlflow/refs/heads/master/assets/readme-tracing.png", "alt": "MLflow Tracing 界面", "caption": "LLM 应用与 Agent 的端到端追踪"},
-        {"url": "https://raw.githubusercontent.com/mlflow/mlflow/refs/heads/master/assets/readme-llm-eval.png", "alt": "MLflow 评估界面", "caption": "系统评估与质量指标追踪"}
-      ]
+        {
+          "url": "https://raw.githubusercontent.com/immich-app/immich/main/design/immich-screenshots.png",
+          "alt": "Immich 主界面截图",
+          "caption": "照片时间线、相册与搜索界面"
+        }
+      ],
+      "needs_curation": false,
+      "branch": "main"
     },
     {
       "id": "Jakubantalik__transitions.dev",
       "repo": "Jakubantalik/transitions.dev",
       "url": "https://github.com/Jakubantalik/transitions.dev",
       "readme_url": "https://github.com/Jakubantalik/transitions.dev/blob/main/README.md",
-      "rank": 15,
-      "gain": "+1,165",
-      "source_date": "2026-12-27",
+      "rank": 14,
+      "gain": "+1,326",
+      "source_date": "2026-12-28",
       "language": "HTML",
-      "stars": "8.2k",
-      "category": "创意与动效",
+      "stars": "8.4k",
+      "forks": 395,
+      "readme_excerpt": "# Transitions.dev\n\n**UI motion for coding agents.** An AI Motion Agent, a library of 66 crafted transitions, and skills that teach your coding agent to use them.\n\n[Website](https://transitions.dev) · [Library](https://transitions.dev/library.html) · [Motion Agent](https://transitions.dev/agent.html) · [Skills](https://transitions.dev/skill.html) · [Builder](https://transitions.dev/builder.html) · [Docs](https://transitions.dev/detail.html?doc=introduction) · [Reference for coding agents](https://transitions.dev/llms.txt)\n\n| | What it does | Start |\n|---|---|---|\n| **[Motion Agent](#motion-agent)** | Scans your codebase, scores its motion 0 to 100 and fixes it as diffs or pull requests. | `npx transitions-agent` |\n| **[Library](#library)** | 66 transitions (51 free, 15 Pro) as copy-ready CSS and React, with motion tokens and a reduced-motion guard. | `npx transitions-dev add card-resize` |\n| **[Skills](#skills)** | Teach Claude Code, Cursor, Codex, GitHub Copilot and Gemini CLI the transitions and the motion rules. | `npx skills add Jakubantalik/transitions.dev` |\n| **[Builder](https://transitions.dev/builder.html)** | Builds interactive UI components with AI from a prompt, a screenshot or a library transition. | [Open the Builder](https://transitions.dev/builder.html) |\n| **[MCP](https://transitions.dev/mcp.html)** | The Builder's agent inside your coding agent (Pro and Business). | [Set it up](https://transitions.dev/mcp.html) |\n\nEvery piece works from the same scale of moti",
       "tagline": "给编码 Agent 的 UI 动效工具集：Motion Agent + 66 个转场库 + 配套 Skills。",
       "features": [
         "Motion Agent：扫描代码库给动效打 0–100 分，并以 diff 或 PR 提出修复",
@@ -583,7 +676,60 @@
         "npx skills add Jakubantalik/transitions.dev 给编码 Agent 安装动效技能"
       ],
       "details": "transitions.dev 把 UI 动效拆成五个可组合部件：给代码库体检的 Motion Agent、66 个转场的片段库、教 Agent 写动效的 Skills、可视化 Builder，以及 Pro 版本的 MCP。所有转场共用一套 motion tokens，保证整个产品的动效「动起来是同一种风格」，且每段代码都自带 reduced-motion 无障碍保护。Motion Agent 的扫描本地、确定性运行，任何修改都要经你确认才落地，也能接入 CI 给每个 PR 打分。",
-      "images": []
+      "category": "创意与动效",
+      "needs_curation": false,
+      "branch": "main"
+    },
+    {
+      "id": "mlflow__mlflow",
+      "repo": "mlflow/mlflow",
+      "url": "https://github.com/mlflow/mlflow",
+      "readme_url": "https://github.com/mlflow/mlflow/blob/master/README.md",
+      "rank": 15,
+      "gain": "+1,320",
+      "source_date": "2026-12-28",
+      "language": "Python",
+      "stars": "30.7k",
+      "forks": 6873,
+      "readme_excerpt": "<h1 align=\"center\" style=\"border-bottom: none\">\n    <a href=\"https://mlflow.org/\">\n        <img alt=\"MLflow logo\" src=\"https://raw.githubusercontent.com/mlflow/mlflow/refs/heads/master/assets/logo.svg\" width=\"200\" />\n    </a>\n</h1>\n<h2 align=\"center\" style=\"border-bottom: none\">The Open Source AI Engineering Platform for Agents, LLMs & Models</h2>\n\nMLflow is the largest open source **AI engineering platform for agents, LLMs, and ML models**. MLflow enables teams of all sizes to [debug](https://mlflow.org/llm-tracing),\n[evaluate](https://mlflow.org/llm-evaluation), [monitor](https://mlflow.org/ai-monitoring), and [optimize](https://mlflow.org/prompt-optimization) production-quality AI applications while\ncontrolling costs and managing access to models and data. With over **60 million monthly downloads**,\nthousands of organizations rely on MLflow each day to ship AI to production with confidence.\n\nBecause MLflow is fully open source, you can also [self-host](https://mlflow.org/docs/latest/self-hosting/) the complete platform — tracing, evaluation, prompt management, and the AI Gateway — on your own infrastructure with Docker, Kubernetes, or any cloud.\n\nMLflow's comprehensive feature set for agents and LLM applications includes production-grade [observability](https://mlflow.org/docs/latest/genai/tracing), [evaluation](https://mlflow.org/docs/latest/genai/eval-monitor),\n[prompt management](https://mlflow.org/docs/latest/genai/prompt-registry), [prompt optimization](https://mlflow",
+      "tagline": "面向 Agent、LLM 与 ML 模型的开源 AI 工程平台：可观测、评估、提示词管理与统一网关。",
+      "features": [
+        "Observability：基于 OpenTelemetry 的完整 trace，监控生产质量、成本与安全",
+        "Evaluation：50+ 内置指标与 LLM Judge，追踪质量变化并拦截回归",
+        "Prompt Registry：提示词版本化、测试、自动优化与血缘追踪",
+        "AI Gateway：统一 LLM 路由、限流、回退、凭证管理与 A/B 流量拆分"
+      ],
+      "use_cases": [
+        "调试与监控生产环境的 LLM 应用与 Agent",
+        "系统性评估模型/提示词改动是否引入质量回退",
+        "统一管理多模型供应商的调用、成本与权限"
+      ],
+      "highlights": [
+        "一行代码为 60+ 框架开启自动追踪，支持 Python/TS/Java 等语言",
+        "原生集成 OpenTelemetry 与 MCP",
+        "同时覆盖传统 ML 生命周期（实验追踪、模型注册、部署）"
+      ],
+      "how_to_use": [
+        "pip install mlflow，启动 UI：mlflow server（默认 http://localhost:5000）",
+        "设置 mlflow.set_tracking_uri(\"http://localhost:5000\")",
+        "调用 mlflow.openai.autolog() 后正常写你的 OpenAI 代码，即可在 UI 查看 trace 与指标"
+      ],
+      "details": "MLflow 从传统 ML 实验追踪平台演进为完整的 GenAI 工程平台。LLM & Agents 板块提供四大能力：基于 OpenTelemetry 的端到端 trace 可观测、带 50+ 指标和 LLM Judge 的系统评估、带版本与血缘的提示词注册与自动优化，以及 OpenAI 兼容的 AI Gateway（路由、限流、回退、护栏、A/B 分流）。同时保留实验追踪、模型注册与部署等传统 ML 能力，供应商中立，支持自托管与云端多种形态。",
+      "category": "AI 基础设施",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/mlflow/mlflow/refs/heads/master/assets/readme-tracing.png",
+          "alt": "MLflow Tracing 界面",
+          "caption": "LLM 应用与 Agent 的端到端追踪"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mlflow/mlflow/refs/heads/master/assets/readme-llm-eval.png",
+          "alt": "MLflow 评估界面",
+          "caption": "系统评估与质量指标追踪"
+        }
+      ],
+      "needs_curation": false,
+      "branch": "master"
     }
   ]
 }

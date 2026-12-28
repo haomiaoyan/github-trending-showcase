@@ -50,7 +50,8 @@
           "caption": "浅色主题下的进程列表"
         }
       ],
-      "needs_curation": false
+      "needs_curation": false,
+      "readme_excerpt": "<div align=\"center\">\n\n<img src=\"resources/logo.svg\" width=\"112\" height=\"112\" alt=\"Argus 标志\">\n\n# Argus\n\n**快速、现代、信息丰富的 Windows 任务管理器**\n\n<!-- languages:start · node scripts/lang-bar.mjs -->\n<p align=\"center\">\n  <a href=\"#argus\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/languages/zh-CN-active-dark.svg\"><img src=\"docs/images/languages/zh-CN-active-light.svg\" alt=\"简体中文\" height=\"32\"></picture></a>\n  <a href=\"readme/README.zh-TW.md\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/languages/zh-TW-inactive-dark.svg\"><img src=\"docs/images/languages/zh-TW-inactive-light.svg\" alt=\"繁體中文\" height=\"32\"></picture></a>\n  <a href=\"readme/README.en.md\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/languages/en-inactive-dark.svg\"><img src=\"docs/images/languages/en-inactive-light.svg\" alt=\"English\" height=\"32\"></picture></a>\n  <a href=\"readme/README.es.md\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/languages/es-inactive-dark.svg\"><img src=\"docs/images/languages/es-inactive-light.svg\" alt=\"Español\" height=\"32\"></picture></a>\n  <a href=\"readme/README.de.md\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/languages/de-inactive-dark.svg\"><img src=\"docs/images/languages/de-inactive-light.svg\" alt=\"Deutsch\" height=\"32\"></picture></a>\n  <a href=\"readme/README.ja.md\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"docs/images/languages/ja-inactive-dark"
     },
     {
       "id": "Leonxlnx__cinetic",
@@ -98,7 +99,8 @@
           "caption": "初代 v3 发布片预览"
         }
       ],
-      "needs_curation": false
+      "needs_curation": false,
+      "readme_excerpt": "<h1 align=\"center\">\n  <a href=\"https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3.1-launch.mp4\">\n    <img src=\"https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3.1-launch.gif\" alt=\"Cinetic 3.1. A butterfly flies out of the word video and the letters follow the cursor.\" width=\"752\">\n  </a>\n</h1>\n\n<p align=\"center\">\n  <a href=\"https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3.1-launch.mp4\"><b>Watch with sound</b></a> · 40 seconds · 1080p60 ·\n  <a href=\"https://github.com/Leonxlnx/cinetic/blob/media/cinetic-v3.1-launch.en.vtt\">Captions</a> ·\n  <a href=\"https://github.com/Leonxlnx/cinetic/blob/media/cinetic-v3.1-launch.credits.md\">Credits</a> ·\n  <a href=\"https://github.com/Leonxlnx/cinetic/releases/download/v3.1.0/Cinetic-3.1-Source.zip\">Film source</a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://github.com/sponsors/Leonxlnx\"><img src=\".github/sponsor.svg\" alt=\"Sponsor Leon Lin on GitHub\"></a>\n</p>\n\n**Cinetic Studio** is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film **and the code to change it**.\n\n**New in 3.1** · Put a moving shot inside a word, bend type along a path and [time each word to your voice](skills/cinetic-studio/assets/phrasing.html). The [motion design guide](skills/cinetic-studio/references/motion-design.md) shows how "
     },
     {
       "id": "shanraisshan__claude-code-best-practice",
@@ -141,7 +143,8 @@
           "caption": "Command → Agent → Skill 的编排流程"
         }
       ],
-      "needs_curation": false
+      "needs_curation": false,
+      "readme_excerpt": "# claude-code-best-practice\nfrom vibe coding to agentic engineering - practice makes claude perfect\n\n![updated with Claude Code](https://img.shields.io/badge/updated_with_Claude_Code-Dec%2028%2C%202026%209%3A35%20AM%20PKT-white?style=flat&labelColor=555) <a href=\"https://github.com/shanraisshan/claude-code-best-practice/stargazers\"><img src=\"https://img.shields.io/github/stars/shanraisshan/claude-code-best-practice?style=flat&label=%E2%98%85&labelColor=555&color=white\" alt=\"GitHub Stars\"></a><br>\n\n[![Best Practice](!/tags/best-practice.svg)](best-practice/) [![Implemented](!/tags/implemented.svg)](implementation/) [![Orchestration Workflow](!/tags/orchestration-workflow.svg)](orchestration-workflow/orchestration-workflow.md) [![Claude](!/tags/claude.svg)](https://code.claude.com/docs) [![Boris](!/tags/boris-cherny.svg)](#-tips-and-tricks) [![Community](!/tags/community.svg)](#-subscribe) ![Click on these badges below to see the actual sources](!/tags/click-badges.svg)<br>\n<img src=\"!/tags/a.svg\" height=\"14\"> = Agents · <img src=\"!/tags/c.svg\" height=\"14\"> = Commands · <img src=\"!/tags/s.svg\" height=\"14\"> = Skills\n\n<p align=\"center\">\n  <img src=\"!/claude-jumping.svg\" alt=\"Claude Code mascot jumping\" width=\"120\" height=\"100\"><br>\n  <a href=\"https://github.com/trending\"><img src=\"!/root/github-trending-day.svg\" alt=\"GitHub Trending #1 Repository Of The Day\"></a>\n</p>\n\n<p align=\"center\">\n  <img src=\"!/root/supported-label.svg\" alt=\"Supported by:\" height=\"34\">&nbsp;&nbsp;<a href=\""
     },
     {
       "id": "fastrepl__anarlog",
@@ -203,8 +206,30 @@
       "highlights": [],
       "how_to_use": [],
       "details": "Rune 原生 UI 框架",
-      "images": [],
-      "needs_curation": true
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/rune-poster.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/opencode/session-top.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/light/chat.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/anomalyco/rune/dev/demo/kit/diff-split-dark.png",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
+      "readme_excerpt": "# Rune\n\nA native GPU-rendered Rust UI framework for macOS, Windows, Linux, iOS, Android and the web, with its own renderer, text, layout and springs.\n\nEvery app can run headless, so an agent can render to PNG, dump the element tree and drive it with scripted input.\n\n<p align=\"center\">\n  <a href=\"demo/rune.mp4\">\n    <img src=\"demo/rune-poster.png\" alt=\"Rune in motion: real apps, rune-kit components and GPU effects\" width=\"100%\">\n  </a>\n</p>\n\n<p align=\"center\">\n  <img src=\"demo/opencode/session-top.png\" alt=\"A coding agent app built with Rune\" width=\"100%\">\n</p>\n\n<p align=\"center\">\n  <img src=\"demo/light/chat.png\" alt=\"Lit chat interface\" width=\"49%\">\n  <img src=\"demo/kit/diff-split-dark.png\" alt=\"Split diff component\" width=\"49%\">\n</p>\n<p align=\"center\">\n  <img src=\"demo/fx/liquid-metal.png\" alt=\"Liquid metal effect\" width=\"49%\">\n  <img src=\"demo/settings-dark.png\" alt=\"Settings window\" width=\"49%\">\n</p>\n\n```rust\nfn view(s: &State, _: &mut Cx<State>) -> El {\n    let t = tok::theme(true);\n    let label = text(if s.on { \"Lights on\" } else { \"Lights off\" })\n        .font(type_::TITLE).color(t.text);\n    let knob = el().key(\"knob\").size(18.0, 18.0).radius(9.0).fill(t.knob)\n        .absolute(if s.on { 18.0 } else { 2.0 }, 2.0);\n    let switch = el().key(\"switch\").role(\"switch\").label(\"Lights\").checked(s.on)\n        .focusable(true).size(38.0, 22.0).radius(11.0)\n        .fill(if s.on { tok::accent(0, true) } else { t.control_off })\n        .motion(motion::SNAPPY)\n        .on_press(|"
     },
     {
       "id": "kalil0321__reverse-api-engineer",
@@ -252,7 +277,8 @@
           "caption": "rae 自动将 Steam 图表页逆向为可用的 API 客户端"
         }
       ],
-      "needs_curation": false
+      "needs_curation": false,
+      "readme_excerpt": "<p align=\"center\"><a href=\"https://reverseapi.dev\"><img src=\"https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/reverse-api-banner.png\" width=\"100%\" alt=\"Turn websites into APIs\"></a></p>\n\n<p align=\"center\">English · <a href=\"https://github.com/kalil0321/reverse-api-engineer/blob/main/README.zh.md\">简体中文</a> · <a href=\"https://github.com/kalil0321/reverse-api-engineer/blob/main/README.tr.md\">Türkçe</a></p>\n\n<p align=\"center\">Say what you want from a website that has no API. Browse it yourself, or let an agent do it.<br>rae reads the requests behind the pages, writes a client in your language and checks that it works.</p>\n\n```bash\nuv tool install reverse-api-engineer\nreverse-api-engineer\n```\n\n<p align=\"center\">Runs on your machine, with the agents you already use: Claude Code, Codex, Cursor, OpenCode, Copilot and others.</p>\n\n<p align=\"center\"><b><a href=\"https://reverseapi.dev/docs/quick-start/\">Quick start</a></b> · <a href=\"https://reverseapi.dev/docs/\">Docs</a> · <a href=\"https://github.com/kalil0321/reverse-api-engineer/blob/main/CHANGELOG.md\">Changelog</a> · <a href=\"https://github.com/kalil0321/reverse-api-engineer/blob/main/CONTRIBUTING.md\">Contributing</a> · <a href=\"https://github.com/kalil0321/reverse-api-engineer/blob/main/LICENSE\">MIT license</a></p>\n\nrae [hides recognized credentials](https://reverseapi.dev/docs/configuration/agent/#hidden-credentials) from the model by default.\nUse [`purge`](https://reverseapi.dev/docs/configuration/outp"
     },
     {
       "id": "sickn33__agentic-awesome-skills",
@@ -296,7 +322,8 @@
           "caption": "Agentic Awesome Skills 项目标志"
         }
       ],
-      "needs_curation": false
+      "needs_curation": false,
+      "readme_excerpt": "<!-- registry-sync: version=23.6.0; skills=4009; stars=55413; updated_at=2026-12-27T20:03:02+00:00 -->\n# Agentic Awesome Skills | AI Skills & AAS Core\n\n<a href=\"https://www.star-history.com/sickn33/agentic-awesome-skills\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"https://api.star-history.com/badge?repo=sickn33/agentic-awesome-skills&amp;type=rank&amp;theme=dark\" /><source media=\"(prefers-color-scheme: light)\" srcset=\"https://api.star-history.com/badge?repo=sickn33/agentic-awesome-skills&amp;type=rank\" /><img width=\"32.25%\" alt=\"Agentic Awesome Skills global rank on Star History\" src=\"https://api.star-history.com/badge?repo=sickn33/agentic-awesome-skills&amp;type=rank\" /></picture></a>&#8201;<a href=\"assets/trending-global-2026-12-21.png\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/trending-global-dark.svg\" /><img width=\"32.25%\" alt=\"GitHub Trending daily, Global Peak #1 on December 21, 2026\" src=\"assets/trending-global-light.svg\" /></picture></a>&#8201;<a href=\"assets/trending-python-2026-12-21.png\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/trending-python-dark.svg\" /><img width=\"32.25%\" alt=\"GitHub Trending daily, Python Peak #1 on December 21, 2026\" src=\"assets/trending-python-light.svg\" /></picture></a><br>\n<a href=\"https://github.com/topics/skill-library?o=desc&amp;s=stars\"><picture><source media=\"(prefers-color-scheme: dark)\" srcset=\"assets/topic-dark.svg\" /><img width=\"32.25%\" alt=\"GITHUB TOPIC: Ski"
     },
     {
       "id": "HKUDS__Vibe-Trading",
@@ -344,7 +371,8 @@
           "caption": "财报、SEC 文件、估值与文档分析"
         }
       ],
-      "needs_curation": false
+      "needs_curation": false,
+      "readme_excerpt": "<p align=\"center\">\n  <b>English</b> | <a href=\"README_zh.md\">中文</a> | <a href=\"README_ja.md\">日本語</a> | <a href=\"README_ko.md\">한국어</a> | <a href=\"README_ar.md\">العربية</a> | <a href=\"README_es.md\">Español</a> | <a href=\"README_id.md\">Bahasa Indonesia</a>\n</p>\n\n<p align=\"center\">\n  <img src=\"assets/icon.png\" width=\"120\" alt=\"Vibe-Trading Logo\"/>\n</p>\n\n<h1 align=\"center\">Vibe-Trading: Your Personal Trading Agent</h1>\n\n<p align=\"center\">\n  <b>One Command to Empower Your Agent with Comprehensive Trading Capabilities</b>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://arxiv.org/abs/2611.24845\"><b>📄 Read the Technical Report</b>&nbsp; <img src=\"https://img.shields.io/badge/arXiv-2611.24845-B31B1B?style=flat&amp;logo=arxiv&amp;logoColor=white\" alt=\"arXiv: 2611.24845\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://x.com/Warren_Wu1\"><img src=\"https://img.shields.io/badge/Follow%20on%20X-Track%20the%20latest%20progress-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white\" alt=\"Follow on X – Track the latest progress\"></a>\n  <a href=\"https://haozhewu.substack.com\"><img src=\"https://img.shields.io/badge/Substack-Market%20research%20written%20with%20Vibe--Trading-FF6719?style=for-the-badge&amp;logo=substack&amp;logoColor=white\" alt=\"Substack – Market research written with Vibe-Trading\"></a>\n</p>\n\n<p align=\"center\">\n  <a href=\"https://www.star-history.com/HKUDS/Vibe-Trading\"><img src=\"https://api.star-history.com/badge?repo=HKUDS/Vibe-Trading&amp;type=trending\" height=\"55\" alt=\"Star Hist"
     },
     {
       "id": "NVIDIA__garak",
@@ -392,7 +420,8 @@
           "caption": "同一探针对 ChatGPT 的结果对比"
         }
       ],
-      "needs_curation": false
+      "needs_curation": false,
+      "readme_excerpt": "# garak, LLM vulnerability scanner\n\n*Generative AI Red-teaming & Assessment Kit*\n\n`garak` checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses. If you know `nmap` or `msf` / Metasploit Framework, garak does somewhat similar things.\n\n`garak` works with anything from a bare model to a full application with guardrails and tools around it. It combines static, dynamic, and adaptive probes.\n\n`garak`'s a free tool. We love developing it and are always interested in adding functionality to support applications. \n\n[![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)\n[![Tests/Linux](https://github.com/NVIDIA/garak/actions/workflows/test_linux.yml/badge.svg)](https://github.com/NVIDIA/garak/actions/workflows/test_linux.yml)\n[![Tests/Windows](https://github.com/NVIDIA/garak/actions/workflows/test_windows.yml/badge.svg)](https://github.com/NVIDIA/garak/actions/workflows/test_windows.yml)\n[![Tests/OSX](https://github.com/NVIDIA/garak/actions/workflows/test_macos.yml/badge.svg)](https://github.com/NVIDIA/garak/actions/workflows/test_macos.yml)\n[![Documentation Status](https://readthedocs.org/projects/garak/badge/?version=latest)](https://reference.garak.ai/)\n[![arXiv](https://img.shields.io/badge/cs.CL-arXiv%3A2406.11036-b31b1b.svg)]("
     },
     {
       "id": "openai__plugins",
@@ -412,7 +441,8 @@
       "how_to_use": [],
       "details": "OpenAI Plugins",
       "images": [],
-      "needs_curation": true
+      "needs_curation": true,
+      "readme_excerpt": "# Plugins\n\nThis repository contains a curated collection of Codex plugin examples.\n\nEach plugin lives under `plugins/<name>/` with a required\n`.codex-plugin/plugin.json` manifest and optional companion surfaces such as\n`skills/`, `.app.json`, `.mcp.json`, plugin-level `agents/`, `commands/`,\n`hooks.json`, `assets/`, and other supporting files.\n\nThe default marketplace lives at `.agents/plugins/marketplace.json` and points\nat the standard `plugins/` directory. API key login users have a separate\nmarketplace at `.agents/plugins/api_marketplace.json`.\n\nHighlighted richer examples in this repo include:\n\n- `plugins/figma` for `use_figma`, Code to Canvas, Code Connect, and design system rules\n- `plugins/notion` for planning, research, meetings, and knowledge capture\n- `plugins/build-ios-apps` for SwiftUI implementation, refactors, performance, and debugging\n- `plugins/build-macos-apps` for macOS SwiftUI/AppKit workflows, build/run/debug loops, and packaging guidance\n- `plugins/build-web-apps` for deployment, UI, payments, and database workflows\n- `plugins/expo` for Expo and React Native apps, SDK upgrades, EAS workflows, and Codex Run actions\n- `plugins/netlify`, `plugins/remotion`, and `plugins/google-slides` for additional public skill- and MCP-backed plugin bundles\n"
     },
     {
       "id": "google-gemini__gemini-skills",
@@ -475,7 +505,8 @@
           "caption": "照片时间线、相册与搜索界面"
         }
       ],
-      "needs_curation": false
+      "needs_curation": false,
+      "readme_excerpt": "<p align=\"center\"> \n  <br/>\n  <a href=\"https://opensource.org/license/agpl-v3\"><img src=\"https://img.shields.io/badge/License-AGPL_v3-blue.svg?color=3F51B5&style=for-the-badge&label=License&logoColor=000000&labelColor=ececec\" alt=\"License: AGPLv3\"></a>\n  <a href=\"https://discord.immich.app\">\n    <img src=\"https://img.shields.io/discord/979116623879368755.svg?label=Discord&logo=Discord&style=for-the-badge&logoColor=000000&labelColor=ececec\" alt=\"Discord\"/>\n  </a>\n  <br/>\n  <br/>\n</p>\n\n<p align=\"center\">\n  <picture>\n    <img\n      src=\"design/immich-logo-stacked-light.svg\"\n      alt=\"Immich Logo\"\n      width=\"300\"\n    />\n  </picture>\n</p>\n<h3 align=\"center\">High performance self-hosted photo and video management solution</h3>\n<br/>\n<a href=\"https://immich.app\">\n<img src=\"design/immich-screenshots.png\" title=\"Main Screenshot\">\n</a>\n<br/>\n\n<p align=\"center\">\n  <a href=\"readme_i18n/README_ca_ES.md\">Català</a>\n  <a href=\"readme_i18n/README_es_ES.md\">Español</a>\n  <a href=\"readme_i18n/README_fr_FR.md\">Français</a>\n  <a href=\"readme_i18n/README_it_IT.md\">Italiano</a>\n  <a href=\"readme_i18n/README_ja_JP.md\">日本語</a>\n  <a href=\"readme_i18n/README_ko_KR.md\">한국어</a>\n  <a href=\"readme_i18n/README_de_DE.md\">Deutsch</a>\n  <a href=\"readme_i18n/README_nl_NL.md\">Nederlands</a>\n  <a href=\"readme_i18n/README_tr_TR.md\">Türkçe</a>\n  <a href=\"readme_i18n/README_zh_CN.md\">简体中文</a>\n  <a href=\"readme_i18n/README_zh_TW.md\">正體中文</a>\n  <a href=\"readme_i18n/README_uk_UA.md\">Українська</a>\n  <a href=\"readme"
     },
     {
       "id": "0x4m4__hexstrike-ai",
@@ -494,8 +525,30 @@
       "highlights": [],
       "how_to_use": [],
       "details": "让 AI Agent 自主调用 150+ 安全工具的 MCP 服务",
-      "images": [],
-      "needs_curation": true
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/0x4m4/hexstrike-ai/master/assets/leaksapi-banner.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/0x4m4/hexstrike-ai/master/assets/hexstrike-logo.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/0x4m4/hexstrike-ai/master/assets/ott-logo.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/0x4m4/hexstrike-ai/master/assets/leaksapi-logo.png",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
+      "readme_excerpt": "<div align=\"center\">\n\n<img src=\"assets/hexstrike-logo.png\" alt=\"HexStrike AI Logo\" width=\"220\" style=\"margin-bottom: 20px;\"/>\n\n# HexStrike AI MCP Agents v6.0\n### AI-Powered MCP Cybersecurity Automation Platform\n\n[![Python](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/)\n[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)\n[![Security](https://img.shields.io/badge/Security-Penetration%20Testing-red.svg)](https://github.com/0x4m4/hexstrike-ai)\n[![MCP](https://img.shields.io/badge/MCP-Compatible-purple.svg)](https://github.com/0x4m4/hexstrike-ai)\n[![Version](https://img.shields.io/badge/Version-6.0.0-orange.svg)](https://github.com/0x4m4/hexstrike-ai/releases)\n[![Tools](https://img.shields.io/badge/Security%20Tools-150%2B-brightgreen.svg)](https://github.com/0x4m4/hexstrike-ai)\n[![Agents](https://img.shields.io/badge/AI%20Agents-12%2B-purple.svg)](https://github.com/0x4m4/hexstrike-ai)\n[![Stars](https://img.shields.io/github/stars/0x4m4/hexstrike-ai?style=social)](https://github.com/0x4m4/hexstrike-ai)\n\n**Advanced AI-powered penetration testing MCP framework with 150+ security tools and 12+ autonomous AI agents**\n\n**Owned & developed by [OTT Cybersecurity LLC](https://overthetop.ae/)**\n\n[📋 What's New](#whats-new-in-v60) • [🏗️ Architecture](#architecture-overview) • [🚀 Installation](#installation) • [🛠️ Features](#features) • [🤖 AI Agents](#ai-agents) • [📡 API Reference](#api-reference)\n\n</div>\n\n---\n\n<div align=\"center\">\n\n## Fol"
     },
     {
       "id": "deepseek-ai__3FS",
@@ -543,7 +596,8 @@
           "caption": "300 节点 KVCache 集群的实测带宽与延迟"
         }
       ],
-      "needs_curation": false
+      "needs_curation": false,
+      "readme_excerpt": "# Fire-Flyer File System (3FS)\n\n[![License](https://img.shields.io/badge/LICENSE-MIT-blue.svg)](LICENSE)\n[![Paper](https://img.shields.io/badge/Paper-PDF-b31b1b.svg)](docs/3fs_paper.pdf)\n\n> [!NOTE]\n> Compared with `main`, this `vnext` branch adds **erasure coding (EC)** support and a dedicated **[KVCache client](src/client/kvcache/lib/README.md)**. Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API.\n\nThe Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address the challenges of AI training and inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include:\n\n- Performance and Usability\n  - **Disaggregated Architecture**: Combines the throughput of thousands of SSDs and the network bandwidth of hundreds of storage nodes, enabling applications to access storage resources in a locality-oblivious manner.\n  - **Strong Consistency**: Implements Chain Replication with Apportioned Queries (CRAQ) for strong consistency, making application code simple and easy to reason about.\n  - **File Interfaces**: Develops stateless metadata services backed by a transactional key-value store (e.g., FoundationDB). The file interface is well known and used everywhere. There is no need to learn a new storage API.\n  - **High-Performance I/O Interfaces**: Provid"
     },
     {
       "id": "commaai__openpilot",
@@ -562,8 +616,15 @@
       "highlights": [],
       "how_to_use": [],
       "details": "机器人操作系统，赋能 300+ 车型的驾驶辅助",
-      "images": [],
-      "needs_curation": true
+      "images": [
+        {
+          "url": "https://github.com/commaai/openpilot/actions/workflows/tests.yaml/badge.svg",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
+      "readme_excerpt": "<div align=\"center\" style=\"text-align: center;\">\n\n<h1>openpilot</h1>\n\n<p>\n  <b>openpilot is an operating system for robotics.</b>\n  <br>\n  Currently, it upgrades the driver assistance system in 325+ supported cars.\n</p>\n\n<h3>\n  <a href=\"https://docs.comma.ai\">Docs</a>\n  <span> · </span>\n  <a href=\"https://docs.comma.ai/contributing/roadmap/\">Roadmap</a>\n  <span> · </span>\n  <a href=\"https://github.com/commaai/openpilot/blob/master/docs/CONTRIBUTING.md\">Contribute</a>\n  <span> · </span>\n  <a href=\"https://discord.comma.ai\">Community</a>\n  <span> · </span>\n  <a href=\"https://comma.ai/shop\">Try it on a comma four</a>\n</h3>\n\nQuick start: `bash <(curl -fsSL openpilot.comma.ai)`\n\n[![openpilot tests](https://github.com/commaai/openpilot/actions/workflows/tests.yaml/badge.svg)](https://github.com/commaai/openpilot/actions/workflows/tests.yaml)\n[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)\n[![X Follow](https://img.shields.io/twitter/follow/comma_ai)](https://x.com/comma_ai)\n[![Discord](https://img.shields.io/discord/469524606043160576)](https://discord.comma.ai)\n\n</div>\n\n<div align=\"center\">\n  <a href=\"https://youtu.be/nO-Zst9sWQY\" title=\"Introducing openpilot 1.0\"><img src=\"https://github.com/user-attachments/assets/927ba440-652b-4237-815d-94bccb292748\" alt=\"Introducing openpilot 1.0\" width=\"100%\"></a>\n</div>\n\n\n## Using openpilot in a car\n\nTo use openpilot in a car, you need four things:\n1. **Supported Device:** a comma four, available at [comma.ai/s"
     }
   ]
 }

@@ -1,6 +1,13 @@
 {
   "snapshots": [
     {
+      "date": "2026-12-28",
+      "period": "weekly",
+      "count": 15,
+      "top": "Ray-lea/Argus",
+      "generated_at": "2026-12-28 07:05"
+    },
+    {
       "date": "2026-12-27",
       "period": "weekly",
       "count": 15,
