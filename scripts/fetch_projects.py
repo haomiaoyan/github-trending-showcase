@@ -9,6 +9,7 @@ Stdlib only. Usage:
     python scripts/fetch_projects.py --all-vault            # scan all dated notes
     python scripts/fetch_projects.py --backfill             # build historical snapshots from Obsidian notes
     python scripts/fetch_projects.py --backfill-excerpts    # fill missing README excerpts/images in snapshots
+    python scripts/fetch_projects.py --clean-excerpts       # clean existing excerpts into readable prose (offline)
 
 History is stored as immutable per-date JSON files under data/snapshots/, indexed by
 data/index.json. No backend is needed: the Git repository itself is the archive.
@@ -38,6 +39,11 @@ INDEX_FILE = DATA_DIR / "index.json"
 IMAGE_DIR = ROOT / "assets" / "images"
 DEFAULT_VAULT = r"D:\0胡昊的文件\obsidian\GitHub热门项目（obsidian）\GitHub热门项目"
 DEFAULT_BRANCHES = ["main", "master"]
+ZH_READMES = (
+    "README.zh-CN.md", "README_zh-CN.md", "README.zh_CN.md", "README.zh.md",
+    "README_zh.md", "README.cn.md", "README_CN.md",
+)
+EN_READMES = ("README.md", "readme.md", "README.MD")
 TRENDING_URL = "https://github.com/trending?since=weekly"
 
 BADGE_HOSTS = (
@@ -272,7 +278,9 @@ def backfill_excerpts(token=None):
         except Exception:
             continue
         for p in d.get("projects", []):
-            if not (p.get("readme_excerpt") or "").strip() or not p.get("images"):
+            excerpt = (p.get("readme_excerpt") or "").strip()
+            raw_markdown = "[!" in excerpt or "](" in excerpt or "<img" in excerpt or excerpt.startswith("# ")
+            if p.get("needs_curation") or not excerpt or raw_markdown or len(excerpt) < 80 or not p.get("images"):
                 missing.add(p["repo"])
     print("Backfilling README excerpts/images for %d unique repos" % len(missing))
     cache = {}
@@ -280,9 +288,9 @@ def backfill_excerpts(token=None):
         print("[%d/%d] %s" % (i, len(missing), repo))
         meta = fetch_repo_meta(repo, token)
         branch = meta.get("default_branch") or "main"
-        readme, branch = fetch_readme(repo, branch, token)
+        readme, branch, _ = fetch_readme(repo, branch, token)
         cache[repo] = {
-            "excerpt": readme[:1500],
+            "excerpt": clean_readme_text(readme),
             "images": extract_images(readme, repo, branch) if readme else [],
         }
         time.sleep(0.15)
@@ -296,7 +304,9 @@ def backfill_excerpts(token=None):
             c = cache.get(p["repo"])
             if not c:
                 continue
-            if not (p.get("readme_excerpt") or "").strip() and c["excerpt"]:
+            excerpt = (p.get("readme_excerpt") or "").strip()
+            raw_markdown = "[!" in excerpt or "](" in excerpt or "<img" in excerpt or excerpt.startswith("# ")
+            if (p.get("needs_curation") or not excerpt or raw_markdown) and c["excerpt"]:
                 p["readme_excerpt"] = c["excerpt"]
                 changed = True
             if not p.get("images") and c["images"]:
@@ -306,6 +316,28 @@ def backfill_excerpts(token=None):
             fp.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
             print("Updated", fp.name)
     rebuild_index()
+
+
+def clean_existing_excerpts():
+    """Offline: clean raw markdown excerpts already stored in snapshots."""
+    if not SNAPSHOT_DIR.exists():
+        return
+    cleaned = 0
+    for fp in sorted(SNAPSHOT_DIR.glob("*.json")):
+        d = json.loads(fp.read_text(encoding="utf-8"))
+        changed = False
+        for p in d.get("projects", []):
+            e = p.get("readme_excerpt") or ""
+            if not e:
+                continue
+            new = clean_readme_text(e)
+            if new != e:
+                p["readme_excerpt"] = new
+                cleaned += 1
+                changed = True
+        if changed:
+            fp.write_text(json.dumps(d, ensure_ascii=False, indent=2), encoding="utf-8")
+    print("Cleaned %d excerpts" % cleaned)
 
 
 def fetch_repo_meta(repo, token=None):
@@ -318,17 +350,79 @@ def fetch_repo_meta(repo, token=None):
 
 
 def fetch_readme(repo, branch, token=None):
-    for b in ([branch] if branch else DEFAULT_BRANCHES):
-        for name in ("README.md", "readme.md", "README.MD"):
+    """Prefer Chinese README variants; return (text, branch, filename)."""
+    branches = [branch] if branch else DEFAULT_BRANCHES
+    for b in branches:
+        for name in ZH_READMES + EN_READMES:
             url = "https://raw.githubusercontent.com/%s/%s/%s" % (repo, b, name)
             try:
-                return http_get(url, token=token).decode("utf-8"), b
+                return http_get(url, token=token).decode("utf-8"), b, name
             except urllib.error.HTTPError as exc:
                 if exc.code == 404:
                     continue
             except Exception:
                 continue
-    return "", branch or DEFAULT_BRANCHES[0]
+    return "", branch or DEFAULT_BRANCHES[0], "README.md"
+
+
+BADGE_HOSTS_TEXT = re.compile(
+    r"shields\.io|badge|star-history|trendshift|contrib\.rocks|pepy\.tech|"
+    r"repobeats|weblate|readthedocs|discord\.gg|img\.shields", re.I)
+LANG_SWITCH_LINE = re.compile(
+    r"^\[(?:中文|简体中文|English|日本語|한국어|Français|Deutsch|Español|Русский|"
+    r"Português|Italiano|Türkçe|中文文档|English Docs)[^\]]*\]\(", re.I)
+
+
+def clean_readme_text(readme, limit=1200):
+    """Turn raw README markdown into clean, readable prose (no badges / syntax / code)."""
+    text = re.sub(r"<!--.*?-->", "", readme or "", flags=re.S)
+    text = re.sub(r"<(img|source|picture|br|hr|svg|script|style|iframe)\b[^>]*>", "", text, flags=re.I)
+    text = re.sub(r"</?[a-zA-Z][^>]*>", "", text)
+    text = re.sub(r"</?[a-zA-Z][^>]*$", "", text)  # trailing truncated tag from sliced excerpts
+    lines, in_code = [], False
+    for raw in text.splitlines():
+        stripped = raw.strip()
+        if stripped.startswith("```") or stripped.startswith("~~~"):
+            in_code = not in_code
+            continue
+        if in_code or not stripped:
+            continue
+        # Drop badge-only lines, keep any real text alongside badges
+        if BADGE_HOSTS_TEXT.search(stripped) and ("![" in stripped or "<img" in stripped):
+            residual = re.sub(r"\[!\[[^\]]*\]\([^)]*\)\]\([^)]*\)", "", stripped)
+            residual = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", residual)
+            residual = re.sub(r"<[^>]+>", "", residual).strip(" []()·|-:,")
+            if not residual or BADGE_HOSTS_TEXT.search(residual) or "![" in residual:
+                continue
+            stripped = residual
+        if LANG_SWITCH_LINE.match(stripped):
+            continue
+        if ("·" in stripped and stripped.count("·") >= 2 and len(stripped) < 160 and
+                re.search(r"中文|English|日本語|한국어|Français|Español|Türkçe|Русский", stripped, re.I)):
+            continue
+        # Naked links and truncated markdown syntax (common in sliced excerpts)
+        stripped = re.sub(r"\[\]\(https?://[^)]*\)?", "", stripped)
+        stripped = re.sub(r"!\[[^\]]*\]\(https?://\S*$", "", stripped)
+        stripped = re.sub(r"\]\(https?://\S*$", "", stripped)
+        # Remove markdown images and unwrap links to their visible label
+        stripped = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", stripped)
+        stripped = re.sub(r"\[([^\]]+)\]\([^)]*\)", r"\1", stripped)
+        stripped = re.sub(r"(\*\*|__|\*|_|`|~~)", "", stripped)
+        stripped = re.sub(r"^#{1,6}\s*", "", stripped)
+        stripped = re.sub(r"^>\s*", "", stripped)
+        stripped = re.sub(r"^\s*[-*+]\s+", "• ", stripped)
+        stripped = re.sub(r"^[\|\s:-]+$", "", stripped)
+        stripped = re.sub(r"\s+", " ", stripped).strip()
+        if len(stripped) < 2 or re.match(r"^https?://\S+$", stripped):
+            continue
+        if not lines or lines[-1] != stripped:
+            lines.append(stripped)
+    out = "\n\n".join(lines)
+    if len(out) > limit:
+        cut = out[:limit]
+        stop = max(cut.rfind("。"), cut.rfind("."), cut.rfind("\n\n"))
+        out = cut[:stop + 1] if stop > limit * 0.6 else cut + "…"
+    return out
 
 
 def extract_images(readme, repo, branch, limit=4):
@@ -425,6 +519,8 @@ def main():
     mode.add_argument("--backfill", action="store_true", help="Build historical snapshots from Obsidian notes")
     mode.add_argument("--backfill-excerpts", action="store_true",
                       help="Fill missing README excerpts and images in historical snapshots")
+    mode.add_argument("--clean-excerpts", action="store_true",
+                      help="Clean existing raw markdown excerpts into readable prose offline")
     ap.add_argument("--vault", default=DEFAULT_VAULT)
     ap.add_argument("--download-images", action="store_true")
     ap.add_argument("--token", default=os.environ.get("GITHUB_TOKEN"))
@@ -450,6 +546,9 @@ def main():
     if args.backfill_excerpts:
         backfill_excerpts(args.token)
         return
+    if args.clean_excerpts:
+        clean_existing_excerpts()
+        return
 
     if args.live:
         print("Fetching " + TRENDING_URL)
@@ -474,20 +573,20 @@ def main():
         old = existing.get(repo, {})
         meta = fetch_repo_meta(repo, args.token)
         branch = meta.get("default_branch") or old.get("branch") or "main"
-        readme, branch = fetch_readme(repo, branch, args.token)
+        readme, branch, readme_file = fetch_readme(repo, branch, args.token)
 
         project = {
             "id": repo.replace("/", "__"),
             "repo": repo,
             "url": "https://github.com/" + repo,
-            "readme_url": "https://github.com/" + repo + "/blob/" + branch + "/README.md",
+            "readme_url": "https://github.com/" + repo + "/blob/" + branch + "/" + readme_file,
             "rank": row["rank"],
             "gain": row["gain"],
             "source_date": row.get("date") or source_date,
             "language": meta.get("language") or old.get("language") or "",
             "stars": meta.get("stargazers_count") or old.get("stars") or 0,
             "forks": meta.get("forks_count") or old.get("forks") or 0,
-            "readme_excerpt": readme[:1500],
+            "readme_excerpt": clean_readme_text(readme),
         }
         if isinstance(project["stars"], int) and project["stars"] >= 1000:
             project["stars"] = "%.1fk" % (project["stars"] / 1000.0)

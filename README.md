@@ -22,7 +22,7 @@
 ## 数据来源与口径
 
 - 榜单来自 GitHub Trending 周榜，按 **本周真实新增 star** 排序（不是总星数）
-- 项目元数据来自 GitHub REST API，图片与结构化要点来自各项目 README
+- 项目元数据来自 GitHub REST API，图片与结构化要点来自各项目 README；抓取时**优先中文 README**（`README.zh-CN.md` 等），原文摘录会剔除徽章与 Markdown 语法，呈现为可读正文
 - 当前数据快照日期见页面顶部「榜单日期」
 - 每日自动更新由 GitHub Actions 完成，已有项目的中文结构化解读会被保留，新进项目会标记「待补充解读」并附 README 原文摘录
 - **历史榜单无需后端**：每期数据独立保存为 `data/snapshots/YYYY-MM-DD.json`，由 `data/index.json` 索引；Git 仓库本身就是归档存储，页面顶部可直接切换任意日期回看
