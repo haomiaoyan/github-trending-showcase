@@ -7,7 +7,9 @@
     category: '全部',
     imageOnly: false,
     view: 'grid',
-    selected: []
+    selected: [],
+    date: null,
+    snapshots: []
   };
 
   var $ = function (id) { return document.getElementById(id); };
@@ -46,7 +48,10 @@
 
   function renderHeader() {
     var d = state.data;
-    $('sourceLine').textContent = '榜单日期 ' + (d.source_date || '—') + ' · 口径：' + (d.source_metric || '本周真实新增 star');
+    var latest = state.snapshots.length ? state.snapshots[0].date : d.source_date;
+    var isHistory = latest && d.source_date && d.source_date !== latest;
+    $('sourceLine').textContent = '榜单日期 ' + (d.source_date || '—') +
+      (isHistory ? ' · 历史快照' : '') + ' · 口径：' + (d.source_metric || '本周真实新增 star');
     $('genLine').textContent = '数据生成 ' + (d.generated_at || '—');
     var total = d.projects.length;
     var imgCount = d.projects.filter(function (p) { return p.images && p.images.length; }).length;
@@ -68,6 +73,43 @@
         renderHeader(); renderCards();
       });
     });
+  }
+
+  function renderPeriodTabs() {
+    var tabs = $('periodTabs');
+    if (!state.snapshots.length) { tabs.hidden = true; return; }
+    tabs.hidden = false;
+    tabs.innerHTML = state.snapshots.map(function (s) {
+      return '<button type="button" class="period-tab' + (s.date === state.date ? ' active' : '') +
+        '" data-date="' + esc(s.date) + '">' + esc(s.date.slice(5)) +
+        '<span class="cnt">' + s.count + '</span></button>';
+    }).join('');
+    tabs.querySelectorAll('.period-tab').forEach(function (b) {
+      b.addEventListener('click', function () { loadSnapshot(b.getAttribute('data-date')); });
+    });
+  }
+
+  function loadSnapshot(date) {
+    var url = date ? 'data/snapshots/' + date + '.json' : 'data/projects.json';
+    return fetch(url)
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (d) {
+        state.data = d;
+        state.date = d.source_date || date;
+        state.selected = [];
+        updateCompareBtn();
+        renderPeriodTabs();
+        renderHeader();
+        renderCards();
+        var hint = $('periodHint');
+        var latest = state.snapshots.length ? state.snapshots[0].date : null;
+        var isHistory = latest && state.date && state.date !== latest;
+        hint.hidden = !isHistory;
+        if (isHistory) {
+          hint.textContent = '正在查看 ' + state.date +
+            ' 的历史榜单快照。早期项目尚未全部补充中文结构化解读与预览图，点击卡片可查看详情与 GitHub 链接。';
+        }
+      });
   }
 
   function filtered() {
@@ -109,12 +151,13 @@
     var img = firstImage(p);
     var checked = state.selected.indexOf(p.id) !== -1;
     var owner = (p.repo || '').split('/')[0];
-    return '<article class="card" data-id="' + esc(p.id) + '" style="--i:' + idx + '">' +
-      '<div class="card-preview">' + previewHTML(p, img) +
-        '<span class="preview-badge">#' + p.rank + '</span>' +
-        '<button type="button" class="card-pick' + (checked ? ' on' : '') + '" data-id="' + esc(p.id) +
-        '" title="' + (checked ? '取消对比' : '加入对比') + '" aria-label="加入对比">' + (checked ? '✓' : '+') + '</button>' +
-      '</div>' +
+    var textCard = !img;
+    var overlay = '<span class="preview-badge">#' + p.rank + '</span>' +
+      '<button type="button" class="card-pick' + (checked ? ' on' : '') + '" data-id="' + esc(p.id) +
+      '" title="' + (checked ? '取消对比' : '加入对比') + '" aria-label="加入对比">' + (checked ? '✓' : '+') + '</button>';
+    return '<article class="card' + (textCard ? ' text-card' : '') + '" data-id="' + esc(p.id) +
+      '" style="--i:' + idx + ';--fb-h:' + fallbackHeight(p) + 'px">' +
+      (textCard ? overlay : '<div class="card-preview">' + previewHTML(p, img) + overlay + '</div>') +
       '<div class="card-body">' +
         '<h3 class="card-title"><a href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(p.repo) + ' ↗</a></h3>' +
         '<p class="card-tagline">' + esc(p.tagline) + '</p>' +
@@ -278,12 +321,15 @@
   function boot() {
     initTheme();
     bindEvents();
-    fetch('data/projects.json')
-      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-      .then(function (d) {
-        state.data = d;
-        renderHeader();
-        renderCards();
+    fetch('data/index.json')
+      .then(function (r) { return r.ok ? r.json() : { snapshots: [] }; })
+      .catch(function () { return { snapshots: [] }; })
+      .then(function (idx) {
+        state.snapshots = (idx.snapshots || []).slice().sort(function (a, b) {
+          return b.date.localeCompare(a.date);
+        });
+        renderPeriodTabs();
+        return loadSnapshot(state.snapshots.length ? state.snapshots[0].date : null);
       })
       .catch(function (err) {
         $('gallery').innerHTML = '<p class="empty">数据加载失败：' + esc(err.message) + '<br>请通过 HTTP 服务打开此页面，而不是直接双击 index.html。</p>';

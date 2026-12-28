@@ -1,0 +1,510 @@
+{
+  "generated_at": "backfilled from Obsidian vault",
+  "source_date": "2026-12-22",
+  "source_period": "weekly",
+  "source_metric": "本周真实新增 star",
+  "projects": [
+    {
+      "id": "Ray-lea__Argus",
+      "repo": "Ray-lea/Argus",
+      "url": "https://github.com/Ray-lea/Argus",
+      "readme_url": "https://github.com/Ray-lea/Argus",
+      "rank": 1,
+      "gain": "+11,237",
+      "source_date": "2026-12-22",
+      "language": "Rust",
+      "stars": "38.8k",
+      "category": "系统工具",
+      "tagline": "Rust + GPUI 重写的现代 Windows 任务管理器，操作快一个数量级，还能回看 30 天资源历史。",
+      "features": [
+        "页面切换与排序 28–52 ms，冷启动 739 ms（系统任务管理器分别为 127–871 ms 与 2970 ms）",
+        "默认保留 30 天资源占用历史，可回看任一时刻最忙的进程",
+        "显示 CPU 温度与功耗、磁盘健康与 SMART 属性",
+        "内置文件占用、端口连接与资源泄漏提示"
+      ],
+      "use_cases": [
+        "排查间歇性卡顿：翻 30 天历史找出当时吃满资源的进程",
+        "定位某个文件被谁占用、某个端口被谁监听",
+        "监控 CPU 温度、功耗和 SSD 健康状态"
+      ],
+      "highlights": [
+        "Rust 直调 Windows 原生接口，GPUI Kit 原生界面，不是 Electron 套壳",
+        "图表曲线随屏幕刷新率连续流动",
+        "入选 GPUI Kit 官方精选应用，AGPL-3.0 自由软件"
+      ],
+      "how_to_use": [
+        "在 Releases 下载 Argus_0.9.1-x64-setup.exe 安装版（自动更新、有卸载入口）",
+        "想免安装可选 Argus_0.9.1-x64.exe 单文件便携版，但更新需手动替换",
+        "在设置中可开启替代系统任务管理器，以及内核传感器以读取 CPU 温度"
+      ],
+      "details": "Argus 是本周榜的常驻冠军。它不只是把系统任务管理器做得更好看，而是补上了 Windows 自带工具缺失的三类能力：长周期历史（30 天 vs 60 秒）、硬件读数（温度/功耗/SMART）和系统排查（文件占用/端口连接/资源泄漏）。README 中给出了与系统任务管理器的逐项中位耗时对比，空闲电脑上差距约 4–10 倍，繁忙时系统任务管理器排序要等 2.5 秒而 Argus 仍在 100 ms 内。基于 Rust 与 GPUI Kit 构建，内存占用以自身分配计约 33–40 MiB，但 0.9.1 版本在部分显卡驱动环境下会额外产生 150–250 MiB 的图形栈缓存，若在意可在「设置 → 动画」关闭硬件加速。",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/screenshot-dark.png",
+          "alt": "Argus 深色界面",
+          "caption": "进程页与顶部 CPU/内存/磁盘/网络/GPU 实时曲线"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/screenshot-light.png",
+          "alt": "Argus 浅色界面",
+          "caption": "浅色主题下的进程列表"
+        }
+      ],
+      "needs_curation": false
+    },
+    {
+      "id": "twobirdsfly__Hentai-Park",
+      "repo": "twobirdsfly/Hentai-Park",
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "readme_url": "https://github.com/twobirdsfly/Hentai-Park",
+      "rank": 2,
+      "gain": "+9,060",
+      "source_date": "2026-12-22",
+      "language": "TypeScript",
+      "stars": "24.2k",
+      "category": "其他",
+      "tagline": "跨平台内容聚合客户端",
+      "features": [],
+      "use_cases": [],
+      "highlights": [],
+      "how_to_use": [],
+      "details": "跨平台内容聚合客户端",
+      "images": [],
+      "needs_curation": true
+    },
+    {
+      "id": "BitterSecurity__Decepticon",
+      "repo": "BitterSecurity/Decepticon",
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "readme_url": "https://github.com/BitterSecurity/Decepticon",
+      "rank": 3,
+      "gain": "+8,514",
+      "source_date": "2026-12-22",
+      "language": "Python",
+      "stars": "22.3k",
+      "category": "AI 安全",
+      "tagline": "红队自主黑客 Agent",
+      "features": [],
+      "use_cases": [],
+      "highlights": [],
+      "how_to_use": [],
+      "details": "红队自主黑客 Agent",
+      "images": [],
+      "needs_curation": true
+    },
+    {
+      "id": "mattpocock__skills",
+      "repo": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "readme_url": "https://github.com/mattpocock/skills",
+      "rank": 4,
+      "gain": "+7,815",
+      "source_date": "2026-12-22",
+      "language": "Shell",
+      "stars": "355.2k",
+      "category": "Agent 生态",
+      "tagline": "Skills for Real Engineers",
+      "features": [],
+      "use_cases": [],
+      "highlights": [],
+      "how_to_use": [],
+      "details": "Skills for Real Engineers",
+      "images": [],
+      "needs_curation": true
+    },
+    {
+      "id": "Leonxlnx__cinetic",
+      "repo": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "readme_url": "https://github.com/Leonxlnx/cinetic",
+      "rank": 5,
+      "gain": "+6,203",
+      "source_date": "2026-12-22",
+      "language": "TypeScript",
+      "stars": "13.8k",
+      "category": "创意与动效",
+      "tagline": "给编码 Agent 的动效设计技能：一句 brief 生成带音乐、配音和可编辑源码的发布短片。",
+      "features": [
+        "Cinetic Studio 帮 Agent 写脚本、做动画、卡音乐并检查导出",
+        "交付成片的同时交付可修改的完整代码",
+        "3.1 新增文字内嵌镜头、沿路径弯曲排版、按人声逐词对齐",
+        "内置图形叙事、合成特效、节奏审查等导演指南与可运行示例"
+      ],
+      "use_cases": [
+        "为产品发布、功能演示或版本更新制作 20–60 秒宣传片",
+        "把复杂概念做成无旁白也能看懂的解释动画",
+        "用可编辑源码二次修改已有影片的配色、文案与节奏"
+      ],
+      "highlights": [
+        "默认 1920×1080 60fps，可自定义尺寸与时长",
+        "自带时序编辑器 Phrasing：拖单词到波形上即可对齐配音",
+        "提供 Codex / Claude Code 插件与独立 ZIP / .skill 下载"
+      ],
+      "how_to_use": [
+        "终端运行 npx skills add Leonxlnx/cinetic --skill cinetic-studio 安装技能",
+        "或在 Claude Code 中 /plugin marketplace add Leonxlnx/cinetic 后安装插件",
+        "给 Agent 一句 brief（如「做一个 20 秒功能片，含音乐与可编辑源码」）即可"
+      ],
+      "details": "Cinetic 把「用代码做电影级动效」封装成 Agent 可执行的技能包。与只输出视频的生成工具不同，它的核心卖点是成片 + 可编辑源码：你可以改一个词、换一个配色、重渲染单帧，甚至复用官方的 10 章节发布片源码。本地渲染依赖 Python 3.10+ 与 FFmpeg（libx264/ffprobe），并可用 numpy、scipy、skia-python 等做绘图、音频与审片。项目还附带可直接打开的交互式研究页（studies.html、phrasing.html），不装环境也能先在浏览器里体验动效与卡点。",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3.1-launch.gif",
+          "alt": "Cinetic 3.1 发布短片演示",
+          "caption": "40 秒 1080p60 发布片预览：文字与动画跟随光标流动"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif",
+          "alt": "Cinetic v3 发布片预览",
+          "caption": "初代 v3 发布片预览"
+        }
+      ],
+      "needs_curation": false
+    },
+    {
+      "id": "shanraisshan__claude-code-best-practice",
+      "repo": "shanraisshan/claude-code-best-practice",
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "readme_url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "rank": 6,
+      "gain": "+4,857",
+      "source_date": "2026-12-22",
+      "language": "HTML",
+      "stars": "76.2k",
+      "category": "Agent 生态",
+      "tagline": "从 vibe coding 到 agentic engineering：Claude Code 最佳实践、概念索引与工作流合集。",
+      "features": [
+        "系统梳理 Subagents、Commands、Skills、Hooks、MCP、Settings、Memory 等核心概念",
+        "给出 Command → Agent → Skill 的编排范式与官方/社区工作流对比",
+        "收录 84 条 Tips、视频/播客、报告、技能集与 Agent 集合",
+        "附带可运行示例 /weather-orchestrator 与实现目录"
+      ],
+      "use_cases": [
+        "把 Claude Code 从聊天式使用升级为工程化多 Agent 工作流",
+        "作为随查手册，了解 plan mode、上下文管理与权限设计",
+        "参考现成实现迁移到自己的项目"
+      ],
+      "highlights": [
+        "信息密度高，持续追踪新特性与社区生态",
+        "强调工程化实践而非提示词技巧",
+        "7.6 万星，兼具教程与社区雷达属性"
+      ],
+      "how_to_use": [
+        "按课程顺序阅读 concepts、workflows、tips 各章节",
+        "运行 claude 后执行 /weather-orchestrator 观察编排流程",
+        "参考 implementation/ 与 best-practice/ 迁移相关模式"
+      ],
+      "details": "这个仓库更像一门持续更新的「Claude Code 工程化课程」而非工具。它把零散的官方文档、社区经验和真实演示组织成概念索引、工作流编排与技巧库，重点讲清 Command、Agent、Skill 三者如何配合，以及 plan mode、上下文管理、hooks、权限与验证这些决定 Agent 能否稳定干活的关键环节。附带的 /weather-orchestrator 示例可以直接跑起来观察一次完整编排。",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/shanraisshan/claude-code-best-practice/main/orchestration-workflow/orchestration-workflow.gif",
+          "alt": "编排工作流演示",
+          "caption": "Command → Agent → Skill 的编排流程"
+        }
+      ],
+      "needs_curation": false
+    },
+    {
+      "id": "openai__plugins",
+      "repo": "openai/plugins",
+      "url": "https://github.com/openai/plugins",
+      "readme_url": "https://github.com/openai/plugins",
+      "rank": 7,
+      "gain": "+3,891",
+      "source_date": "2026-12-22",
+      "language": "JavaScript",
+      "stars": "12.7k",
+      "category": "其他",
+      "tagline": "OpenAI Plugins",
+      "features": [],
+      "use_cases": [],
+      "highlights": [],
+      "how_to_use": [],
+      "details": "OpenAI Plugins",
+      "images": [],
+      "needs_curation": true
+    },
+    {
+      "id": "horizon-rust__horizon",
+      "repo": "horizon-rust/horizon",
+      "url": "https://github.com/horizon-rust/horizon",
+      "readme_url": "https://github.com/horizon-rust/horizon",
+      "rank": 8,
+      "gain": "+3,261",
+      "source_date": "2026-12-22",
+      "language": "Rust",
+      "stars": "15.7k",
+      "category": "其他",
+      "tagline": "Minecraft 26.3 用 Rust 重写",
+      "features": [],
+      "use_cases": [],
+      "highlights": [],
+      "how_to_use": [],
+      "details": "Minecraft 26.3 用 Rust 重写",
+      "images": [],
+      "needs_curation": true
+    },
+    {
+      "id": "danieldaeschle__rusty-teams",
+      "repo": "danieldaeschle/rusty-teams",
+      "url": "https://github.com/danieldaeschle/rusty-teams",
+      "readme_url": "https://github.com/danieldaeschle/rusty-teams",
+      "rank": 9,
+      "gain": "+2,750",
+      "source_date": "2026-12-22",
+      "language": "Rust",
+      "stars": "3.7k",
+      "category": "其他",
+      "tagline": "原生 Microsoft Teams 聊天客户端",
+      "features": [],
+      "use_cases": [],
+      "highlights": [],
+      "how_to_use": [],
+      "details": "原生 Microsoft Teams 聊天客户端",
+      "images": [],
+      "needs_curation": true
+    },
+    {
+      "id": "google-gemini__gemini-skills",
+      "repo": "google-gemini/gemini-skills",
+      "url": "https://github.com/google-gemini/gemini-skills",
+      "readme_url": "https://github.com/google-gemini/gemini-skills",
+      "rank": 10,
+      "gain": "+2,247",
+      "source_date": "2026-12-22",
+      "language": "Python",
+      "stars": "7.7k",
+      "category": "Agent 生态",
+      "tagline": "Google 官方 Gemini API Skills",
+      "features": [],
+      "use_cases": [],
+      "highlights": [],
+      "how_to_use": [],
+      "details": "Google 官方 Gemini API Skills",
+      "images": [],
+      "needs_curation": true
+    },
+    {
+      "id": "commaai__openpilot",
+      "repo": "commaai/openpilot",
+      "url": "https://github.com/commaai/openpilot",
+      "readme_url": "https://github.com/commaai/openpilot",
+      "rank": 11,
+      "gain": "+2,104",
+      "source_date": "2026-12-22",
+      "language": "Python",
+      "stars": "66.5k",
+      "category": "系统工具",
+      "tagline": "机器人操作系统，赋能 300+ 车型的驾驶辅助",
+      "features": [],
+      "use_cases": [],
+      "highlights": [],
+      "how_to_use": [],
+      "details": "机器人操作系统，赋能 300+ 车型的驾驶辅助",
+      "images": [],
+      "needs_curation": true
+    },
+    {
+      "id": "fastrepl__anarlog",
+      "repo": "fastrepl/anarlog",
+      "url": "https://github.com/fastrepl/anarlog",
+      "readme_url": "https://github.com/fastrepl/anarlog",
+      "rank": 12,
+      "gain": "+2,079",
+      "source_date": "2026-12-22",
+      "language": "Rust",
+      "stars": "14.7k",
+      "category": "效率工具",
+      "tagline": "本地优先的开源 AI 会议记事本：无机器人入会、本地 SQLite、自带密钥，Granola 的原生替代。",
+      "features": [
+        "本地优先架构：会议记录存本地 SQLite，不依赖云端托管",
+        "Bot-free 采集，不派会议机器人进入通话",
+        "BYOK（自带模型密钥），支持离线整理与会后摘要",
+        "Rust + GPUI 原生桌面端，提供 macOS / Windows / Linux 构建"
+      ],
+      "use_cases": [
+        "私有会议记录与实时转写，避免敏感内容上传第三方",
+        "自动生成会议议程、行动项与摘要",
+        "对隐私/GDPR 有要求的团队会议归档"
+      ],
+      "highlights": [
+        "明确标注 EU & GDPR 合规与安全说明",
+        "macOS 可 Homebrew 一键安装，Windows 走 winget + Microsoft Store",
+        "MIT 许可，Rust/GPUI 桌面应用浪潮的代表之一"
+      ],
+      "how_to_use": [
+        "macOS 15+：brew install --cask anarlog",
+        "Windows 10/11 x64：先装 VCRedist，再 winget install --id XPDLN196NKSW10 --source msstore",
+        "Linux 按 README 的 Debian/Ubuntu 或 Arch 仓库命令安装，配置自己的模型密钥"
+      ],
+      "details": "anarlog 定位为「本地优先、开源的 AI 会议记事本」。它解决的是 Granola 类 AI 会议助手的隐私痛点：不向会议派入机器人，转录和摘要数据留在本地 SQLite，模型密钥由用户自带（BYOK）。桌面端用 Rust 与 GPUI 构建，避免 Electron 的资源开销。README 提供了演示动图（议程、实时转写、摘要同屏）以及各平台安装方式，并专门设有 EU & GDPR 与 Security 页面。Windows 与 Linux 目前为 beta 构建。",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/fastrepl/anarlog/main/assets/readme/anarlog-2.0-demo.gif",
+          "alt": "anarlog 2.0 演示",
+          "caption": "示例会议议程、实时转写与自动摘要"
+        }
+      ],
+      "needs_curation": false
+    },
+    {
+      "id": "sickn33__agentic-awesome-skills",
+      "repo": "sickn33/agentic-awesome-skills",
+      "url": "https://github.com/sickn33/agentic-awesome-skills",
+      "readme_url": "https://github.com/sickn33/agentic-awesome-skills",
+      "rank": 13,
+      "gain": "+1,921",
+      "source_date": "2026-12-22",
+      "language": "Python",
+      "stars": "55.2k",
+      "category": "Agent 生态",
+      "tagline": "3,900+ 可安装 AI Agent 技能库，由 Agent 自主比较与选择，不做排行榜推荐。",
+      "features": [
+        "每个技能是 skills/<name>/SKILL.md，提供可重复执行的工作流",
+        "AAS Core：本地目录发现、Agent 自主选择、只读栈校验与安装前计划预览",
+        "机器可读索引 skills_index.json + v1 schema，支持 MCP 与 CLI",
+        "20+ 按职业打包的技能集（Web Builder、Security、QA、DevOps 等）"
+      ],
+      "use_cases": [
+        "给 Claude Code / Codex / Cursor / Gemini CLI 补充标准化工作流",
+        "按角色一键安装整套技能（如安全工程师、前端全栈）",
+        "让 Agent 根据项目上下文自行挑技能并解释理由"
+      ],
+      "highlights": [
+        "核心原则：Core does not rank or recommend skills，选择权归 Agent",
+        "支持 gh skill install --pin v23.0.0 版本锁定",
+        "710+ 贡献者，曾被多项学术研究用作技能数据集",
+        "明确警告：结构校验通过 ≠ 语义合适或安全可用"
+      ],
+      "how_to_use": [
+        "浏览 aaskills.tech/core/ 或 CATALOG.md 找候选技能",
+        "gh skill preview sickn33/agentic-awesome-skills skills/brainstorming/SKILL.md@v23.0.0",
+        "gh skill install ... --agent codex --scope user --pin v23.0.0；或用 aas stack plan 先预览改动"
+      ],
+      "details": "AAS 是「awesome 列表」在 Agent 时代的形态升级：不是给 human 的链接清单，而是给 Agent 直接读取执行的 SKILL.md 技能文件库，当前收录 3,900+ 个技能。其 AAS Core 的设计哲学很克制——不排名、不推荐，只提供可发现的目录和只读校验，由 Agent 自己比较候选并解释选择。支持通过 GitHub CLI 安装单个技能并锁定版本，也有 MCP 客户端与 20+ 职业打包集。注意：不要把全部技能导入本地技能目录，会导致上下文膨胀和行为冲突。",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/apps/core-remote/plugin/assets/aas-logo.png",
+          "alt": "AAS 标志",
+          "caption": "Agentic Awesome Skills 项目标志"
+        }
+      ],
+      "needs_curation": false
+    },
+    {
+      "id": "0x4m4__hexstrike-ai",
+      "repo": "0x4m4/hexstrike-ai",
+      "url": "https://github.com/0x4m4/hexstrike-ai",
+      "readme_url": "https://github.com/0x4m4/hexstrike-ai",
+      "rank": 14,
+      "gain": "+1,794",
+      "source_date": "2026-12-22",
+      "language": "Python",
+      "stars": "16.3k",
+      "category": "AI 安全",
+      "tagline": "让 AI Agent 自主调用 150+ 安全工具的 MCP 服务",
+      "features": [],
+      "use_cases": [],
+      "highlights": [],
+      "how_to_use": [],
+      "details": "让 AI Agent 自主调用 150+ 安全工具的 MCP 服务",
+      "images": [],
+      "needs_curation": true
+    },
+    {
+      "id": "HKUDS__Vibe-Trading",
+      "repo": "HKUDS/Vibe-Trading",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "readme_url": "https://github.com/HKUDS/Vibe-Trading",
+      "rank": 15,
+      "gain": "+1,452",
+      "source_date": "2026-12-22",
+      "language": "Python",
+      "stars": "44.0k",
+      "category": "金融与数据",
+      "tagline": "Agent 原生的个人交易与研究工作台：把金融问题变成研报、回测、模拟组合与授权实盘。",
+      "features": [
+        "市场研究：财报、SEC 文件、ETF 持仓、DCF、可比估值与文档上传分析",
+        "量化研究：Alpha Zoo、跨市场回测、Options Lab、组合风险与归因",
+        "交易与组合：Paper trading、Shadow Account、券商连接与授权实盘",
+        "协作复用：Desk 多 Agent 研究团队、定时任务、版本化研究产物"
+      ],
+      "use_cases": [
+        "股票/加密/期货市场研究与财报解读",
+        "策略回测、因子评估、期权与组合风险分析",
+        "模拟盘或影子账户验证，再过渡到授权券商交易"
+      ],
+      "highlights": [
+        "25 个市场数据源与智能回退，强调来源、日期与证据可追溯",
+        "20 个券商连接器，区分只读/模拟/授权实盘，带 kill switch",
+        "同时提供 Web、CLI、API 与 MCP 入口"
+      ],
+      "how_to_use": [
+        "pip install vibe-trading-ai",
+        "vibe-trading init 初始化配置",
+        "vibe-trading 启动交互式 CLI；或用 docker compose up --build 启动 Web 版"
+      ],
+      "details": "Vibe-Trading 由港大数据科学实验室（HKUDS）推出，把「用 AI 做投资研究」从聊天问答升级为完整工作台：数据层接 25 个市场源并保留出处与日期，研究层支持多 Agent 团队协作与版本化产物，验证层有回测/因子/期权实验室，执行层通过 20 个券商连接器区分只读、模拟与授权实盘并提供紧急停止开关。它不是荐股工具，而是把研究—验证—复盘流程工程化的平台。",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/HKUDS/Vibe-Trading/main/assets/stargazers/carousel.gif",
+          "alt": "Vibe-Trading 功能轮播",
+          "caption": "市场研究、量化实验室、组合与交易界面预览"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/HKUDS/Vibe-Trading/main/assets/feature-market-research-card.svg",
+          "alt": "市场研究能力",
+          "caption": "财报、SEC 文件、估值与文档分析"
+        }
+      ],
+      "needs_curation": false
+    },
+    {
+      "id": "deepseek-ai__3FS",
+      "repo": "deepseek-ai/3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "readme_url": "https://github.com/deepseek-ai/3FS",
+      "rank": 16,
+      "gain": "+830",
+      "source_date": "2026-12-22",
+      "language": "C++",
+      "stars": "12.9k",
+      "category": "AI 基础设施",
+      "tagline": "DeepSeek 开源的高性能分布式文件系统，专为 AI 训练与推理的 I/O 瓶颈设计。",
+      "features": [
+        "解耦架构聚合上千块 SSD 与数百存储节点带宽，应用无需感知数据位置",
+        "CRAQ 链复制实现强一致；无状态元数据服务 + FoundationDB",
+        "提供 FUSE、USRBIO（用户态环形 I/O）及原生文件/对象客户端",
+        "vnext 分支新增纠删码与专用 KVCache 客户端"
+      ],
+      "use_cases": [
+        "大规模训练的数据准备、Dataloader 随机读与并行 checkpoint",
+        "推理阶段用 SSD 替代 DRAM 存储 KVCache，显著降本扩容",
+        "构建 AI 集群共享存储层"
+      ],
+      "highlights": [
+        "240 节点生产集群读带宽峰值 4.67 TiB/s、写峰值 3.23 TiB/s",
+        "300 节点 KVCache 集群存约 100 PiB，读带宽峰值 10.8 TiB/s，命中率 95%+",
+        "MIT 许可，附技术论文与完整部署文档"
+      ],
+      "how_to_use": [
+        "准备 x86_64（SSE4.2/AVX2）或 ARM64 LSE 主机与 RDMA 网络",
+        "用仓库自带的 Ubuntu 24.04 Docker 构建环境编译",
+        "按 Filesystem demo / KVCache demo / Docker Compose / systemd 指南部署"
+      ],
+      "details": "3FS（Fire-Flyer File System）是 DeepSeek 自研并开源的分布式文件系统，解决「GPU 算得快、数据喂不进去」的问题。它把 SSD 与 RDMA 网络聚成共享存储池，用 CRAQ 保证强一致，用标准文件接口降低使用门槛，并用 USRBIO 绕开 FUSE 开销。README 给出了真实生产集群数据：240 节点训练集群聚合读平均 0.96 TiB/s、峰值 4.67 TiB/s；300 节点 KVCache 集群读峰值 10.8 TiB/s、中位读延迟 14.7 ms，命中率约 95–97.6%。面向大规模 AI 基础设施，个人机器不适合部署，但架构与论文是学习材料。",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/deepseek-ai/3FS/vnext/docs/images/3fs_architecture.png",
+          "alt": "3FS 架构图",
+          "caption": "存储集群与客户端架构"
+        },
+        {
+          "url": "https://raw.githubusercontent.com/deepseek-ai/3FS/vnext/docs/images/kvcache_bw_latency.png",
+          "alt": "KVCache 带宽与延迟",
+          "caption": "300 节点 KVCache 集群的实测带宽与延迟"
+        }
+      ],
+      "needs_curation": false
+    }
+  ]
+}

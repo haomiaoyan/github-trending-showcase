@@ -7,6 +7,10 @@ Stdlib only. Usage:
     python scripts/fetch_projects.py --live --download-images
     python scripts/fetch_projects.py --date 2026-12-27      # from an Obsidian note
     python scripts/fetch_projects.py --all-vault            # scan all dated notes
+    python scripts/fetch_projects.py --backfill             # build historical snapshots from Obsidian notes
+
+History is stored as immutable per-date JSON files under data/snapshots/, indexed by
+data/index.json. No backend is needed: the Git repository itself is the archive.
 
 Design:
   - Existing curated fields (tagline/features/use_cases/how_to_use/details/...) are
@@ -28,6 +32,8 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
+SNAPSHOT_DIR = DATA_DIR / "snapshots"
+INDEX_FILE = DATA_DIR / "index.json"
 IMAGE_DIR = ROOT / "assets" / "images"
 DEFAULT_VAULT = r"D:\0胡昊的文件\obsidian\GitHub热门项目（obsidian）\GitHub热门项目"
 DEFAULT_BRANCHES = ["main", "master"]
@@ -113,6 +119,131 @@ def read_vault_notes(vault, single_date=None):
             r["source_note"] = str(fp)
             result.append(r)
     return result
+
+
+def parse_note_table(text):
+    """Parse full weekly rows (rank, repo, language, gain, stars, tagline) from a note."""
+    # If the note has both daily and weekly sections, keep only the weekly section.
+    weekly = re.split(r"(?m)^# GitHub 本周热门", text, maxsplit=1)
+    if len(weekly) > 1:
+        text = "# GitHub 本周热门" + weekly[1]
+    rows = []
+    for line in text.splitlines():
+        m = re.match(r"^\|\s*(\d+)\s*\|\s*\[?([A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+)\]?", line)
+        if not m:
+            continue
+        cells = [c.strip() for c in line.split("|")]
+        def cell(i):
+            return cells[i].replace("**", "").strip() if len(cells) > i else ""
+        lang = cell(3)
+        if lang in ("—", "-", ""):
+            lang = ""
+        rows.append({
+            "rank": int(m.group(1)),
+            "repo": m.group(2),
+            "language": lang,
+            "gain": cell(4),
+            "stars": cell(5),
+            "tagline": cell(6),
+        })
+    return rows
+
+
+def write_snapshot(payload):
+    """Persist one dated snapshot and rebuild the date index."""
+    SNAPSHOT_DIR.mkdir(parents=True, exist_ok=True)
+    date = payload["source_date"]
+    (SNAPSHOT_DIR / (date + ".json")).write_text(
+        json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    rebuild_index()
+    print("Wrote snapshot %s (%d projects)" % (date, len(payload.get("projects", []))))
+
+
+def rebuild_index():
+    if not SNAPSHOT_DIR.exists():
+        return
+    entries = []
+    for fp in SNAPSHOT_DIR.glob("*.json"):
+        try:
+            d = json.loads(fp.read_text(encoding="utf-8"))
+            projs = d.get("projects", [])
+            entries.append({
+                "date": d.get("source_date") or fp.stem,
+                "period": d.get("source_period", "weekly"),
+                "count": len(projs),
+                "top": projs[0]["repo"] if projs else "",
+                "generated_at": d.get("generated_at", ""),
+            })
+        except Exception:
+            continue
+    entries.sort(key=lambda e: e["date"], reverse=True)
+    INDEX_FILE.write_text(json.dumps({"snapshots": entries}, ensure_ascii=False, indent=2), encoding="utf-8")
+    print("Indexed %d snapshots" % len(entries))
+
+
+def guess_category(text):
+    """Lightweight keyword category for historical rows without curated metadata."""
+    t = (text or "").lower()
+    rules = [
+        ("AI 安全", ("安全", "黑客", "渗透", "红队", "漏洞", "攻防", "pentest", "garak")),
+        ("AI 基础设施", ("大模型", "推理", "llm", "训练", "模型", "文件系统", "kvcache", "gpu", "分布式", "3fs")),
+        ("Agent 生态", ("agent", "技能", "skill", "bot", "工作流", "编排", "claude", "codex", "openworker")),
+        ("创意与动效", ("动效", "视频", "图像", "画图", "设计", "ui", "3d", "人体模型", "电影", "直播")),
+        ("自托管", ("自托管", "相册", "crm", "nas", "私有")),
+        ("系统工具", ("任务管理器", "系统", "windows", "桌面", "终端", "shell")),
+        ("开发工具", ("代码", "编程", "api", "数据库", "编译器", "开发", "编辑器", "框架", "git")),
+    ]
+    for cat, kws in rules:
+        if any(k in t for k in kws):
+            return cat
+    return "其他"
+
+
+def backfill_from_vault(vault, curated_by_repo):
+    """Generate historical snapshots from Obsidian dated notes, no network needed."""
+    root = Path(vault)
+    files = sorted(root.glob("*/*.md"))
+    for fp in files:
+        date = fp.stem
+        if not re.match(r"^\d{4}-\d{2}-\d{2}$", date):
+            continue
+        rows = parse_note_table(fp.read_text(encoding="utf-8"))
+        if not rows:
+            continue
+        projects = []
+        for r in rows:
+            repo = r["repo"]
+            curated = curated_by_repo.get(repo, {})
+            full = bool(curated.get("features") or curated.get("how_to_use"))
+            p = {
+                "id": repo.replace("/", "__"),
+                "repo": repo,
+                "url": "https://github.com/" + repo,
+                "readme_url": "https://github.com/" + repo,
+                "rank": r["rank"],
+                "gain": r["gain"],
+                "source_date": date,
+                "language": curated.get("language") or r["language"],
+                "stars": curated.get("stars") or r["stars"] or 0,
+                "category": curated.get("category") or guess_category(r["tagline"]),
+                "tagline": curated.get("tagline") or r["tagline"] or "",
+                "features": curated.get("features", []),
+                "use_cases": curated.get("use_cases", []),
+                "highlights": curated.get("highlights", []),
+                "how_to_use": curated.get("how_to_use", []),
+                "details": curated.get("details") or r["tagline"] or "该期项目暂无详细中文解读。",
+                "images": curated.get("images", []),
+                "needs_curation": not full,
+            }
+            projects.append(p)
+        payload = {
+            "generated_at": "backfilled from Obsidian vault",
+            "source_date": date,
+            "source_period": "weekly",
+            "source_metric": "本周真实新增 star",
+            "projects": projects,
+        }
+        write_snapshot(payload)
 
 
 def fetch_repo_meta(repo, token=None):
@@ -229,6 +360,7 @@ def main():
     mode.add_argument("--live", action="store_true", help="Fetch current GitHub trending weekly page")
     mode.add_argument("--date", help="Single date YYYY-MM-DD from Obsidian vault")
     mode.add_argument("--all-vault", action="store_true", help="Scan all dated notes in Obsidian vault")
+    mode.add_argument("--backfill", action="store_true", help="Build historical snapshots from Obsidian notes")
     ap.add_argument("--vault", default=DEFAULT_VAULT)
     ap.add_argument("--download-images", action="store_true")
     ap.add_argument("--token", default=os.environ.get("GITHUB_TOKEN"))
@@ -247,6 +379,10 @@ def main():
                 existing[p["repo"]] = p
         except Exception:
             pass
+
+    if args.backfill:
+        backfill_from_vault(args.vault, existing)
+        return
 
     if args.live:
         print("Fetching " + TRENDING_URL)
@@ -328,6 +464,7 @@ def main():
     out.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
     pending = sum(1 for p in projects if p.get("needs_curation"))
     print("Wrote %s (%d projects, %d pending curation)" % (out, len(projects), pending))
+    write_snapshot(payload)
 
 
 if __name__ == "__main__":

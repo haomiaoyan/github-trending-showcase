@@ -36,6 +36,7 @@
 
   <main class="wrap">
     <div class="toolbar">
+      <div class="period-row" id="periodTabs" aria-label="榜单期次"></div>
       <div class="search-box">
         <input type="search" id="searchInput" placeholder="搜索项目、功能、场景或语言…" autocomplete="off">
       </div>
@@ -50,6 +51,7 @@
       </div>
     </div>
 
+    <p class="period-hint" id="periodHint" hidden></p>
     <div id="gallery" class="gallery" aria-live="polite"></div>
     <p class="empty" id="emptyState" hidden>没有匹配的项目，试试清空筛选条件。</p>
   </main>

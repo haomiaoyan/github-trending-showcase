@@ -17,7 +17,7 @@
 - **使用方法** — 带编号的上手步骤
 - **项目地址** — GitHub 主页与 README 直达链接
 
-页面支持关键词搜索、领域筛选、仅看有预览图、卡片/列表视图切换、勾选 2–4 个项目并排对比，以及深浅主题。
+页面采用小红书式瀑布流排布，支持**按日期回看历史期次**、关键词搜索、领域筛选、仅看有预览图、卡片/列表视图切换、勾选 2–4 个项目并排对比，以及深浅主题。
 
 ## 数据来源与口径
 
@@ -25,6 +25,7 @@
 - 项目元数据来自 GitHub REST API，图片与结构化要点来自各项目 README
 - 当前数据快照日期见页面顶部「榜单日期」
 - 每日自动更新由 GitHub Actions 完成，已有项目的中文结构化解读会被保留，新进项目会标记「待补充解读」并附 README 原文摘录
+- **历史榜单无需后端**：每期数据独立保存为 `data/snapshots/YYYY-MM-DD.json`，由 `data/index.json` 索引；Git 仓库本身就是归档存储，页面顶部可直接切换任意日期回看
 
 ## 本地运行
 
@@ -40,7 +41,7 @@ python -m http.server 8765
 
 ### 自动更新（已启用）
 
-`.github/workflows/update.yml` 每天 UTC 01:00（北京时间 09:00）自动运行，也可在 Actions 页手动点击 `Run workflow`。流程：抓取当前 Trending 周榜 → 刷新排名与元数据 → 提取 README 图片 → 更新 `data/projects.json` → 自动提交推送 → Pages 自动发布。
+`.github/workflows/update.yml` 每天 UTC 01:00（北京时间 09:00）自动运行，也可在 Actions 页手动点击 `Run workflow`。流程：抓取当前 Trending 周榜 → 刷新排名与元数据 → 提取 README 图片 → 更新 `data/projects.json` 并新增当日快照 `data/snapshots/YYYY-MM-DD.json` → 重建 `data/index.json` → 自动提交推送 → Pages 自动发布。
 
 ### 手动更新
 
@@ -53,6 +54,9 @@ python scripts/fetch_projects.py --date 2026-12-27
 
 # 把 README 图片下载到本地 assets/images/
 python scripts/fetch_projects.py --live --download-images
+
+# 从 Obsidian 归档笔记回填全部历史快照
+python scripts/fetch_projects.py --backfill
 ```
 
 脚本仅使用 Python 标准库，支持 `GITHUB_TOKEN` 环境变量提高 API 限额。
@@ -79,7 +83,9 @@ python scripts/fetch_projects.py --live --download-images
 │   ├── app.js                      # 搜索、筛选、对比、详情渲染
 │   └── images/                     # 可选：本地化的 README 图片
 ├── data/
-│   └── projects.json               # 结构化项目数据
+│   ├── projects.json               # 最新一期结构化项目数据
+│   ├── index.json                  # 历史期次索引（日期、项目数、榜首）
+│   └── snapshots/                  # 每期独立快照 YYYY-MM-DD.json
 ├── scripts/
 │   └── fetch_projects.py           # 采集与合并脚本（标准库）
 └── .github/workflows/update.yml    # 每日自动更新工作流
