@@ -1,0 +1,254 @@
+(function () {
+  'use strict';
+
+  var state = {
+    data: { projects: [] },
+    query: '',
+    category: '全部',
+    imageOnly: false,
+    view: 'grid',
+    selected: []
+  };
+
+  var $ = function (id) { return document.getElementById(id); };
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+
+  var LANG_COLORS = {
+    Rust: '#dea584', TypeScript: '#3178c6', Python: '#3572A5', JavaScript: '#f1e05a',
+    Cpp: '#f34b7d', 'C++': '#f34b7d', HTML: '#e34c26', Shell: '#89e051', Go: '#00ADD8'
+  };
+
+  function langColor(lang) { return LANG_COLORS[lang] || '#8b93a7'; }
+
+  function firstImage(p) {
+    if (!p.images || !p.images.length) return null;
+    return p.images[0].local || p.images[0].url;
+  }
+
+  function initTheme() {
+    var saved = localStorage.getItem('gt-theme');
+    if (saved) document.documentElement.setAttribute('data-theme', saved);
+    else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+      document.documentElement.setAttribute('data-theme', 'dark');
+    }
+    $('themeBtn').addEventListener('click', function () {
+      var cur = document.documentElement.getAttribute('data-theme');
+      var next = cur === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      localStorage.setItem('gt-theme', next);
+    });
+  }
+
+  function renderHeader() {
+    var d = state.data;
+    $('sourceLine').textContent = '榜单日期 ' + (d.source_date || '—') + ' · 口径：' + (d.source_metric || '本周真实新增 star');
+    $('genLine').textContent = '数据生成 ' + (d.generated_at || '—');
+    var total = d.projects.length;
+    var imgCount = d.projects.filter(function (p) { return p.images && p.images.length; }).length;
+    var cats = {};
+    d.projects.forEach(function (p) { cats[p.category] = (cats[p.category] || 0) + 1; });
+    $('stats').innerHTML =
+      '<div class="stat"><div class="num">' + total + '</div><div class="label">精选项目</div></div>' +
+      '<div class="stat"><div class="num">' + Object.keys(cats).length + '</div><div class="label">领域分类</div></div>' +
+      '<div class="stat"><div class="num">' + imgCount + '</div><div class="label">含效果预览</div></div>';
+
+    var names = ['全部'].concat(Object.keys(cats).sort());
+    $('categoryFilters').innerHTML = names.map(function (n) {
+      return '<button type="button" class="chip' + (n === state.category ? ' active' : '') +
+        '" data-cat="' + esc(n) + '">' + esc(n) + (n === '全部' ? '' : ' ' + cats[n]) + '</button>';
+    }).join('');
+    $('categoryFilters').querySelectorAll('.chip').forEach(function (b) {
+      b.addEventListener('click', function () {
+        state.category = b.getAttribute('data-cat');
+        renderHeader(); renderCards();
+      });
+    });
+  }
+
+  function filtered() {
+    var q = state.query.trim().toLowerCase();
+    return state.data.projects.filter(function (p) {
+      if (state.category !== '全部' && p.category !== state.category) return false;
+      if (state.imageOnly && !(p.images && p.images.length)) return false;
+      if (!q) return true;
+      var hay = [p.repo, p.category, p.language, p.tagline, p.details]
+        .concat(p.features || [], p.use_cases || [], p.highlights || []).join(' ').toLowerCase();
+      return hay.indexOf(q) !== -1;
+    });
+  }
+
+  function previewHTML(p, img) {
+    if (img) {
+      return '<img src="' + esc(img) + '" alt="' + esc(p.repo) + ' 效果预览" loading="lazy" referrerpolicy="no-referrer"' +
+        ' onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'flex\'">' +
+        '<div class="preview-fallback" style="display:none"><div class="glyph">' + esc(p.category.slice(0, 1)) +
+        '</div><div class="cap">预览图暂时无法加载，点击查看详情</div></div>';
+    }
+    return '<div class="preview-fallback"><div class="glyph">' + esc(p.category.slice(0, 1)) +
+      '</div><div class="cap">' + esc(p.category) + ' · 暂无 README 截图</div></div>';
+  }
+
+  function renderCards() {
+    var list = filtered();
+    var gallery = $('gallery');
+    gallery.className = 'gallery' + (state.view === 'list' ? ' list-view' : '');
+    $('emptyState').hidden = list.length > 0;
+    gallery.innerHTML = list.map(function (p) {
+      var img = firstImage(p);
+      var checked = state.selected.indexOf(p.id) !== -1;
+      return '<article class="card" data-id="' + esc(p.id) + '">' +
+        '<div class="card-preview">' + previewHTML(p, img) +
+        '<span class="preview-badge">#' + p.rank + ' · ' + esc(p.gain) + '</span></div>' +
+        '<div class="card-body">' +
+          '<div class="card-top">' +
+            '<span class="rank">#' + p.rank + '</span>' +
+            '<div class="meta">' +
+              (p.language ? '<span><span class="lang-dot" style="background:' + langColor(p.language) + '"></span> ' + esc(p.language) + '</span>' : '') +
+              '<span>⭐ ' + esc(p.stars) + '</span><span>' + esc(p.category) + '</span>' +
+            '</div>' +
+          '</div>' +
+          '<h3 class="card-title"><a href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(p.repo) + ' ↗</a></h3>' +
+          '<p class="card-tagline">' + esc(p.tagline) + '</p>' +
+          '<ul class="card-features">' + (p.features || []).slice(0, 2).map(function (f) {
+            return '<li>' + esc(f) + '</li>';
+          }).join('') + '</ul>' +
+          '<div class="card-foot">' +
+            '<div class="links">' +
+              '<button type="button" class="btn btn-ghost detail-btn" data-id="' + esc(p.id) + '">查看详情</button>' +
+              '<a href="' + esc(p.url) + '" target="_blank" rel="noopener">GitHub</a>' +
+            '</div>' +
+            '<label><input type="checkbox" class="cmp-check" data-id="' + esc(p.id) + '"' + (checked ? ' checked' : '') + '> 对比</label>' +
+          '</div>' +
+        '</div></article>';
+    }).join('');
+
+    gallery.querySelectorAll('.detail-btn').forEach(function (b) {
+      b.addEventListener('click', function () { openDetail(b.getAttribute('data-id')); });
+    });
+    gallery.querySelectorAll('.cmp-check').forEach(function (c) {
+      c.addEventListener('click', function (e) { e.stopPropagation(); });
+      c.addEventListener('change', function () {
+        var id = c.getAttribute('data-id');
+        if (c.checked) {
+          if (state.selected.length >= 4) { c.checked = false; return; }
+          state.selected.push(id);
+        } else {
+          state.selected = state.selected.filter(function (x) { return x !== id; });
+        }
+        updateCompareBtn();
+      });
+    });
+  }
+
+  function updateCompareBtn() {
+    $('compareCount').textContent = state.selected.length;
+    $('compareBtn').disabled = state.selected.length < 2;
+  }
+
+  function ul(items, cls) {
+    return '<ul' + (cls ? ' class="' + cls + '"' : '') + '>' + (items || []).map(function (x) {
+      return '<li>' + esc(x) + '</li>';
+    }).join('') + '</ul>';
+  }
+
+  function openDetail(id) {
+    var p = state.data.projects.filter(function (x) { return x.id === id; })[0];
+    if (!p) return;
+    var imgs = (p.images || []).map(function (im) {
+      var src = im.local || im.url;
+      return '<figure><img src="' + esc(src) + '" alt="' + esc(im.alt || p.repo) + '" loading="lazy" referrerpolicy="no-referrer"' +
+        ' onerror="this.parentElement.style.display=\'none\'">' +
+        (im.caption ? '<figcaption>' + esc(im.caption) + '</figcaption>' : '') + '</figure>';
+    }).join('');
+    $('modalBody').innerHTML =
+      '<h2 id="modalTitle">' + esc(p.repo) + '</h2>' +
+      '<p class="modal-sub">#' + p.rank + ' · ' + esc(p.gain) + ' · ' + esc(p.language || '—') +
+      ' · ⭐ ' + esc(p.stars) + ' · ' + esc(p.category) + '</p>' +
+      '<p class="tagline-box">' + esc(p.tagline) + '</p>' +
+      (imgs ? '<div class="section"><h3>效果预览</h3><div class="gallery-grid">' + imgs + '</div></div>' : '') +
+      '<div class="section"><h3>核心功能</h3>' + ul(p.features) + '</div>' +
+      '<div class="section"><h3>适用场景</h3>' + ul(p.use_cases) + '</div>' +
+      '<div class="section"><h3>详细介绍</h3><p>' + esc(p.details) + '</p></div>' +
+      '<div class="section"><h3>主要特点</h3>' + ul(p.highlights) + '</div>' +
+      '<div class="section"><h3>使用方法</h3>' + ul(p.how_to_use, 'steps') + '</div>' +
+      '<div class="modal-links">' +
+        '<a class="btn btn-primary" href="' + esc(p.url) + '" target="_blank" rel="noopener">打开项目主页 ↗</a>' +
+        '<a class="btn btn-outline" href="' + esc(p.readme_url) + '" target="_blank" rel="noopener">阅读 README ↗</a>' +
+      '</div>';
+    $('detailModal').hidden = false;
+    $('detailModal').querySelector('.modal').scrollTop = 0;
+    document.body.style.overflow = 'hidden';
+  }
+
+  function openCompare() {
+    var items = state.selected.map(function (id) {
+      return state.data.projects.filter(function (p) { return p.id === id; })[0];
+    }).filter(Boolean);
+    if (items.length < 2) return;
+    var rows = [
+      ['一句话定位', function (p) { return '<p>' + esc(p.tagline) + '</p>'; }],
+      ['分类 / 语言', function (p) { return esc(p.category) + ' · ' + esc(p.language || '—'); }],
+      ['本周新增', function (p) { return '<span class="gain">' + esc(p.gain) + '</span> · ⭐ ' + esc(p.stars); }],
+      ['核心功能', function (p) { return ul(p.features); }],
+      ['适用场景', function (p) { return ul(p.use_cases); }],
+      ['主要特点', function (p) { return ul(p.highlights); }],
+      ['上手步骤', function (p) { return ul(p.how_to_use, 'steps'); }],
+      ['项目地址', function (p) { return '<a href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(p.repo) + ' ↗</a>'; }]
+    ];
+    var html = '<table class="compare-table"><thead><tr><th>对比维度</th>' +
+      items.map(function (p) { return '<th><a href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(p.repo) + ' ↗</a></th>'; }).join('') +
+      '</tr></thead><tbody>' + rows.map(function (r) {
+        return '<tr><th>' + r[0] + '</th>' + items.map(function (p) { return '<td>' + r[1](p) + '</td>'; }).join('') + '</tr>';
+      }).join('') + '</tbody></table>';
+    $('compareBody').innerHTML = html;
+    $('compareModal').hidden = false;
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeModals() {
+    $('detailModal').hidden = true;
+    $('compareModal').hidden = true;
+    document.body.style.overflow = '';
+  }
+
+  function bindEvents() {
+    $('searchInput').addEventListener('input', function (e) { state.query = e.target.value; renderCards(); });
+    $('imageOnly').addEventListener('change', function (e) { state.imageOnly = e.target.checked; renderCards(); });
+    document.querySelectorAll('.view-switch button').forEach(function (b) {
+      b.addEventListener('click', function () {
+        state.view = b.getAttribute('data-view');
+        document.querySelectorAll('.view-switch button').forEach(function (x) { x.classList.toggle('active', x === b); });
+        renderCards();
+      });
+    });
+    $('compareBtn').addEventListener('click', openCompare);
+    $('modalClose').addEventListener('click', closeModals);
+    $('compareClose').addEventListener('click', closeModals);
+    [$('detailModal'), $('compareModal')].forEach(function (m) {
+      m.addEventListener('click', function (e) { if (e.target === m) closeModals(); });
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') closeModals(); });
+  }
+
+  function boot() {
+    initTheme();
+    bindEvents();
+    fetch('data/projects.json')
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (d) {
+        state.data = d;
+        renderHeader();
+        renderCards();
+      })
+      .catch(function (err) {
+        $('gallery').innerHTML = '<p class="empty">数据加载失败：' + esc(err.message) + '<br>请通过 HTTP 服务打开此页面，而不是直接双击 index.html。</p>';
+      });
+  }
+
+  boot();
+})();

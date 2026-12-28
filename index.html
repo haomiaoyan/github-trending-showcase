@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GitHub 热门项目速览 · 看得懂的开源榜单</title>
+  <meta name="description" content="结构化展示 GitHub Trending 项目：一句话定位、核心功能、适用场景、效果预览、详细介绍与上手步骤。">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <div>
+          <h1>GitHub 热门项目速览</h1>
+          <p class="brand-sub" id="sourceLine">加载中…</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <button type="button" class="btn btn-ghost" id="themeBtn" title="切换主题">◐ 主题</button>
+        <a class="btn btn-ghost" href="https://github.com/trending?since=weekly" target="_blank" rel="noopener">原榜单 ↗</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="intro">
+    <div class="wrap intro-inner">
+      <div class="intro-text">
+        <h2>不打开仓库，也能看懂它在做什么</h2>
+        <p>每个项目都从 README 中提炼了一句话定位、核心功能、适用场景、效果预览与上手步骤。按本周真实新增 star 排序，便于快速浏览和对比。</p>
+      </div>
+      <div class="stats" id="stats"></div>
+    </div>
+  </section>
+
+  <main class="wrap">
+    <div class="toolbar">
+      <div class="search-box">
+        <input type="search" id="searchInput" placeholder="搜索项目、功能、场景或语言…" autocomplete="off">
+      </div>
+      <div class="filter-row" id="categoryFilters"></div>
+      <div class="toolbar-right">
+        <label class="inline-check"><input type="checkbox" id="imageOnly"> 仅看有预览图</label>
+        <div class="view-switch" role="group" aria-label="视图切换">
+          <button type="button" class="active" data-view="grid">卡片</button>
+          <button type="button" data-view="list">列表</button>
+        </div>
+        <button type="button" class="btn btn-outline" id="compareBtn" disabled>对比 (<span id="compareCount">0</span>)</button>
+      </div>
+    </div>
+
+    <div id="gallery" class="gallery" aria-live="polite"></div>
+    <p class="empty" id="emptyState" hidden>没有匹配的项目，试试清空筛选条件。</p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>数据来自 GitHub Trending 与项目 README，按本周真实新增 star 排序。</span>
+      <span id="genLine"></span>
+    </div>
+  </footer>
+
+  <div class="modal-backdrop" id="detailModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button type="button" class="modal-close" id="modalClose" aria-label="关闭">×</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <div class="modal-backdrop" id="compareModal" hidden>
+    <div class="modal compare-modal" role="dialog" aria-modal="true" aria-labelledby="compareTitle">
+      <button type="button" class="modal-close" id="compareClose" aria-label="关闭">×</button>
+      <h2 id="compareTitle">项目对比</h2>
+      <div id="compareBody" class="compare-body"></div>
+    </div>
+  </div>
+
+  <script src="assets/app.js"></script>
+</body>
+</html>
