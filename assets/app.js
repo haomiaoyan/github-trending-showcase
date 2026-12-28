@@ -151,12 +151,17 @@
     return 180 + (h % 5) * 26;
   }
 
-  function previewHTML(p, img) {
+  function previewHTML(p, img, idx) {
     var fbStyle = ' style="--fb-h:' + fallbackHeight(p) + 'px' + (img ? ';display:none' : '') + '"';
     var fb = '<div class="preview-fallback"' + fbStyle + '><div class="glyph">' + esc(p.category.slice(0, 1)) +
       '</div><div class="cap">' + (img ? '预览图暂时无法加载' : esc(p.category) + ' · 暂无 README 截图') + '</div></div>';
     if (img) {
-      return '<img src="' + esc(img) + '" alt="' + esc(p.repo) + ' 效果预览" loading="lazy" referrerpolicy="no-referrer"' +
+      var eager = idx < 8;
+      return '<img class="preview-img" src="' + esc(img) + '" alt="' + esc(p.repo) + ' 效果预览"' +
+        ' loading="' + (eager ? 'eager' : 'lazy') + '"' +
+        (eager ? ' fetchpriority="high"' : '') +
+        ' decoding="async" referrerpolicy="no-referrer"' +
+        ' onload="this.classList.add(\'loaded\')"' +
         ' onerror="this.style.display=\'none\';this.nextElementSibling.style.display=\'flex\'">' + fb;
     }
     return fb;
@@ -178,7 +183,7 @@
       '" title="' + (checked ? '取消对比' : '加入对比') + '" aria-label="加入对比">' + (checked ? '✓' : '+') + '</button>';
     return '<article class="card' + (textCard ? ' text-card' : '') + '" data-id="' + esc(p.id) +
       '" style="--i:' + idx + ';--fb-h:' + fallbackHeight(p) + 'px">' +
-      (textCard ? overlay : '<div class="card-preview">' + previewHTML(p, img) + overlay + '</div>') +
+      (textCard ? overlay : '<div class="card-preview">' + previewHTML(p, img, idx) + overlay + '</div>') +
       '<div class="card-body">' +
         '<h3 class="card-title"><a href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(p.repo) + ' ↗</a></h3>' +
         '<p class="card-tagline">' + esc(p.tagline) + '</p>' +
@@ -227,6 +232,9 @@
         b.title = checked ? '取消对比' : '加入对比';
         updateCompareBtn();
       });
+    });
+    gallery.querySelectorAll('.preview-img').forEach(function (im) {
+      if (im.complete && im.naturalWidth > 0) im.classList.add('loaded');
     });
   }
 
