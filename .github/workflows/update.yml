@@ -1,0 +1,45 @@
+name: Daily trending refresh
+
+on:
+  schedule:
+    - cron: '0 1 * * *'   # 01:00 UTC = 09:00 Beijing time
+  workflow_dispatch:     # allow manual trigger from Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trending-refresh
+  cancel-in-progress: true
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Fetch trending + refresh metadata
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+          LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
+          LLM_MODEL: ${{ secrets.LLM_MODEL }}
+        run: python scripts/fetch_projects.py --live
+
+      - name: Commit changes
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/projects.json
+          if git diff --cached --quiet; then
+            echo "No data changes today."
+            exit 0
+          fi
+          git commit -m "chore: refresh trending data $(date -u +%Y-%m-%d)"
+          git push

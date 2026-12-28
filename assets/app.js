@@ -110,6 +110,7 @@
             '<div class="meta">' +
               (p.language ? '<span><span class="lang-dot" style="background:' + langColor(p.language) + '"></span> ' + esc(p.language) + '</span>' : '') +
               '<span>⭐ ' + esc(p.stars) + '</span><span>' + esc(p.category) + '</span>' +
+              (p.needs_curation ? '<span class="pending-tag">待补充解读</span>' : '') +
             '</div>' +
           '</div>' +
           '<h3 class="card-title"><a href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(p.repo) + ' ↗</a></h3>' +
@@ -171,11 +172,14 @@
       ' · ⭐ ' + esc(p.stars) + ' · ' + esc(p.category) + '</p>' +
       '<p class="tagline-box">' + esc(p.tagline) + '</p>' +
       (imgs ? '<div class="section"><h3>效果预览</h3><div class="gallery-grid">' + imgs + '</div></div>' : '') +
-      '<div class="section"><h3>核心功能</h3>' + ul(p.features) + '</div>' +
-      '<div class="section"><h3>适用场景</h3>' + ul(p.use_cases) + '</div>' +
+      (p.needs_curation ? '<p class="pending-note">该项目由每日自动任务抓取，中文结构化解读待补充。以下为 README 原文摘录。</p>' : '') +
+      (p.features && p.features.length ? '<div class="section"><h3>核心功能</h3>' + ul(p.features) + '</div>' : '') +
+      (p.use_cases && p.use_cases.length ? '<div class="section"><h3>适用场景</h3>' + ul(p.use_cases) + '</div>' : '') +
       '<div class="section"><h3>详细介绍</h3><p>' + esc(p.details) + '</p></div>' +
-      '<div class="section"><h3>主要特点</h3>' + ul(p.highlights) + '</div>' +
-      '<div class="section"><h3>使用方法</h3>' + ul(p.how_to_use, 'steps') + '</div>' +
+      ((!p.features || !p.features.length) && p.readme_excerpt ?
+        '<div class="section"><h3>README 摘录</h3><pre class="readme-excerpt">' + esc(p.readme_excerpt.slice(0, 1200)) + '</pre></div>' : '') +
+      (p.highlights && p.highlights.length ? '<div class="section"><h3>主要特点</h3>' + ul(p.highlights) + '</div>' : '') +
+      (p.how_to_use && p.how_to_use.length ? '<div class="section"><h3>使用方法</h3>' + ul(p.how_to_use, 'steps') + '</div>' : '') +
       '<div class="modal-links">' +
         '<a class="btn btn-primary" href="' + esc(p.url) + '" target="_blank" rel="noopener">打开项目主页 ↗</a>' +
         '<a class="btn btn-outline" href="' + esc(p.readme_url) + '" target="_blank" rel="noopener">阅读 README ↗</a>' +
