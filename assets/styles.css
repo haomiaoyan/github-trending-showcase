@@ -114,6 +114,7 @@ a:hover{text-decoration:underline}
 .period-count{margin-left:auto;font-size:12px;color:var(--muted)}
 .period-hint{font-size:12px;color:var(--muted);margin:0 0 14px;padding:9px 13px;border-radius:10px;
   background:var(--surface-2);border:1px solid var(--border);display:flex;align-items:center;gap:8px}
+.period-hint[hidden]{display:none}
 .period-hint::before{content:"i";display:inline-flex;align-items:center;justify-content:center;width:16px;height:16px;
   border-radius:50%;background:var(--accent-soft);color:var(--accent);font-size:11px;font-weight:700;flex:none}
 .search-box{flex:1 1 260px;min-width:220px;position:relative}
@@ -228,13 +229,20 @@ a:hover{text-decoration:underline}
   border-radius:var(--radius-sm);padding:12px;font-size:12px;line-height:1.6;max-height:260px;overflow:auto;
   font-family:ui-monospace,SFMono-Regular,Consolas,monospace;margin:0}
 
-.gallery.list-view .card{flex-direction:row;align-items:stretch}
-.gallery.list-view .card-preview{width:200px;flex:none;border-radius:11px 0 0 11px}
-.gallery.list-view .card-preview img{max-height:none;height:100%;object-fit:cover}
-.gallery.list-view .card-body{padding:12px 16px;justify-content:center}
-.gallery.list-view .card-tagline{-webkit-line-clamp:3}
+.gallery.list-view .card{flex-direction:row;align-items:center;min-height:96px}
+.gallery.list-view .card-preview{width:132px;height:72px;flex:none;margin:10px 0 10px 10px;
+  border-radius:8px;align-self:center}
+.gallery.list-view .card-preview img{width:100%;height:100%;min-height:0;max-height:none;
+  object-fit:cover;object-position:top center}
+.gallery.list-view .preview-fallback{height:100%;padding:6px}
+.gallery.list-view .preview-fallback .glyph{font-size:20px}
+.gallery.list-view .preview-fallback .cap{font-size:10px}
+.gallery.list-view .card-body{padding:10px 14px;flex:1;min-width:0;justify-content:center}
+.gallery.list-view .card.text-card .card-body{min-height:0;padding:10px 14px}
+.gallery.list-view .card-title{font-size:14px;-webkit-line-clamp:1;margin-bottom:3px}
+.gallery.list-view .card-tagline{-webkit-line-clamp:2;margin-bottom:6px}
+.gallery.list-view .card-foot{position:static;margin-top:0}
 .gallery.list-view .card-pick{display:none}
-.gallery.list-view .card-foot{position:absolute;right:16px;bottom:12px}
 
 .empty{text-align:center;color:var(--muted);padding:60px 0}
 .site-footer{border-top:1px solid var(--border);background:var(--surface);color:var(--muted);font-size:12px}
@@ -289,9 +297,10 @@ a:hover{text-decoration:underline}
   .card-body{padding:8px 10px 10px}
   .card-title{font-size:13.5px}
   .card-tagline{font-size:12px}
-  .gallery.list-view .card{flex-direction:column}
-  .gallery.list-view .card-preview{width:100%;border-radius:11px 11px 0 0}
-  .gallery.list-view .card-preview img{height:auto;max-height:320px}
-  .gallery.list-view .card-foot{position:static;margin-top:8px}
+  .gallery.list-view .card{min-height:84px}
+  .gallery.list-view .card-preview{width:96px;height:62px;margin:8px 0 8px 8px}
+  .gallery.list-view .card-body{padding:8px 10px}
+  .gallery.list-view .card.text-card .card-body{padding:8px 10px}
+  .gallery.list-view .card-tagline{-webkit-line-clamp:1;margin-bottom:4px}
   .modal{padding:22px 18px}
 }
