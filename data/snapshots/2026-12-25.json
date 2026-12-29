@@ -187,7 +187,8 @@
           "caption": "示例会议议程、实时转写与自动摘要"
         }
       ],
-      "needs_curation": false
+      "needs_curation": false,
+      "readme_excerpt": "anarlog\n\nThe local-first, open-source AI notepad for meetings.\n\nWebsite\n\n&nbsp;•&nbsp;\n\nDownload\n\n&nbsp;•&nbsp;\n\nDocs\n\n&nbsp;•&nbsp;\n\nEU &amp; GDPR\n\n&nbsp;•&nbsp;\n\nSecurity\n\n&nbsp;•&nbsp;\n\nDiscord\n\n&nbsp;•&nbsp;\n\nr/anarlog\n\n&nbsp;•&nbsp;\n\n@anarlogapp\n\nOn macOS 15 or later:\n\nOn Windows 10 or 11, x64 (beta), in PowerShell:\n\nThe first command adds the Microsoft Visual C++ runtime that anarlog needs. The second installs anarlog from Microsoft Store.\n\nOn Linux (beta), copy the commands for Debian and Ubuntu, Arch Linux, or another distribution.\n\nWindows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install.\n\nanarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database.\n\nIf anarlog fits how you work, star the repository. It helps other people find it.\n\nInstall\n\n| Platform | How to install | Status |\n\n| macOS 15 or later (Apple Silicon or Intel) | brew install --cask anarlog, or the DMG from anarlog.so/download | |\n"
     },
     {
       "id": "anomalyco__rune",
@@ -229,7 +230,7 @@
         }
       ],
       "needs_curation": true,
-      "readme_excerpt": "Rune\n\nA native GPU-rendered Rust UI framework for macOS, Windows, Linux, iOS, Android and the web, with its own renderer, text, layout and springs.\n\nEvery app can run headless, so an agent can render to PNG, dump the element tree and drive it with scripted input."
+      "readme_excerpt": "Rune\n\nA native GPU-rendered Rust UI framework for macOS, Windows, Linux, iOS, Android and the web, with its own renderer, text, layout and springs.\n\nEvery app can run headless, so an agent can render to PNG, dump the element tree and drive it with scripted input.\n\nUse it with your agent\n\nGive your coding agent this repo (or load skills/rune/SKILL.md). Have it start from examples/hello, the examples index, and crates/rune/README.md, then check its own work headlessly by rendering PNGs and inspecting the element tree.\n\nBuild me a with Rune (github.com/anomalyco/rune). Start from examples/hello and check your work headlessly.\n\nAdd it\n\nRune is pre-release. Pin a rev of dev; dev is never rewritten. Rune ships zero vendored crates\n\nand requires no [patch.crates-io] entries in downstream workspaces. See\n\nDepending on Rune for details. To build from an internal\n\nmirror or without network, see\n\nFrom a mirror or without network; every\n\nRune line must use the same URL as well as the same rev, and\n\nscripts/checkrunepins.py checks that on each bump.\n\nOn Windows, the MSVC toolchain (x8664-pc-windows-msvc, rustup's default) needs only the Visual\n\nStudio C++ build tools rustup asks for."
     },
     {
       "id": "kalil0321__reverse-api-engineer",
@@ -442,7 +443,7 @@
       "details": "OpenAI Plugins",
       "images": [],
       "needs_curation": true,
-      "readme_excerpt": "Plugins\n\nThis repository contains a curated collection of Codex plugin examples.\n\nEach plugin lives under plugins// with a required\n\n.codex-plugin/plugin.json manifest and optional companion surfaces such as\n\nskills/, .app.json, .mcp.json, plugin-level agents/, commands/,\n\nhooks.json, assets/, and other supporting files.\n\nThe default marketplace lives at .agents/plugins/marketplace.json and points\n\nat the standard plugins/ directory. API key login users have a separate\n\nmarketplace at .agents/plugins/apimarketplace.json.\n\nHighlighted richer examples in this repo include:\n\n• plugins/figma for usefigma, Code to Canvas, Code Connect, and design system rules\n\n• plugins/notion for planning, research, meetings, and knowledge capture\n\n• plugins/build-ios-apps for SwiftUI implementation, refactors, performance, and debugging\n\n• plugins/build-macos-apps for macOS SwiftUI/AppKit workflows, build/run/debug loops, and packaging guidance\n\n• plugins/build-web-apps for deployment, UI, payments, and database workflows\n\n• plugins/expo for Expo and React Native apps, SDK upgrades, EAS workflows, and Codex Run actions"
+      "readme_excerpt": "Plugins\n\nThis repository contains a curated collection of Codex plugin examples.\n\nEach plugin lives under plugins// with a required\n\n.codex-plugin/plugin.json manifest and optional companion surfaces such as\n\nskills/, .app.json, .mcp.json, plugin-level agents/, commands/,\n\nhooks.json, assets/, and other supporting files.\n\nThe default marketplace lives at .agents/plugins/marketplace.json and points\n\nat the standard plugins/ directory. API key login users have a separate\n\nmarketplace at .agents/plugins/apimarketplace.json.\n\nHighlighted richer examples in this repo include:\n\n• plugins/figma for usefigma, Code to Canvas, Code Connect, and design system rules\n\n• plugins/notion for planning, research, meetings, and knowledge capture\n\n• plugins/build-ios-apps for SwiftUI implementation, refactors, performance, and debugging\n\n• plugins/build-macos-apps for macOS SwiftUI/AppKit workflows, build/run/debug loops, and packaging guidance\n\n• plugins/build-web-apps for deployment, UI, payments, and database workflows\n\n• plugins/expo for Expo and React Native apps, SDK upgrades, EAS workflows, and Codex Run actions\n"
     },
     {
       "id": "google-gemini__gemini-skills",
@@ -462,7 +463,8 @@
       "how_to_use": [],
       "details": "Google 官方 Gemini API Skills",
       "images": [],
-      "needs_curation": true
+      "needs_curation": true,
+      "readme_excerpt": "Gemini API skills\n\nA library of skills for the Gemini API, SDK and model interactions.\n\nAbout\n\nLLMs have fixed knowledge, being trained at a specific point in time. Software\n\ndev is fast paced and changes often, where new libraries are launched every day\n\nand best practices evolve quickly.\n\nThis leaves a knowledge gap that language models can't solve on their own. For\n\nexample, models don't know about themselves when they're trained, and they\n\naren't necessarily aware of subtle changes in best practices (like [thought\n\ncirculation](https://aistudio.google.com/docs/thought-signatures.md)) or SDK\n\nchanges.\n\nSkills are a lightweight technique for adding\n\nrelevant context to your agents. This repo contains skills related to building\n\napps powered by the Gemini API.\n\nPerformance\n\nOur evaluations found that adding this skill improved an agent's ability to\n\ngenerate correct API code following best practices to 87% with Gemini 3 Flash\n\nand 96% with Gemini 3.1 Pro. For more details, see our blog post:\n\n[Closing the knowledge gap with agent skills\n\nSkills in this repo\n\n[!IMPORTANT]\n\nThe vertex-ai-api-dev skill has moved to\n\n[skills/cloud/gemini-api\n\n| Skill | Description |\n"
     },
     {
       "id": "immich-app__immich",
@@ -548,7 +550,7 @@
         }
       ],
       "needs_curation": true,
-      "readme_excerpt": "HexStrike AI MCP Agents v6.0\n\nAI-Powered MCP Cybersecurity Automation Platform\n\nAdvanced AI-powered penetration testing MCP framework with 150+ security tools and 12+ autonomous AI agents\n\nOwned & developed by OTT Cybersecurity LLC\n\n📋 What's New • 🏗️ Architecture • 🚀 Installation • 🛠️ Features • 🤖 AI Agents • 📡 API Reference\n\nFol"
+      "readme_excerpt": "HexStrike AI MCP Agents v6.0\n\nAI-Powered MCP Cybersecurity Automation Platform\n\nAdvanced AI-powered penetration testing MCP framework with 150+ security tools and 12+ autonomous AI agents\n\nOwned & developed by [OTT Cybersecurity LLC\n\n📋 What's New • 🏗️ Architecture • 🚀 Installation • 🛠️ Features • 🤖 AI Agents • 📡 API Reference\n\nFollow Our Social Accounts\n\n&nbsp;&nbsp;\n\nArchitecture Overview\n\nHexStrike AI MCP v6.0 features a multi-agent architecture with autonomous AI agents, intelligent decision-making, and vulnerability intelligence.\n\nHow It Works\n\n1. AI Agent Connection - Claude, GPT, or other MCP-compatible agents connect via FastMCP protocol\n\n2. Intelligent Analysis - Decision engine analyzes targets and selects optimal testing strategies\n\n3. Autonomous Execution - AI agents execute comprehensive security assessments\n\n4. Real-time Adaptation - System adapts based on results and discovered vulnerabilities\n\n5. Advanced Reporting - Visual output with vulnerability cards and risk analysis\n\nInstallation\n\nQuick Setup to Run the hexstrike MCPs Server\n\nInstallation and Setting Up Guide for various AI Clients:\n\nInstallation & Demo Video\n"
     },
     {
       "id": "deepseek-ai__3FS",
@@ -624,7 +626,7 @@
         }
       ],
       "needs_curation": true,
-      "readme_excerpt": "openpilot\n\nopenpilot is an operating system for robotics.\n\nCurrently, it upgrades the driver assistance system in 325+ supported cars.\n\nDocs\n\nRoadmap\n\nContribute\n\nCommunity\n\nTry it on a comma four\n\nQuick start: bash <(curl -fsSL openpilot.comma.ai)\n\nUsing openpilot in a car\n\nTo use openpilot in a car, you need four things:\n\n1. Supported Device: a comma four, available at [comma.ai/s"
+      "readme_excerpt": "openpilot\n\nopenpilot is an operating system for robotics.\n\nCurrently, it upgrades the driver assistance system in 325+ supported cars.\n\nDocs\n\nRoadmap\n\nContribute\n\nCommunity\n\nTry it on a comma four\n\nQuick start: bash <(curl -fsSL openpilot.comma.ai)\n\nUsing openpilot in a car\n\nTo use openpilot in a car, you need four things:\n\n1. Supported Device: a comma four, available at [comma.ai/shop/comma-four\n\n2. Software: The setup procedure for the comma four allows users to enter a URL for custom software. Use the URL openpilot.comma.ai to install the release version.\n\n3. Supported Car: Ensure that you have one of the 325+ supported cars.\n\n4. Car Harness: You will also need a car harness to connect your comma four to your car.\n\nWe have detailed instructions for how to install the harness and device in a car. Note that it's possible to run openpilot on other hardware, although it's not plug-and-play.\n\nBranches\n\nRunning master and other branches directly is supported, but it's recommended to run one of the following prebuilt branches:\n\n| comma four branch | comma 3X branch | URL | description |\n\n| release-mici | release-tizi | openpilot.comma.ai | This is openpilot's release branch. |\n"
     }
   ]
 }

@@ -44,7 +44,7 @@
         }
       ],
       "needs_curation": true,
-      "readme_excerpt": "Orca"
+      "readme_excerpt": "Orca\n\nBots inside of your ADE\n\nOpen source. Bring your own everything: your Claude Code or Codex, your local or remote machines, your tools. Ask from Slack or your phone. When it needs you, it's one tab away.\n\nDownload Orca &nbsp;·&nbsp; Explore bots →\n\nFeatures\n\nOrca Bots\n\nAsk a bot in Slack, Linear, or GitHub to fix a bug, and come back to a tested pull request. It runs on your own Claude Code or Codex. Open its work in Orca to review it or step in.\n\nOverview · Security · [Docs →\n\nChat or Terminal\n\nRun any agent in Chat UI or as the raw CLI, and move a conversation between the two without losing context.\n\n[Docs →\n\nOrchestrate Agents\n\nHand a big task to one agent. It splits the work, starts worker agents in their own workspaces, and brings their results back to you.\n\n[Docs →\n\nRun Anywhere\n\nPair a Remote Orca Server, work on any SSH host, or give a worktree its own cloud VM. Your agents keep running when your laptop sleeps.\n\n[Docs →\n\nMobile App\n\nPair Orca with the mobile app to get pinged when an agent needs you, reply in chat, and keep work moving on any of your machines when you are away from your desk.\n\niOS App Store · Google Play · Android APK 0.0.86 · [Docs →\n"
     },
     {
       "id": "Niko1221__Strata",
@@ -63,8 +63,30 @@
       "highlights": [],
       "how_to_use": [],
       "details": "−145",
-      "images": [],
-      "needs_curation": true
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/Niko1221/Strata/main/app/host/public/brand/strata-lockup-light.svg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Niko1221/Strata/main/docs/media/models/deepseek.svg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Niko1221/Strata/main/docs/media/models/meta.svg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Niko1221/Strata/main/docs/media/models/mistral.svg",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
+      "readme_excerpt": "Run powerful AI on your own computer.\n\nChat, code and work with images, locally.\n\nModels · Install ·\n\nHardware · Tools ·\n\nHelp · Support\n\nFree, open source, and yours to run. Use Strata on your desktop or with your favorite coding tools. No account needed.\n\nModels\n\n&nbsp;DeepSeek-V4.1-Flash-1214\n\n| Provider | Choices |\n\n| ISTA-DASLab · GSQ-RCO | IQ1\\S (1.50 bpw, 96.71 GiB), IQ1\\M (1.75 bpw, 112.73 GiB), IQ2\\XXS (2.00 bpw, 129.27 GiB) |\n\nBuilt-in companions: DSpark-3 MoE drafter (7.92 GiB, adaptive on by default), Engram table (IQ4\\NL GGUF 103.0 GiB, Q8\\0 GGUF, or official 1214 MXFP8 safetensors 189.1 GiB), and Vision (mmproj-Q80 0.48 GiB / mmproj-BF16 0.91 GiB).\n\nRuns directly from GGUF on 12 GiB+ graphics cards across NVIDIA, AMD, Intel Arc, and Apple Silicon with automatic RAM overflow and a hot-expert VRAM pool.\n\nDeepSeek-V4.1-Flash-1214 model card · [ISTA-DASLab GSQ-RCO GGUF\n\n&nbsp;Meta Muse-Glimmer 1.5 30B\n\n| Provider | Choices |\n\n| ISTA-DASLab · recommended | GSQ-RCO IQ2\\XS (10.23 GiB), IQ2\\S (10.99 GiB), IQ3\\XXS (11.76 GiB), IQ3\\S (12.52 GiB) |\n\n| Unsloth | NVFP4 (15.24 GiB), UD-Q4\\K\\XL (14.61 GiB), UD-IQ4\\XS, UD-Q5\\K\\XL, UD-Q6\\K\\XL, Q8\\0, BF16 |\n\n| Meta | INT4-Q4\\K (14."
     },
     {
       "id": "magnitudedev__magnitude",
@@ -96,7 +118,7 @@
         }
       ],
       "needs_curation": true,
-      "readme_excerpt": "Magnitude\n\nRun powerful open models on the hardware you already own"
+      "readme_excerpt": "Magnitude\n\nRun powerful open models on the hardware you already own\n\nMagnitude is an open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. It works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU. One click connects it to the agent you already use (Pi, OpenCode, Hermes, Codex, and more).\n\n⭐ Help us reach more developers and grow the Magnitude community. Star this repo!\n\nGet started\n\nDownload the installer:\n\n• macOS: Apple silicon · [Intel\n\n• Or with Homebrew: brew install --cask magnitude\n\n• Windows: x64 · [ARM\n\n• Linux x64: .deb · .rpm · [.pkg.tar.zst\n\n• Linux ARM64: .deb · [.rpm\n\nSetting up a server? Install the CLI only:\n\nFor more info, see CLI only. For Docker container installs, see [Docker\n\nWhy Magnitude?\n\n• Use your whole machine: streams experts from RAM and SSD, not just your GPU\n\n• Tuned to your chip: compiles and optimizes kernels per model on your exact hardware\n\n• Works out of the box: configures itself for your machine, no flags or manual tuning\n\n• Built for concurrent agents: flexing KV memory and shared prefix caches\n\n• Works with your agent: one click connects Pi, OpenCode, Hermes, Codex, and more\n"
     },
     {
       "id": "hindsightai__hindsight",
@@ -138,7 +160,7 @@
         }
       ],
       "needs_curation": true,
-      "readme_excerpt": "Documentation • Integrations • Cookbook • Benchmarks • Paper • Hindsight Cloud"
+      "readme_excerpt": "Documentation • Integrations • Cookbook • Benchmarks • Paper • [Hindsight Cloud\n\nWhat is Hindsight?\n\nHindsight™ is the most popular open source agent memory by GitHub stars, built to create smarter agents that learn over time. Most agent memory systems focus on recalling conversation history. Hindsight is focused on making agents that learn, not just remember.\n\nIt eliminates the shortcomings of alternative techniques such as RAG and knowledge graph and delivers state-of-the-art performance on long term memory tasks.\n\n🆕 Vectorize is now Hindsight AI: the company behind Hindsight now goes by its name, at hindsight.ai. The project stays MIT licensed, now at github.com/hindsightai. [Read the announcement →\n\nContents\n\n• Memory Performance & Accuracy\n\n• Quick Start — server · clients · platforms · embedded\n\n• Adding Hindsight to Your Agent — LLM Wrapper · integrations · coding agents · MCP\n\n• Core Concepts — memory types · retain / recall / reflect · observations · mental models & pages · decision models · banks\n\n• Use Cases\n\n• Running in Production\n\n• Resources\n\nMemory Performance & Accuracy\n"
     },
     {
       "id": "tt-a1i__archify",
@@ -157,8 +179,30 @@
       "highlights": [],
       "how_to_use": [],
       "details": "新进",
-      "images": [],
-      "needs_curation": true
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/archify-demo-reach.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/archify-demo-route.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/archify-demo-lens.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/tt-a1i/archify/main/docs/assets/archify-lockup-light.svg",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
+      "readme_excerpt": "Interactive &amp; editable diagramming for AI agents — turn ideas, docs, or codebases into validated HTML visuals with offline Shift+E Direct Edit.\n\nOfficial channels： archify.si · GitHubArchify is free and open source. Third-party online services and paid plans are operated by their respective providers and do not represent Archify. Service details →\n\nDescribe an idea, doc, or repository to Claude Code, Codex, Cursor, or Devin, and Archify generates a validated, standalone interactive &amp; editable HTML diagram you can refine offline with Shift+E Direct Edit (7 movable types; sequence, timeline &amp; waterfall stay in labels mode; recoverable localStorage drafts when storage is available + .patch.json export) — plus one-page explainers for deep dives, travel itineraries, and learning maps.\n\n10 diagram types · Offline Shift+E Direct Edit · 8 presets (4 hand-drawn) · .excalidraw &amp; CLI-only .pptx export · 8-language Diagnosis (incl. Kotlin) · archify-action CI drift guard · 10 Viewer locales · One-page answers\n"
     },
     {
       "id": "RinDig__icm-architect",
@@ -179,7 +223,7 @@
       "details": "新进",
       "images": [],
       "needs_curation": true,
-      "readme_excerpt": "icm-architect\n\nAn agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills format, so it works in any agent that reads SKILL.md (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others) and in any model you hand the folder to.\n\nICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files at the right moment, does the work of a multi-agent framework, and a person can open any folder and see what state the system is in.\n\n• Paper: Interpretable Context Methodology: Folder Structure as Agent Architecture (Van Clief & McDermott)\n\n• Community: Clief Notes\n\nWhat it does\n\nTwo modes:\n\n• Build: extracts the structure already present in how you describe your work (the stages, the checks, what's stable vs. per-run), picks a form, and scaffolds the smallest workspace that carries it."
+      "readme_excerpt": "icm-architect\n\nAn agent skill that designs any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructures an existing folder, repo, or vault into one. It follows the open Agent Skills format, so it works in any agent that reads SKILL.md (Codex, Gemini CLI, Hermes Agent, Claude Code, Cursor, GitHub Copilot and others) and in any model you hand the folder to.\n\nICM (Interpretable Context Methodology) replaces orchestration code with structure: numbered folders carry sequencing, hierarchy carries context scoping, plain markdown files carry state. One agent, reading the right files at the right moment, does the work of a multi-agent framework, and a person can open any folder and see what state the system is in.\n\n• Paper: Interpretable Context Methodology: Folder Structure as Agent Architecture (Van Clief & McDermott)\n\n• Community: [Clief Notes\n\nWhat it does\n\nTwo modes:\n\n• Build: extracts the structure already present in how you describe your work (the stages, the checks, what's stable vs. per-run), picks a form, and scaffolds the smallest workspace that carries it.\n"
     },
     {
       "id": "langbot-app__LangBot",
@@ -198,8 +242,30 @@
       "highlights": [],
       "how_to_use": [],
       "details": "+733",
-      "images": [],
-      "needs_curation": true
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/res/langbot-overview-zh.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://langbot.app/star.gif",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/langbot-app/LangBot/master/res/brand/readme-light-zh.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://abroad.hellogithub.com/v1/widgets/recommend.svg?rid=5ce8ae2aa4f74316bf393b57b952433c&claim_uid=gtmc6YWjMZkT21R",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
+      "readme_excerpt": "把 AI 助手接进微信、QQ、飞书、钉钉、Slack、Discord 等聊天软件，帮你照看社群、分担团队杂事、回答客户问题。开源，可以自己部署，也可以直接在线用。\n\n官网 ｜\n\n文档 ｜\n\n在线使用 ｜\n\n扩展市场 ｜\n\n路线图\n\n能帮你做什么\n\n• 照看社群：在 QQ 群、微信群或 Discord 里自动答疑、接话、提醒群规。新成员进来不知道怎么上手时，它也能按群里的资料直接回答。可以参考5 分钟部署多平台 AI 机器人和[将 DeepSeek 接入微信、企业微信与 Discord\n\n• 团队助手：接进飞书、钉钉、企业微信或 Slack，帮同事查内部文档、整理会议内容或处理日常事务。如果团队已经在 Dify 里搭好 Agent，也可以直接接到聊天群里用，见[让 Dify Agent 跑在 Discord、Telegram 和 Slack 上\n\n• 自动处理：把定时提醒、报名登记、告警转发这类重复操作做成工作流，到点或收到事件就自动跑。可以直接连已有的 n8n 流程，也可以在画布上新建，见[用 n8n 构建多平台 AI 聊天机器人\n\n• 回答客户问题：把产品手册、常见问题和价格表放进知识库，机器人在微信公众号或企微客服里回答价格、功能和常见问题。\n\n快速开始\n\n上手只要三步：选一个聊天软件，选一个 AI，发条消息试试。\n\n在线使用（推荐）\n\n[cloud.langbot.app\n\n不用写代码，也不用自己买服务器。免费版可以直接用 LangBot Models，不需要自己准备模型 API Key，QQ 等平台扫码就能绑定。\n\n桌面版（macOS / Windows）\n\n用 macOS 或 Windows 的话，推荐直接装桌面版。下载安装包，点一下就能跑起 LangBot，不用装 Python 和 Docker，启动、停止和升级都在启动器里操作。目前是 Beta 版。\n\n桌面版只在这台电脑开机时运行。机器人需要全天在线的话，用上面的在线版，或者按下面的方式部署到服务器。\n\n一行命令自部署\n\nmacOS / Linux:\n\nWindows (PowerShell):\n\n这条命令会安装命令行工具 lbctl，并拉起 LangBot。默认采用原生方式部署，会自动准备好 Python，也可以选 Docker，全程不需要管理员权限。完成后打开 http://localhost:5300，之后运行 lbctl upgrade 就能升级。\n\nDocker Compose\n\n需要 HTML 渲染服务时，请改用 --profile all。\n\n更多部署方式\n\n其他方式见文档：Docker · 手动部署 · 宝塔面板 · Kubernetes · [飞牛 fnOS\n\n保持更新\n\n点击仓库首页右上角的 Star 和 Watch，有新版本和重要更新时就能收到通知。\n\n支持的聊天软件\n"
     },
     {
       "id": "VoltAgent__awesome-design-md",
@@ -231,7 +297,7 @@
         }
       ],
       "needs_curation": true,
-      "readme_excerpt": "Curated collection of DESIGN.md analysis by developer focused websites."
+      "readme_excerpt": "Curated collection of DESIGN.md analysis by developer focused websites.\n\nAwesome DESIGN.md\n\nCopy a DESIGN.md into your project, tell your AI agent “build me a page that looks like this,” and generate high-quality UI that stays visually consistent with the design language.\n\nBuilt with real design depth — including analyzed patterns, tokens, and rules — for high-quality UI generation, not surface-level outputs.\n\nWhat is DESIGN.md?\n\nDESIGN.md is a plain-text design system document that AI agents read to generate consistent UI.\n\nIt's just a markdown file. No Figma exports, no JSON schemas, no special tooling. Drop it into your project root and any AI coding agent or Google Stitch instantly understands how your UI should look. Markdown is the format LLMs read best, so there's nothing to parse or configure.\n\n| File | Who reads it | What it defines |\n\n| AGENTS.md | Coding agents | How to build the project |\n\n| DESIGN.md | Design agents | How the project should look and feel |\n\nThis repo provides ready-to-use DESIGN.md files extracted from real websites.\n\nRequest a DESIGN.md\n\nYou can request a DESIGN.md for specific website, including private requests delivered exclusively to you.\n"
     },
     {
       "id": "thesysdev__openui",
@@ -273,7 +339,7 @@
         }
       ],
       "needs_curation": true,
-      "readme_excerpt": "OpenUI - The Open Standard for Generative UI\n\nOpenUI is a full-stack, framework-agnostic Generati"
+      "readme_excerpt": "OpenUI - The Open Standard for Generative UI\n\nOpenUI is a full-stack, framework-agnostic Generative UI framework built around a compact, streaming-first language. A framework-agnostic core powers first-party runtimes for React, Vue, Svelte, Angular, SwiftUI, and Jetpack Compose, and @openuidev/channels renders the same output as native, interactive messages in Slack, Microsoft Teams, Discord, Telegram, and WhatsApp. React additionally ships built-in component libraries and ready-to-use chat interfaces. OpenUI Lang uses up to 67% fewer tokens than JSON.\n\nDocs · Playground · Discord · Contributing\n\nImportant: OpenUI has no official cryptocurrency, token, or coin. Any asset using the OpenUI name is unaffiliated with this project and is not endorsed by its maintainers.\n\nWhat is OpenUI\n\nAt the center of OpenUI is OpenUI Lang: a compact, streaming-first language for model-generated UI. Instead of treating model output as only text, OpenUI lets you define components, generate prompt instructions from that component library, and render structured UI as the model streams.\n\nCore capabilities:\n\n• OpenUI Lang - A compact language for structured UI generation designed for streaming output.\n"
     },
     {
       "id": "BitterSecurity__Decepticon",
@@ -315,7 +381,7 @@
         }
       ],
       "needs_curation": true,
-      "readme_excerpt": ""
+      "readme_excerpt": "Decepticon — Autonomous Red Team Agent\n\nWhat you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack. Published v2.2.2 Compose uses decepticon-langgraph and langgraph dev. Live source Compose starts decepticon-quantum-agent and execs decepticon-quantum-server. The desktop app is not released, and there is no mobile app. Neither is part of the current OSS installer.\n\nDecepticon Desktop — Early Access\n\nComing soon to macOS, Windows, and Linux. Join the waitlist to be among the first notified when early access opens.\n\n[Join the Desktop waitlist →\n\n\"Another AI hacker? Let us guess — it runs nmap and writes a report.\"\n\nOpen-source CLI demo\n\nRoadmap\n\nProduct priority, in order. A later item does not ship ahead of an earlier one. Status is the public source state, not a release date.\n\n1. Port Decepticon to Rust. In progress. The installable release is still the Python CLI and Compose stack. Live source Compose starts the Quantum image.\n\n2. Migrate the agent runtime to Quantum Agent. The same cutover as the Rust port, not a second rewrite. Tracked as the v3.0.0 parity gate."
     },
     {
       "id": "mksglu__context-mode",
@@ -334,8 +400,30 @@
       "highlights": [],
       "how_to_use": [],
       "details": "+941",
-      "images": [],
-      "needs_curation": true
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/gateway/overview-1200.webp",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/hero-light.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/star-history-light.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/mksglu/context-mode/main/docs/assets/readme/npm-downloads-light.png",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
+      "readme_excerpt": "Context Mode\n\nA free, local plugin for 11 coding agents. It keeps tool output out of your agent's context window and keeps all usage data on your machine. The plugin is free forever.\n\nAgents installing this repo: read install.md.\n\n45K GitHub stars · 1.4M npm downloads (read 2026-12-29, stats.json) · on the Hacker News front page and GitHub Trending: charts and sources\n\nThe Context Mode plugin is free and local, with its source open on GitHub. Context Mode Gateway is a separate hosted service with its own account and subscription. It takes the same idea from tool output to the whole conversation: Gateway Recall keeps long sessions searchable, and Gateway Memory shares what your agents learn across sessions and tools. [See how the Gateway works\n\nContents: Why · Adoption · Install · Try it · Use cases · Benchmarks · How it works · Tools · Security and privacy · Context Mode Gateway · License · Community\n\nWhy\n\nA coding agent reads files, runs commands and fetches pages, and every result goes into its context window.\n\nThe Context Mode plugin runs that work in a local sandbox, keeps the full output in a SQLite index on your machine, and gives the agent the part it asks for.\n"
     },
     {
       "id": "jesdga95__basalt",
@@ -377,7 +465,7 @@
         }
       ],
       "needs_curation": true,
-      "readme_excerpt": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B (opt-in), Hy4.1-flash, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4, GLM-5.3-Flash, Mistral 5 Nano and Muse Glimmer 1.5. It runs\n\non an NVIDIA Blackwell GPU (sm120) on Linux and Windows x64, and on the integrated Blackwell of the DGX Spark and the RTX Spark\n\n(Arm64, sm121), with what does not fit in VRAM\n\n(the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: basaltllm.com.\n\nHelp wanted: spare Blackwell compute for testing? See Contributing.\n\nQuestions, help or just hanging out: join the Discord."
+      "readme_excerpt": "Basalt is a local inference engine for large language models: Qwen3.8-Flash-Next, DeepSeek-V4.1-Flash, Qwen3.8-27B, Qwen4-35B-A3B, Qwen3.6-35B-A3B (opt-in), Hy4.1-flash, Hy4-flash, Inkling 2 Mini, ERNIE-5.5-Flash, Gemma 4, GLM-5.3-Flash, Mistral 5 Nano and Muse Glimmer 1.5. It runs\n\non an NVIDIA Blackwell GPU (sm120) on Linux and Windows x64, and on the integrated Blackwell of the DGX Spark and the RTX Spark\n\n(Arm64, sm121), with what does not fit in VRAM\n\n(the experts of a mixture-of-experts model) in system RAM, and optionally on more GPUs. The server speaks the OpenAI and Anthropic APIs. Website: [basaltllm.com\n\nHelp wanted: spare Blackwell compute for testing? See Contributing.\n\nQuestions, help or just hanging out: join the [Discord\n\nInstalling a release for the first time? Follow the step-by-step installation guide.\n\nRequirements\n\n• Linux x86-64 with AVX2, or Windows 10 1903+ x64, with an NVIDIA Blackwell GPU (compute capability 12.0) (platforms).\n\n• Or a DGX Spark or another GB10 machine: Linux Arm64 with its integrated Blackwell GPU (12.1) (Arm64).\n\n• Or an RTX Spark laptop: Windows on Arm with the N1X's integrated Blackwell GPU (12.1) and CUDA 13.4+ (Arm64).\n"
     },
     {
       "id": "PurpleDoubleD__locally-uncensored",
@@ -419,7 +507,7 @@
         }
       ],
       "needs_curation": true,
-      "readme_excerpt": "Locally Uncensored\n\nThe all-in-one local AI studio for your desktop. Chat, images, video and a coding agent in one app. Install it, pick a model, go.\n\nFree and open source. In local mode everything runs on your own machine. No Docker, no terminal, no config files. The platforms are listed under Download."
+      "readme_excerpt": "Locally Uncensored\n\nThe all-in-one local AI studio for your desktop. Chat, images, video and a coding agent in one app. Install it, pick a model, go.\n\nFree and open source. In local mode everything runs on your own machine. No Docker, no terminal, no config files. The platforms are listed under Download.\n\nDownload · Three steps · What is in the box · How it compares · Models · FAQ\n\n| Chat that draws your images | Images and video in the same window |\n\n| The coding agent shows the diff first | Agent mode does the legwork |\n\nIn short\n\n• What it is: one desktop app for AI on your own machine: chat, a coding agent, images and video. Free and open source (AGPL-3.0), no account needed for local use.\n\n• Who it is for: anyone who wants local AI without a terminal, Docker or config files, from first try to daily use.\n\n• Download: Windows 10 and 11 (setup.exe), macOS 14 or newer on Apple Silicon (.dmg), Linux (.AppImage, .deb, .rpm) and Android (.apk). The files are in the Download table.\n\n• Your hardware: chat runs on most PCs with 8 GB of RAM. Images want a graphics card with 6 to 8 GB of VRAM, the bigger video models 12 GB or more.\n"
     },
     {
       "id": "unslothai__unsloth",
@@ -461,7 +549,7 @@
         }
       ],
       "needs_curation": true,
-      "readme_excerpt": "Unsloth is the first desktop app to run and train models.\n\nFeatures •\n\nQuickstart •\n\nNotebooks •\n\nDocumentation\n\n⚡ Get started\n\nDownload the native Unsloth Desktop app for your operating system:\n\nPlatform\n\nLink\n\nWindows (x64 and ARM64)\n\nDownload\n\nmacOS"
+      "readme_excerpt": "Unsloth is the first desktop app to run and train models.\n\nFeatures •\n\nQuickstart •\n\nNotebooks •\n\nDocumentation\n\n⚡ Get started\n\nDownload the native Unsloth Desktop app for your operating system:\n\nPlatform\n\nLink\n\nWindows (x64 and ARM64)\n\nDownload\n\nmacOS\n\nDownload\n\nLinux / Ubuntu (deb)\n\nDownload\n\nLinux / Ubuntu (ARM64) (deb)\n\nDownload\n\nLinux (AppImage)\n\nDownload\n\nDownload from Unsloth or [GitHub Releases\n\nOr if you prefer to install manually:\n\nmacOS, Linux, WSL:\n\nWindows:\n\nDocker:\n\nThe Unsloth Docker image unsloth/unsloth is available on Docker. [Read guide.\n\nHomebrew:\n\nWinget (Windows):\n\nIf endpoint protection blocks irm ... | iex on a managed PC, use winget.\n\nCommunity:\n\n• [Discord\n\n• [𝕏 (Twitter)\n\n• [Reddit\n\n⭐ Features\n\nUnsloth works on Windows, Linux, WSL and macOS. We support Multi GPU setups, NVIDIA, AMD, Intel GPUs, CPUs and the Vulkan backend.\n\nRun & Build with AI\n\nRun and train LLMs, MLX, GGUF, NVFP4, FP8, diffusion, decision, embedding, video and audio models: Qwen4, DeepSeek-V4.1, Muse Glimmer 1.5, Qwen3.8-Flash-Next, Qwen3.8-27B, GLM-5.3-Flash, Gemma 4, Qwen-Image-2.1, MiniMax-H3, [FLUX 3\n"
     },
     {
       "id": "andrewyng__openworker",
@@ -480,8 +568,20 @@
       "highlights": [],
       "how_to_use": [],
       "details": "−271",
-      "images": [],
-      "needs_curation": true
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/how-it-works.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/andrewyng/openworker/main/docs/assets/first-task.svg",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
+      "readme_excerpt": "OpenWorker\n\nA Desktop App for everyday work.OpenWorker agent harness SDK to power your AI ideas.\n\nopenworker.com · Desktop App · OpenWorker harness SDK · Issues\n\nUse the OpenWorker Desktop App to research, write, review code, and carry out tasks across the tools you already use. Or build your own agentic desktop and web apps with the OpenWorker harness SDK.\n\nBring your choice of cloud or local models. Set permissions for your agents and decide which actions need your approval.\n\nThis README mainly covers the OpenWorker Desktop App. For SDK setup, examples and architecture, see the OpenWorker harness SDK README.\n\nWorkerBots terminal\n\nStart a project team with workerbots, or use workerbots solo for a direct coding chat. See the WorkerBots setup and commands.\n\nUse the OpenWorker Desktop App\n\nAn AI coworker for your everyday work. Go from a request to a prepared brief, an organized folder, or a reviewed pull request.\n\nIt runs on your machine. Bring your own model key or run locally with Ollama, and choose which integrations it can access. Commands can run inside an NVIDIA OpenShell sandbox. See Governed by design for its approval and safety controls.\n\n[⬇ macOS (Apple Silicon)\n"
     },
     {
       "id": "koala73__worldmonitor",
@@ -513,7 +613,7 @@
         }
       ],
       "needs_curation": true,
-      "readme_excerpt": "World Monitor\n\nReal-time global intelligence dashboard — AI-powered news aggregation, geopolitical monitoring, and infrastructure tracking in a unified situational awareness interface.\n\nCurated news & OSINT feeds from attributed global providers, live conflict, maritime, aviation, market, cyber, and climate layers — one live map.\n\n▶ Open the free dashboard\n\n— no signup, no trial clock. &nbsp;·&nbsp;\n\nWorld Monitor Pro\n\n— AI analyst, scheduled digests & alerts, higher MCP limits, from $39.99/mo.\n\n&nbsp;·&nbsp; Prefer your own infrastructure? Self-host it — AGPL-3.0, $0."
+      "readme_excerpt": "World Monitor\n\n实时全球情报仪表盘 — 在统一的态势感知界面中，汇集 AI 驱动的新闻聚合、地缘政治监测和基础设施追踪。\n\n&nbsp;\n\n文档 &nbsp;·&nbsp;\n\n发布版本 &nbsp;·&nbsp;\n\n贡献指南\n\n功能概览\n\n• 精选新闻源，覆盖全球和区域类别，并由 AI 综合生成简报\n\n• 双地图引擎 — 3D 地球仪（globe.gl）和 WebGL 平面地图（deck.gl），使用共享地图图层目录\n\n• 跨信息流关联 — 汇聚军事、经济、灾害和升级信号\n\n• 国家不稳定指数（CII） — 面向一级国家注册表的服务器权威 CII v14 压力评分\n\n• 金融雷达 — 证券交易所、大宗商品、加密货币，以及市场综合指标\n\n• 本地 AI — 通过 Ollama 运行全部功能，无需 API 密钥\n\n• 站点变体，均来自同一代码库（World Monitor、Tech Monitor、Finance Monitor、Commodity Monitor、Happy Monitor、Energy Monitor）\n\n• 原生桌面应用（Tauri 2），支持 macOS、Windows 和 Linux\n\n• 多语言界面，提供本地语言信息流和 RTL 支持\n\n完整的功能清单、架构、数据源和算法，请参阅[文档\n\n支持状态\n\n所有站点变体和桌面二进制文件均从同一代码库构建，并通过同一发布流程交付。下表说明维护状态，帮助你判断哪些产品形态可放心依赖。\n\n| 产品形态 | 状态 | 说明 |\n\n| worldmonitor.app、tech.、finance.、commodity.、happy.、energy. | 稳定 | 从本仓库构建的公开部署，持续维护中 |\n\n| 桌面二进制文件（Windows / macOS Apple Silicon / macOS Intel / Linux AppImage） | 稳定 | 一个可在应用内切换变体的 Tauri 二进制文件；当前 CI 发布目标为 full 和 tech |\n\n上述任一产品形态的问题都会进入同一待办队列；请查看[问题看板\n\n快速开始\n\n打开 localhost:3000（可在 .env.local 中通过 DEVPORT 覆盖端口）。应用无需环境变量即可运行。\n\n特定功能的数据源可能需要凭据。完整列表请参阅 .env.example。\n\n针对特定变体进行开发：\n\n部署选项（Vercel、Docker、静态托管）请参阅[自托管指南\n\n技术栈\n\n| 类别 | 技术 |\n\n| 前端 | Vanilla TypeScript、Vite、globe.gl + Three.js、deck.gl + MapLibre GL |\n\n| 桌面 | Tauri 2（Rust）与 Node."
     },
     {
       "id": "Infisical__infisical",
@@ -545,7 +645,7 @@
         }
       ],
       "needs_curation": true,
-      "readme_excerpt": "The open-source security infrastructure platform: Manage secrets, certificates, keys, privileged access, and AI agent access in one platform.\n\nCommunity |\n\nInfisical Cloud |\n\nSelf-Hosting |\n\nDocs |\n\nWebsite |\n\nX |\n\nHiring (Remote/SF)"
+      "readme_excerpt": "The open-source security infrastructure platform: Manage secrets, certificates, keys, privileged access, and AI agent access in one platform.\n\nCommunity |\n\nInfisical Cloud |\n\nSelf-Hosting |\n\nDocs |\n\nWebsite |\n\nX |\n\nHiring (Remote/SF)\n\nIntroduction\n\nInfisical is the open source security infrastructure platform that teams use for secrets, certificates, privileged access management, and AI agent access.\n\nWe're on a mission to make security tooling more accessible to everyone, not just security teams, and that means redesigning the entire developer experience from ground up.\n\nFeatures\n\nSecrets Management\n\nCentralize your application secrets and configuration across every environment, with versioning, rotation, and leak prevention built in.\n\n• Dashboard: Manage secrets across projects and environments (e.g. development, production, etc.) through a user-friendly interface.\n\n• Secret Syncs: Sync secrets to platforms like GitHub, Vercel, AWS, and use tools like Terraform, Ansible, and more.\n\n• Secret versioning and Point-in-Time Recovery: Keep track of every secret and project state; roll back when needed.\n"
     },
     {
       "id": "jackwener__OpenCLI",
@@ -587,7 +687,7 @@
         }
       ],
       "needs_curation": true,
-      "readme_excerpt": "OpenCLI\n\nConvert any website into a CLI & run Browser Use on your logged-in Chrome.\n\nTurn websites and browser sessions into deterministic interfaces for humans and AI agents.\n\nOr run Browser Use against any page — navigate, fill forms, click, extract, automate."
+      "readme_excerpt": "OpenCLI\n\n把任意网站变成 CLI & 在你的登录态浏览器上跑 Browser Use。\n\n把网站和浏览器会话，统一变成适合人类与 AI Agent 使用的确定性接口。\n\n或者在任意页面上跑 Browser Use —— 导航、填表单、点击、抓取、自动化。\n\n赞助商 NiuProxy（Sponsor） — NiuProxy Plus: 100TB $0.20/GB, 10TB $0.25/GB. PAY2: 10% off recharges. Promo: Nov 19–Dec 19, 2026.\n\n赞助商 EveryInfra 万有引擎（Sponsor） — 提供小红书、X/Twitter、TikTok、YouTube、B 站、Reddit 等 126 个平台的数据 API 与托管 MCP 服务，按量计费，每千次调用 0.56 美元起。\n\n赞助商 Thordata（Sponsor） — Give your AI agents live Google and Bing results with Thordata’s SERP API.\n\n赞助商 IPCrazy — 覆盖 229 个国家/地区的纯净住宅与静态 ISP 代理（HTTP/SOCKS5），原生支持 @ipcrazy/mcp-server 接入 AI Agent 与浏览器自动化——$1.69/GB 起，$1 起充。\n\n赞助商 CrazyRouter — 专为 Claude Code、Cursor 与 AI Agent 打造的一站式大模型 API 网关：一个 Key 畅调 Claude、GPT、Gemini、DeepSeek 等 600+ 模型，按量计费、稳定低延迟。\n\nOpenCLI 是开源的 通用浏览器自动化 CLI（AI Agent 浏览器控制与站点适配器框架）（Apache-2.0，内置 170+ 站点适配器），可作为 agent-browser 的替代工具。直接复用本机已登录 Chrome 会话进行导航、点击、填表、提取和截图，无需导出 Cookie，命令本身不内置 LLM 推理开销。一行安装：npm install -g @jackwener/opencli · 竞品对比（browser-use / Playwright MCP / agent-browser） · 高频场景 · llms.txt · 迁移指南。\n\nOpenCLI 可以用同一套 CLI 做三类事情：\n\n• 直接使用现成适配器：B站、知乎、小红书、Twitter/X、Reddit、HackerNews 等 100+ 站点 开箱即用。\n"
     },
     {
       "id": "jundot__omlx",
@@ -606,8 +706,30 @@
       "highlights": [],
       "how_to_use": [],
       "details": "−204",
-      "images": [],
-      "needs_curation": true
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/Screenshot 2026-02-10 at 00.36.32.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/Screenshot 2026-02-10 at 00.34.30.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/Screenshot 2026-02-10 at 00.45.34.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/jundot/omlx/main/docs/images/ScreenShot_2026-03-14_104350_610.png",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
+      "readme_excerpt": "oMLX\n\nLLM 推理，为你的 Mac 优化连续批处理和分层 KV 缓存，直接从菜单栏管理。\n\njunkim.dot@gmail.com · https://omlx.ai/me\n\n安装 ·\n\n快速开始 ·\n\n功能 ·\n\n模型 ·\n\nCLI 配置 ·\n\n基准测试 ·\n\noMLX.ai\n\nEnglish ·\n\n中文 ·\n\n한국어 ·\n\n日本語 ·\n\nItaliano\n\n我试过的每个 LLM 服务器都让我在便利性和可控性之间做选择。我想把常用模型固定在内存中，按需自动切换较重的模型，设置上下文限制，并从菜单栏管理这一切。\n\noMLX 将 KV 缓存持久化在热内存层和冷 SSD 层之间。即使对话中途上下文发生变化，所有历史上下文仍然保留在缓存中，可跨请求复用，让本地 LLM 在配合 Claude Code 等工具做实际编码时真正变得可用。这就是我做 oMLX 的原因。\n\n安装\n\nmacOS 应用\n\n使用 Homebrew 直接安装（无需添加 tap）：\n\n或者从 Releases 下载 .dmg，拖到 Applications 即可。应用支持自动更新，后续升级只需一键完成。macOS 应用也会安装轻量的 ~/.omlx/bin/omlx CLI shim，因此可以从终端命令或 Apple Shortcuts 控制由应用管理的服务器。\n\nHomebrew\n\n从源码安装\n\n需要 macOS 15.0+ (Sequoia)、Python 3.11–3.13 和 Apple Silicon（M1/M2/M3/M4/M5）。\n\n关于原生自定义内核： GLM-5.2、MiniMax M3 和 Qwen3.5 需要这些内核，缺少时会在没有提示的情况下回退到慢得多的通用路径——对于 GLM-5.2，启用内核后融合 DSA prefill 速度约快 30 倍（在 M3 Ultra 上实测为 845 vs ~29 tok/s），且回退路径会占用更多内存（#2137）。make install 会一并构建内核并检查每个内核都能加载，这需要带 Metal 工具链的完整 Xcode（xcodebuild -downloadComponent MetalToolchain），仅有 Command Line Tools 无法提供该工具链（xcrun: error: unable to find utility \"metal\"）。没有 Xcode 时，请使用已预编译内核的官方 DMG，或使用 make install-no-kernels。普通的 pip install -e . 也会跳过内核构建。make kernels 只会从头重新编译内核。Homebrew 通过 --with-custom-kernel 构建内核，同样需要完整 Xcode。检查安装情况：\n\nbash\n"
     }
   ]
 }

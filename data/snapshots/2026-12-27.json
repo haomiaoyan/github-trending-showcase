@@ -241,7 +241,8 @@
           "alt": "anarlog 2.0 演示",
           "caption": "示例会议议程、实时转写与自动摘要"
         }
-      ]
+      ],
+      "readme_excerpt": "anarlog\n\nThe local-first, open-source AI notepad for meetings.\n\nWebsite\n\n&nbsp;•&nbsp;\n\nDownload\n\n&nbsp;•&nbsp;\n\nDocs\n\n&nbsp;•&nbsp;\n\nEU &amp; GDPR\n\n&nbsp;•&nbsp;\n\nSecurity\n\n&nbsp;•&nbsp;\n\nDiscord\n\n&nbsp;•&nbsp;\n\nr/anarlog\n\n&nbsp;•&nbsp;\n\n@anarlogapp\n\nOn macOS 15 or later:\n\nOn Windows 10 or 11, x64 (beta), in PowerShell:\n\nThe first command adds the Microsoft Visual C++ runtime that anarlog needs. The second installs anarlog from Microsoft Store.\n\nOn Linux (beta), copy the commands for Debian and Ubuntu, Arch Linux, or another distribution.\n\nWindows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install.\n\nanarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database.\n\nIf anarlog fits how you work, star the repository. It helps other people find it.\n\nInstall\n\n| Platform | How to install | Status |\n\n| macOS 15 or later (Apple Silicon or Intel) | brew install --cask anarlog, or the DMG from anarlog.so/download | |\n"
     },
     {
       "id": "HKUDS__Vibe-Trading",
@@ -428,7 +429,8 @@
           "alt": "多人同屏 Face Mapping",
           "caption": "同一画面中多个主体映射不同面孔"
         }
-      ]
+      ],
+      "readme_excerpt": "Deep-Live-Cam 2.2\n\nReal-time face swap and video deepfake with a single click and only a single image.\n\nDisclaimer\n\nThis deepfake software is designed to be a productive tool for the AI-generated media industry. It can assist artists in animating custom characters, creating engaging content, and even using models for clothing design.\n\nWe are aware of the potential for unethical applications and are committed to preventative measures. A built-in check prevents the program from processing inappropriate media (nudity, graphic content, sensitive material like war footage, etc.). We will continue to develop this project responsibly, adhering to the law and ethics. We may shut down the project or add watermarks if legally required.\n\n• Ethical Use: Users are expected to use this software responsibly and legally. If using a real person's face, obtain their consent and clearly label any output as a deepfake when sharing online.\n\n• Content Restrictions: The software includes built-in checks to prevent processing inappropriate media, such as nudity, graphic content, or sensitive material.\n\n• Legal Compliance: We adhere to all relevant laws and ethical guidelines."
     },
     {
       "id": "Thysrael__Horizon",
@@ -480,7 +482,8 @@
           "alt": "飞书推送效果",
           "caption": "飞书通知卡片"
         }
-      ]
+      ],
+      "readme_excerpt": "🌅 Horizon\n\nEnjoy the News itself. Leave others to Horizon\n\n📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达\n\n📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Groups\n\nScreenshots\n\nRanked Daily Briefing\n\nContext, Summary & Discussion\n\nMore Screenshots\n\nTerminal Output\n\nFeishu Notification\n\nEmail Delivery\n\nWeChat Delivery\n\nWhat's New\n\n• [v2.1.0: Bluesky, GitHub Trending & WeCom Delivery\n\n• [v2.0.0: Custom Profiles\n\nAll releases → · Changelog\n\nWhy Horizon?\n\nGood reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhile ones to you with context and community discussion.\n\nYour taste shapes both what you read and what you want out of it. Breaking news calls for \"why it matters\"; an engineering deep dive calls for \"what I can use.\" Horizon's Processing Profiles give each kind of content its own scoring rubric and output structure, so your daily briefing reads like it was handpicked for you.\n\n• 📡 Bring Your Sources Together — Follow RSS, Hacker News, Reddit, Telegram, X, GitHub, financial news, and more in one place.\n"
     },
     {
       "id": "immich-app__immich",
@@ -698,7 +701,8 @@
         "npx skills add Jakubantalik/transitions.dev 给编码 Agent 安装动效技能"
       ],
       "details": "transitions.dev 把 UI 动效拆成五个可组合部件：给代码库体检的 Motion Agent、66 个转场的片段库、教 Agent 写动效的 Skills、可视化 Builder，以及 Pro 版本的 MCP。所有转场共用一套 motion tokens，保证整个产品的动效「动起来是同一种风格」，且每段代码都自带 reduced-motion 无障碍保护。Motion Agent 的扫描本地、确定性运行，任何修改都要经你确认才落地，也能接入 CI 给每个 PR 打分。",
-      "images": []
+      "images": [],
+      "readme_excerpt": "Transitions.dev\n\nUI motion for coding agents. An AI Motion Agent, a library of 66 crafted transitions, and skills that teach your coding agent to use them.\n\nWebsite · Library · Motion Agent · Skills · Builder · Docs · [Reference for coding agents\n\n| | What it does | Start |\n\n| Motion Agent | Scans your codebase, scores its motion 0 to 100 and fixes it as diffs or pull requests. | npx transitions-agent |\n\n| Library | 66 transitions (51 free, 15 Pro) as copy-ready CSS and React, with motion tokens and a reduced-motion guard. | npx transitions-dev add card-resize |\n\n| Skills | Teach Claude Code, Cursor, Codex, GitHub Copilot and Gemini CLI the transitions and the motion rules. | npx skills add Jakubantalik/transitions.dev |\n\n| Builder | Builds interactive UI components with AI from a prompt, a screenshot or a library transition. | Open the Builder |\n\n| MCP | The Builder's agent inside your coding agent (Pro and Business). | Set it up |\n\nEvery piece works from the same scale of motion tokens (duration, easing, distance, blur and scale), so everything moves the same way.\n\nMotion Agent\n\nOne command scores your motion and maps every finding to the recipe that fixes it."
     }
   ]
 }

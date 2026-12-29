@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29 10:44",
+  "generated_at": "2026-12-29 07:50",
   "source_date": "2026-12-29",
   "source_period": "weekly",
   "source_metric": "本周真实新增 star",
@@ -13,11 +13,9 @@
       "gain": "+10,904",
       "source_date": "2026-12-29",
       "language": "Rust",
-      "stars": "40.5k",
-      "forks": 1311,
-      "branch": "main",
-      "readme_excerpt": "Argus\n\n快速、现代、信息丰富的 Windows 任务管理器",
-      "category": "系统工具",
+      "stars": "42.5k",
+      "forks": 1367,
+      "readme_excerpt": "Argus\n\n快速、现代、信息丰富的 Windows 任务管理器\n\n0078D4)](#-系统要求\n\n赞助商 · 成为赞助商\n\n特性 · 对比 · 下载 · 文档 · 交流与反馈\n\nArgus 采用 Rust 直接调用 Windows 原生接口，基于 GPUI Kit 原生组件构建界面，图表曲线随屏幕刷新率连续流动。项目名称取自希腊神话中的百眼巨人阿尔戈斯（Argus Panoptes）。\n\n⚡ 与系统任务管理器对比\n\n| | Argus | 系统任务管理器 |\n\n| 页面切换与排序 | 28–52 ms | 127–871 ms |\n\n| 冷启动 | 739 ms | 2970 ms |\n\n| 资源占用的历史 | 默认保留 30 天，可回看任一时刻最忙的进程 | 性能页曲线显示最近 60 秒 |\n\n| 硬件读数 | CPU 温度（需开启内核传感器）与功耗、磁盘健康与 SMART 属性 | 不显示 CPU 温度与磁盘健康 |\n\n| 排查 | 文件占用、端口与连接、资源泄漏提示 | 无；连接与文件句柄需借助资源监视器 |\n\n表中耗时为空闲电脑上从单击（冷启动从启动程序）到窗口完整显示目标画面的中位数。电脑繁忙时差距更大：系统任务管理器排序要等 2.5 秒，Argus 仍在 100 ms 以内。完整对比与测量条件见与系统任务管理器对比。\n\n✨ 特性\n\n进程：按应用、进程树、列表或分布查看，支持按多个字段组合搜索、按用户名等列排序与结束进程树；可多选批量结束或调整优先级与 CPU 核心，支持进程检查（句柄、模块、线程），并在名称旁标出 32 位、未签名、未响应与疑似资源泄漏的程序。\n\n性能：CPU 各核心负载、频率、温度与功耗，网络速率、NPU 利用率，以及内存、磁盘（SMART）与显卡详情\n\n历史回溯：选择时间范围后单击曲线上的任意时刻，查看当时最忙的进程\n\n文件占用：将文件或文件夹拖入窗口，列出占用它的进程\n\n右键调整：设置优先级或开启效率模式。可用进程规则在每次启动时自动设置 CPU 核心及 CPU、I/O 和内存优先级\n\n连接与端口：按端口查找连接及所属进程，可直接断开\n\nAI 访问：本机的 AI 客户端可通过 MCP 只读查询进程、性能、历史记录、服务与启动项，默认关闭（使用说明）\n\n服务与启动项启停、删除服务，修改启动类型；启用、禁用或删除启动项。启动页包含非系统计划任务，可按位置筛选。\n\n托盘与监控托盘图标可显示 CPU、内存、GPU、显存、磁盘活动时间或 NPU。桌面监控支持磁贴与矩阵，任务栏监控支持紧凑布局。Ctrl+Alt+Esc 随时显示或隐藏窗口\n\n替换任务管理器可替换系统任务管理器并响应 Ctrl+Shift+Esc；可运行新任务、重新启动资源管理器。运行新任务时可选择五种运行身份。\n\n外观与语言Mica 材质跟随系统强调色与深浅主题。",
       "tagline": "Rust + GPUI 重写的现代 Windows 任务管理器，操作快一个数量级，还能回看 30 天资源历史。",
       "features": [
         "页面切换与排序 28–52 ms，冷启动 739 ms（系统任务管理器分别为 127–871 ms 与 2970 ms）",
@@ -41,6 +39,7 @@
         "在设置中可开启替代系统任务管理器，以及内核传感器以读取 CPU 温度"
       ],
       "details": "Argus 是本周榜的常驻冠军。它不只是把系统任务管理器做得更好看，而是补上了 Windows 自带工具缺失的三类能力：长周期历史（30 天 vs 60 秒）、硬件读数（温度/功耗/SMART）和系统排查（文件占用/端口连接/资源泄漏）。README 中给出了与系统任务管理器的逐项中位耗时对比，空闲电脑上差距约 4–10 倍，繁忙时系统任务管理器排序要等 2.5 秒而 Argus 仍在 100 ms 内。基于 Rust 与 GPUI Kit 构建，内存占用以自身分配计约 33–40 MiB，但 0.9.1 版本在部分显卡驱动环境下会额外产生 150–250 MiB 的图形栈缓存，若在意可在「设置 → 动画」关闭硬件加速。",
+      "category": "系统工具",
       "images": [
         {
           "url": "https://raw.githubusercontent.com/Ray-lea/Argus/main/docs/images/screenshot-dark.png",
@@ -53,45 +52,56 @@
           "caption": "浅色主题下的进程列表"
         }
       ],
-      "needs_curation": false
+      "needs_curation": false,
+      "branch": "main"
     },
     {
       "id": "nextlevelbuilder__ui-ux-pro-max-skill",
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-      "readme_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "readme_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.zh.md",
       "rank": 2,
       "gain": "+8,272",
       "source_date": "2026-12-29",
       "language": "Python",
-      "stars": "174862",
-      "forks": 0,
-      "branch": "main",
-      "readme_excerpt": "",
-      "category": "Agent 生态",
+      "stars": "175.1k",
+      "forks": 18128,
+      "readme_excerpt": "[UI UX Pro Max\n\n🇦🇿 Azərbaycanca |\n\n🇸🇦 العربية |\n\n🇮🇩 Bahasa Indonesia |\n\n🇯🇵 日本語 |\n\n🇰🇷 한국어 |\n\n🇻🇳 Tiếng Việt |\n\n🇨🇳 简体中文 |\n\n🇭🇰 繁體中文 |\n\n🇺🇸 English |\n\n🇺🇦 Українська |\n\n🇫🇷 Français |\n\n🇮🇷 فارسی |\n\n🇹🇷 Türkçe\n\n一个为跨多平台和框架构建专业 UI/UX 提供设计智能的 AI 技能。\n\n如果这个项目对你有帮助，请考虑支持：\n\n其他项目\n\nNextLevelBuilder.io | GoClaw.sh | AgentKit.best | TOSE.sh\n\n了解我们的新技能：\n\n将想法转化为值得探索的 3D 场景。\n\n仅作视觉灵感参考，并非基准测试。 这是作者在本技能诞生之前录制的项目，界面包含越南语。属于历史影像，并非英文演示或本技能的运行时测试 — 详见 media provenance。\n\n🤌 官网：https://3dviz.dev/\n\nv2.0 新特性\n\n智能设计系统生成\n\nv2.0 的旗舰特性是设计系统生成器——一个 AI 驱动的推理引擎，可在数秒内分析你的项目需求并生成完整、定制化的设计系统。\n\n设计系统生成的工作原理\n\n194 条行业特定推理规则\n\n推理引擎包含针对以下领域的专门规则：\n\n| 分类 | 示例 |\n\n| 科技与 SaaS | SaaS、微 SaaS、B2B 服务、开发者工具 / IDE、AI/聊天机器人平台、网络安全平台 |\n\n| 金融 | 金融科技/加密货币、银行、保险、个人财务追踪、发票与账单工具 |\n\n| 医疗健康 | 医疗诊所、药房、牙科、兽医、心理健康、用药提醒 |\n\n| 电子商务 | 综合电商、奢侈品、二手交易平台 (P2P)、订阅盒、外卖配送 |\n\n| 服务 | 美容/水疗、餐饮、酒店、法律、家政服务、预约与预订 |\n\n| 创意 | 作品集、代理公司、摄影、游戏、音乐流媒体、照片/视频编辑器 |\n\n| 生活方式 | 习惯追踪、食谱与烹饪、冥想、天气、日记、情绪追踪 |\n\n| 新兴技术 | Web3/NFT、空间计算、量子计算、自动驾驶无人机编队 |\n\n每条规则包括：\n\n• 推荐模式 - 落地页结构\n\n• 风格优先级 - 最匹配的 UI 风格\n\n• 配色氛围 - 适合行业的调色板\n\n• 字体氛围 - 匹配品牌个性的字体\n\n• 关键效果 - 动画与交互\n\n• 反模式 - 不要做哪些（例如银行业的\"AI 紫/粉渐变\"）\n\n功能特性\n\n• 80 种可搜索 UI 风格（51 种 active） - 玻璃拟态、粘土拟态、极简主义、粗野主义、新拟态、便当盒网格、深色模式、AI 原生 UI 等\n",
       "tagline": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "features": [],
-      "use_cases": [],
-      "highlights": [],
-      "how_to_use": [],
       "details": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "images": [],
-      "needs_curation": true
+      "category": "Agent 生态",
+      "needs_curation": false,
+      "branch": "main",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/screenshots/website.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://cdn.nextlevelbuilder.io/skills/3dviz/harness-village.gif",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://cdn.nextlevelbuilder.io/skills/3dviz/wordmark.svg",
+          "alt": "",
+          "caption": ""
+        }
+      ]
     },
     {
       "id": "kalil0321__reverse-api-engineer",
       "repo": "kalil0321/reverse-api-engineer",
       "url": "https://github.com/kalil0321/reverse-api-engineer",
-      "readme_url": "https://github.com/kalil0321/reverse-api-engineer/blob/main/README.md",
+      "readme_url": "https://github.com/kalil0321/reverse-api-engineer/blob/main/README.zh.md",
       "rank": 3,
       "gain": "+7,825",
       "source_date": "2026-12-29",
       "language": "Python",
-      "stars": "14.2k",
-      "forks": 1321,
-      "branch": "main",
-      "readme_excerpt": "Say what you want from a website that has no API. Browse it yourself, or let an agent do it.rae reads the requests behind the pages, writes a client in your language and checks that it works.\n\nRuns on your machine, with the agents you already use: Claude Code, Codex, Cursor, OpenCode, Copilot and others.\n\nQuick start · Docs · Changelog · Contributing · MIT license\n\nrae hides recognized credentials from the model by default.\n\nUse [purge",
-      "category": "开发工具",
+      "stars": "14.9k",
+      "forks": 1403,
+      "readme_excerpt": "网站没有公开 API？说出你想要的数据，自己浏览网站，或者让 agent 代劳。rae 会分析网页背后的请求，用你选的编程语言编写 client，并确认它能正常工作。\n\nrae 在你自己的电脑上运行，用的是你平时就在用的 agent：Claude Code、Codex、Cursor、OpenCode、Copilot 等。\n\n快速上手 · 文档 · 更新日志 · 参与贡献 · MIT 许可证\n\n你会使用托管版 rae 吗？ 告诉我们你的需求",
       "tagline": "把没有 API 的网站逆向成类型化 API 客户端，可以自己浏览，也可以交给 Agent 自动完成。",
       "features": [
         "读取网页背后的真实请求，生成目标语言的类型化客户端并验证可用",
@@ -115,6 +125,7 @@
         "说明想从哪个网站获取什么数据，自己浏览或让 Agent 代劳"
       ],
       "details": "reverse-api-engineer（rae）解决的是「这个网站没有 API，但我想像有 API 一样用它」的问题。它观察页面背后的网络请求，理解认证与参数结构，生成你所选语言的类型化客户端，并实际执行校验。它既支持人工浏览录制，也能作为 Agent 工具嵌入 Claude Code / Codex / Cursor 等编码环境，由 Agent 自主探索目标站点。安全设计上默认对模型隐藏已识别凭证，并可用 purge 清理本地录制和对话记录。",
+      "category": "开发工具",
       "images": [
         {
           "url": "https://raw.githubusercontent.com/kalil0321/reverse-api-engineer/main/assets/reverse-api-banner.png",
@@ -127,7 +138,8 @@
           "caption": "rae 自动将 Steam 图表页逆向为可用的 API 客户端"
         }
       ],
-      "needs_curation": false
+      "needs_curation": false,
+      "branch": "main"
     },
     {
       "id": "Leonxlnx__cinetic",
@@ -138,11 +150,9 @@
       "gain": "+6,968",
       "source_date": "2026-12-29",
       "language": "TypeScript",
-      "stars": "14.7k",
-      "forks": 931,
-      "branch": "main",
-      "readme_excerpt": "Watch with sound · 40 seconds · 1080p60 ·\n\nCaptions ·\n\nCredits ·\n\nFilm source\n\nCinetic Studio is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film and the code to change it.\n\nNew in 3.1 · Put a moving shot inside a word, bend type along a path and time each word to your voice. The motion design guide shows how",
-      "category": "创意与动效",
+      "stars": "15.4k",
+      "forks": 973,
+      "readme_excerpt": "Watch with sound · 40 seconds · 1080p60 ·\n\nCaptions ·\n\nCredits ·\n\nFilm source\n\nCinetic Studio is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film and the code to change it.\n\nNew in 3.1 · Put a moving shot inside a word, bend type along a path and time each word to your voice. The motion design guide shows how to build a scene around a single line.\n\nInstall Studio ·\n\nTry the edit ·\n\nStudy the cut ·\n\nField guide\n\nInstall Studio\n\nFor the version in this checkout, copy skills/cinetic-studio into your agent’s skills directory. Keep the folder name and contents intact.\n\nFor the version on the default branch, run this in your terminal.\n\nThe published downloads include a ZIP and a .skill file. Pick one installation method.\n\nCodex and Claude Code plugins\n\nBoth plugins include Studio and the Cinetic 2 Remotion kit. For new films, ask your agent to use Cinetic Studio. Existing projects can continue using cinetic.\n\nCodex CLI · Run these commands in your terminal.\n",
       "tagline": "给编码 Agent 的动效设计技能：一句 brief 生成带音乐、配音和可编辑源码的发布短片。",
       "features": [
         "Cinetic Studio 帮 Agent 写脚本、做动画、卡音乐并检查导出",
@@ -166,6 +176,7 @@
         "给 Agent 一句 brief（如「做一个 20 秒功能片，含音乐与可编辑源码」）即可"
       ],
       "details": "Cinetic 把「用代码做电影级动效」封装成 Agent 可执行的技能包。与只输出视频的生成工具不同，它的核心卖点是成片 + 可编辑源码：你可以改一个词、换一个配色、重渲染单帧，甚至复用官方的 10 章节发布片源码。本地渲染依赖 Python 3.10+ 与 FFmpeg（libx264/ffprobe），并可用 numpy、scipy、skia-python 等做绘图、音频与审片。项目还附带可直接打开的交互式研究页（studies.html、phrasing.html），不装环境也能先在浏览器里体验动效与卡点。",
+      "category": "创意与动效",
       "images": [
         {
           "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3.1-launch.gif",
@@ -178,7 +189,8 @@
           "caption": "初代 v3 发布片预览"
         }
       ],
-      "needs_curation": false
+      "needs_curation": false,
+      "branch": "main"
     },
     {
       "id": "Thysrael__Horizon",
@@ -189,11 +201,9 @@
       "gain": "+6,163",
       "source_date": "2026-12-29",
       "language": "Python",
-      "stars": "21.7k",
-      "forks": 2888,
-      "branch": "main",
-      "readme_excerpt": "",
-      "category": "效率工具",
+      "stars": "23.1k",
+      "forks": 2994,
+      "readme_excerpt": "🌅 Horizon\n\nEnjoy the News itself. Leave others to Horizon\n\n📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达\n\n📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Groups\n\nScreenshots\n\nRanked Daily Briefing\n\nContext, Summary & Discussion\n\nMore Screenshots\n\nTerminal Output\n\nFeishu Notification\n\nEmail Delivery\n\nWeChat Delivery\n\nWhat's New\n\n• [v2.1.0: Bluesky, GitHub Trending & WeCom Delivery\n\n• [v2.0.0: Custom Profiles\n\nAll releases → · Changelog\n\nWhy Horizon?\n\nGood reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhile ones to you with context and community discussion.\n\nYour taste shapes both what you read and what you want out of it. Breaking news calls for \"why it matters\"; an engineering deep dive calls for \"what I can use.\" Horizon's Processing Profiles give each kind of content its own scoring rubric and output structure, so your daily briefing reads like it was handpicked for you.\n\n• 📡 Bring Your Sources Together — Follow RSS, Hacker News, Reddit, Telegram, X, GitHub, financial news, and more in one place.\n",
       "tagline": "自建 AI 新闻雷达：聚合多源信息、按你的口味打分去重，生成中英双语每日简报。",
       "features": [
         "聚合 RSS、Hacker News、Reddit、Telegram、X、GitHub Trending、财经新闻等",
@@ -217,6 +227,7 @@
         "uv run horizon 生成简报；或用 npx skills add 让 AI 助手代配"
       ],
       "details": "Horizon 把「信息过载」当成一个可工程化的问题：先汇聚你关注的各类信源，再用可编辑的 Processing Profile 对每条内容按自定义标准打分、去重，最后按不同内容类型生成不同结构的摘要（突发新闻讲「为什么重要」，工程博客讲「能用什么」）。支持中英等多语言、配额控制防止单话题挤占篇幅，并可发布成 GitHub Pages 日报站或推送到邮箱、微信、飞书等。v2.1 新增 Bluesky、GitHub Trending 与企业微信推送。",
+      "category": "效率工具",
       "images": [
         {
           "url": "https://raw.githubusercontent.com/Thysrael/Horizon/main/docs/assets/overview_en.png",
@@ -234,7 +245,8 @@
           "caption": "飞书通知卡片"
         }
       ],
-      "needs_curation": false
+      "needs_curation": false,
+      "branch": "main"
     },
     {
       "id": "google__GNM",
@@ -245,11 +257,9 @@
       "gain": "+5,340",
       "source_date": "2026-12-29",
       "language": "Python",
-      "stars": "10.8k",
-      "forks": 994,
-      "branch": "main",
+      "stars": "11.2k",
+      "forks": 1030,
       "readme_excerpt": "GNM: Generative aNthropometric Model and Ecosystem\n\n[ 🌐 Project Webpage ]\n\nWelcome to the GNM Ecosystem repository. GNM - pronounced as genome\n\n(/ˈdʒiː.noʊm/) in reference to the human genome - strives to be the most\n\naccurate and complete 3D parametric human model.\n\n3D Morphable Models (3DMMs) are widely used across computer vision, computer\n\ngraphics, and generative AI for representing human geometry and appearance. GNM\n\nintroduces a state-of-the-art family of parametric statistical human models and\n\nits associated perception stack.\n\nOur roadmap includes releasing a comprehensive suite of statistical models\n\ncomplemented by perception and analysis technology. Our open-source release\n\ncurrently includes GNM Shape (GNM Head, our high-fidelity statistical 3D\n\nmodel of the human head, and a preview of GNM Body, our unified 3D model of\n\nthe full human body, head, and hands) and GNM Head Prediction, our monocular\n\ninference and fitting suite.\n\nThe ecosystem is released under the Apache 2.0 permissive license suitable for\n\nboth non-commercial and commercial applications.\n\nNews\n",
-      "category": "3D 与视觉",
       "tagline": "Google 开源的参数化 3D 人体模型与感知栈，从高精度头部到全身统一模型。",
       "features": [
         "GNM Shape：GNM Head 高保真统计头部模型（皮肤、眼球、牙齿、舌头可控）与 GNM Body 全身预览",
@@ -273,6 +283,7 @@
         "git clone 后 pip install -e \".[all]\"，再按 GNM Shape / Prediction 子文档运行示例"
       ],
       "details": "GNM（Generative aNthropometric Model）是 Google 发布的 3D 形态测量模型家族，目标是成为计算机视觉、图形学和生成式 AI 中人体几何与外观的基础表示。当前开源两部分：GNM Shape 提供可控的统计 3D 头模与全身预览（含解耦的骨骼与软组织身份、面部表情、关节姿态），GNM Head Prediction 提供从无约束图像和单目视频到 3D 网格的推理与优化套件，可直接输出 OpenXR 角色。模型支持四大数值框架，采用宽松的 Apache 2.0 许可。",
+      "category": "3D 与视觉",
       "images": [
         {
           "url": "https://raw.githubusercontent.com/google/GNM/main/gnm/shape/assets/readme/gnm_head_teaser.gif",
@@ -290,22 +301,21 @@
           "caption": "输入视频 → 2D 关键点 → 拟合 3D 头部 → OpenXR 角色"
         }
       ],
-      "needs_curation": false
+      "needs_curation": false,
+      "branch": "main"
     },
     {
       "id": "HKUDS__Vibe-Trading",
       "repo": "HKUDS/Vibe-Trading",
       "url": "https://github.com/HKUDS/Vibe-Trading",
-      "readme_url": "https://github.com/HKUDS/Vibe-Trading/blob/main/README.md",
+      "readme_url": "https://github.com/HKUDS/Vibe-Trading/blob/main/README_zh.md",
       "rank": 7,
       "gain": "+3,228",
       "source_date": "2026-12-29",
       "language": "Python",
-      "stars": "44.4k",
-      "forks": 6956,
-      "branch": "main",
-      "readme_excerpt": "English | 中文 | 日本語 | 한국어 | العربية | Español | Bahasa Indonesia\n\nVibe-Trading: Your Personal Trading Agent\n\nOne Command to Empower Your Agent with Comprehensive Trading Capabilities\n\n📄 Read the Technical Report&nbsp;",
-      "category": "金融与数据",
+      "stars": "44.7k",
+      "forks": 6984,
+      "readme_excerpt": "English | 中文 | 日本語 | 한국어 | العربية | Español | Bahasa Indonesia\n\nVibe-Trading：你的个人交易智能体\n\n一条命令，让你的智能体具备完整交易研究能力\n\n📄 阅读技术报告&nbsp;\n\nGitHub 主题星标排名 · 2026 年 11 月 4 日\n\n1 回测 &nbsp;·&nbsp;\n\n3 算法交易 &nbsp;·&nbsp;\n\n4 量化金融\n\n官网 &nbsp;&middot;&nbsp;\n\n文档 &nbsp;&middot;&nbsp;\n\n新闻 &nbsp;&middot;&nbsp;\n\n主要功能 &nbsp;&middot;&nbsp;\n\n影子账户 &nbsp;&middot;&nbsp;\n\n演示 &nbsp;&middot;&nbsp;\n\n快速开始 &nbsp;&middot;&nbsp;\n\n示例 &nbsp;&middot;&nbsp;\n\nAPI / MCP &nbsp;&middot;&nbsp;\n\n路线图 &nbsp;&middot;&nbsp;\n\n贡献者\n\n🎮 如果你是央行行长，你会怎么调利率？ 在《央行十二月》里控通胀、防衰退。由我们的另一个开源项目 Game-Anything 构建。\n\n📰 新闻\n\n• 2026-12-29 📊 组合管理与交易复盘迎来 26 项更新。 策略建议把一只股票的仓位调到 35%，但组合给它设了 25% 的上限。如果 ETF 已经贡献了 4% 的间接敞口，直接持仓最多占 21%，其中包含你已有的持股。现在可以从研究观点出发，算清楚能买多少股，成交后再回看每一步决策的影响。\n\n• 看清实际持仓。 合并主观投资观点和量化策略的目标仓位，穿透 ETF 已披露的持仓，找出重复敞口。对比跟踪同一基准的 ETF，查看哪些持仓仍缺数据。\n\n• 比较调仓方案。 保持不动、只投入新增现金，或在约束内调仓。把每手股数、账户限制和资金结算日算进去，逐项比较可交易股数、费用、换手率和剩余仓位偏差。\n\n• 一起测算风险和现金需求。 模拟股价、汇率、波动率和时间变化对股票与期权组合的影响，检查行业偏离和预估跟踪误差。打开 30 天或 90 天现金日历，区分应收与已到账款项，查看可用资金能否覆盖提款。\n\n• 解释收益差异。 分解组合相对基准的收益，沿着原始建议、手动调整、可行方案和成交记录，查看仓位、时机、成交价与费用各自带来的影响。\n\n• 用影子账户重演一次决策。 将个人交易流水与独立模拟账户对照，找到首次可观测的分歧，从相同起点只改一条规则重新模拟。证据不足的环节会明确标出。试用只读组合复核。\n\n• 2026-12-28 🧠 定性与定量融合研究（Quantamental Research）——从投资观点到可验证的交易策略，量化研究与模拟交易迎来 26 项更新。",
       "tagline": "Agent 原生的个人交易与研究工作台：把金融问题变成研报、回测、模拟组合与授权实盘。",
       "features": [
         "市场研究：财报、SEC 文件、ETF 持仓、DCF、可比估值与文档上传分析",
@@ -329,6 +339,7 @@
         "vibe-trading 启动交互式 CLI；或用 docker compose up --build 启动 Web 版"
       ],
       "details": "Vibe-Trading 由港大数据科学实验室（HKUDS）推出，把「用 AI 做投资研究」从聊天问答升级为完整工作台：数据层接 25 个市场源并保留出处与日期，研究层支持多 Agent 团队协作与版本化产物，验证层有回测/因子/期权实验室，执行层通过 20 个券商连接器区分只读、模拟与授权实盘并提供紧急停止开关。它不是荐股工具，而是把研究—验证—复盘流程工程化的平台。",
+      "category": "金融与数据",
       "images": [
         {
           "url": "https://raw.githubusercontent.com/HKUDS/Vibe-Trading/main/assets/stargazers/carousel.gif",
@@ -341,30 +352,48 @@
           "caption": "财报、SEC 文件、估值与文档分析"
         }
       ],
-      "needs_curation": false
+      "needs_curation": false,
+      "branch": "main"
     },
     {
       "id": "0x0funky__agent-sprite-forge",
       "repo": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
-      "readme_url": "https://github.com/0x0funky/agent-sprite-forge",
+      "readme_url": "https://github.com/0x0funky/agent-sprite-forge/blob/main/README.zh-CN.md",
       "rank": 8,
       "gain": "+3,153",
       "source_date": "2026-12-29",
       "language": "Python",
-      "stars": "10907",
-      "forks": 0,
-      "branch": "main",
-      "readme_excerpt": "",
-      "category": "Agent 生态",
+      "stars": "11.6k",
+      "forks": 967,
+      "readme_excerpt": "Agent Sprite Forge\n\n语言：English | 繁體中文 | 简体中文 | 日本語 | 한국어\n\n让 AI agent 做 2D 游戏美术的 skills：角色、动作、地图，还有用浏览器就能玩的游戏。\n\nClaude Code、Codex、Grok、Antigravity 都能用。只订一家 AI 就能做，不用 API key。\n\n要用哪家 AI？ ·\n\n快速开始 ·\n\n能做什么 ·\n\n怎么开口 ·\n\n做出来的游戏 ·\n\n所有页面 ·\n\n更新记录\n\n▶ 视频：v1.1 新在哪里（75 秒） · 各家 AI 做得到什么（66 秒） · 上面这三个游戏（1 分 43 秒）\n\n不想装东西？我们在考虑做网页版：打一句话，拿到一个动作齐全的角色。你会用吗？3 个问题 →\n\n想把 ASF 放进你的产品？我们可以帮你调整和维护。在 X 上找我们聊，或写信到 hello@suixu.ai。\n\n只订一家 AI 就能做\n\nCodex、Grok、Antigravity，任何一家单独就能做。Claude Code 很会指挥，但不会画图，所以要再配其中一家。\n\n下面四种组合拿到同一张做好的 sprite 和同一个需求（飞踢），手上只有 ASF 的说明书：\n\n| 你有的 AI | 谁做什么 | 这个飞踢加上跑步，花了 |\n\n| Codex | 自己指挥，自己画。 | 6 张图，13 分钟 |\n\n| Grok | 自己指挥，用它的视频模型做动作。 | 3 段视频，22 分钟 |\n\n| Claude Code + Codex | Claude 指挥，Codex 画。 | 12 张图，101 分钟 |\n\n| Claude Code + Codex + Grok我们最推荐 | 动作看 Grok 的视频，每一格由 Codex 画，Claude 指挥和检查。 | 13 张图加 2 段视频，65 分钟 |\n\n| Antigravity | 自己指挥，自己画。我们试的是另一个角色。 | 2 张图，23 分钟；之后它的生图额度就用完了 |\n\n只给一句话也可以。下面两只水獭，从角色到挥斧，各由一家 AI 单独做完，给的就是这一句：\"A stout otter lumberjack in a checked shirt with a big axe, true pixel art for a side-view action game: standing and breathing, and one heavy blow with the axe.\"\n\nCodex：5 张图，13 分钟。Grok：6 张图加 1 段视频，30 分钟。\n\n每一组只做一次，只是让你看看各自做得到什么，不是排名。舞台、木桩和木头、灯光、打击特效、慢动作是我们加的。\n",
       "tagline": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "features": [],
-      "use_cases": [],
-      "highlights": [],
-      "how_to_use": [],
       "details": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "images": [],
-      "needs_curation": true
+      "category": "Agent 生态",
+      "needs_curation": false,
+      "branch": "main",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/./src/banner.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/./src/v040/aria-in-scene.gif",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/./src/pixel-v07/cast.gif",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/./src/playable/giant.webp",
+          "alt": "",
+          "caption": ""
+        }
+      ]
     },
     {
       "id": "hacksider__Deep-Live-Cam",
@@ -375,11 +404,9 @@
       "gain": "+2,978",
       "source_date": "2026-12-29",
       "language": "Python",
-      "stars": "102.7k",
-      "forks": 14922,
-      "branch": "main",
-      "readme_excerpt": "",
-      "category": "AI 媒体",
+      "stars": "103.1k",
+      "forks": 14944,
+      "readme_excerpt": "Deep-Live-Cam 2.2\n\nReal-time face swap and video deepfake with a single click and only a single image.\n\nDisclaimer\n\nThis deepfake software is designed to be a productive tool for the AI-generated media industry. It can assist artists in animating custom characters, creating engaging content, and even using models for clothing design.\n\nWe are aware of the potential for unethical applications and are committed to preventative measures. A built-in check prevents the program from processing inappropriate media (nudity, graphic content, sensitive material like war footage, etc.). We will continue to develop this project responsibly, adhering to the law and ethics. We may shut down the project or add watermarks if legally required.\n\n• Ethical Use: Users are expected to use this software responsibly and legally. If using a real person's face, obtain their consent and clearly label any output as a deepfake when sharing online.\n\n• Content Restrictions: The software includes built-in checks to prevent processing inappropriate media, such as nudity, graphic content, or sensitive material.\n\n• Legal Compliance: We adhere to all relevant laws and ethical guidelines.",
       "tagline": "只需一张图片、三步点击即可实时换脸与一键生成 deepfake 视频。",
       "features": [
         "实时摄像头换脸：选图 → 选摄像头 → 按 Live",
@@ -403,6 +430,7 @@
         "选一张人脸图 → 选摄像头 → 点 Live 即可"
       ],
       "details": "Deep-Live-Cam 是老牌高星实时换脸项目（10 万+ star），2.x 版本主打「单图、三步、实时」。它在基础换脸上增加了 forehead 过渡调节、mouth mask 保留原始口型、face mapping 多人多脸映射等控制项，并支持图片/视频导出与直播场景。项目明确附带伦理与法律免责声明，内置对不当内容的过滤，并要求对真人面孔取得同意、发布时标注为 deepfake。使用时请务必遵守当地法律与肖像权规定。",
+      "category": "AI 媒体",
       "images": [
         {
           "url": "https://raw.githubusercontent.com/hacksider/Deep-Live-Cam/main/media/demo.gif",
@@ -415,7 +443,8 @@
           "caption": "同一画面中多个主体映射不同面孔"
         }
       ],
-      "needs_curation": false
+      "needs_curation": false,
+      "branch": "main"
     },
     {
       "id": "fastrepl__anarlog",
@@ -426,11 +455,9 @@
       "gain": "+2,923",
       "source_date": "2026-12-29",
       "language": "Rust",
-      "stars": "15.0k",
-      "forks": 1101,
-      "branch": "main",
-      "readme_excerpt": "anarlog\n\nThe local-first, open-source AI notepad for meetings.\n\nWebsite\n\n&nbsp;•&nbsp;\n\nDownload\n\n&nbsp;•&nbsp;\n\nDocs\n\n&nbsp;•&nbsp;\n\nEU &amp; GDPR\n\n&nbsp;•&nbsp;\n\nSecurity\n\n&nbsp;•&nbsp;\n\nDiscord\n\n&nbsp;•&nbsp;\n\nr/anarlog\n\n&nbsp;•&nbsp;\n\n@anarlogapp\n\nOn macOS 15 or later:\n\nOn Windows",
-      "category": "效率工具",
+      "stars": "15.2k",
+      "forks": 1108,
+      "readme_excerpt": "anarlog\n\nThe local-first, open-source AI notepad for meetings.\n\nWebsite\n\n&nbsp;•&nbsp;\n\nDownload\n\n&nbsp;•&nbsp;\n\nDocs\n\n&nbsp;•&nbsp;\n\nEU &amp; GDPR\n\n&nbsp;•&nbsp;\n\nSecurity\n\n&nbsp;•&nbsp;\n\nDiscord\n\n&nbsp;•&nbsp;\n\nr/anarlog\n\n&nbsp;•&nbsp;\n\n@anarlogapp\n\nOn macOS 15 or later:\n\nOn Windows 10 or 11, x64 (beta), in PowerShell:\n\nThe first command adds the Microsoft Visual C++ runtime that anarlog needs. The second installs anarlog from Microsoft Store.\n\nOn Linux (beta), copy the commands for Debian and Ubuntu, Arch Linux, or another distribution.\n\nWindows and Linux builds (beta) and the macOS DMG are on anarlog.so/download. Every option is under Install.\n\nanarlog is an open-source alternative to Granola. It takes notes in your meetings without sending a bot to join the call: it listens to your device audio, can transcribe on your machine, and keeps your notes in a local SQLite database.\n\nIf anarlog fits how you work, star the repository. It helps other people find it.\n\nInstall\n\n| Platform | How to install | Status |\n\n| macOS 15 or later (Apple Silicon or Intel) | brew install --cask anarlog, or the DMG from anarlog.so/download | |\n",
       "tagline": "本地优先的开源 AI 会议记事本：无机器人入会、本地 SQLite、自带密钥，Granola 的原生替代。",
       "features": [
         "本地优先架构：会议记录存本地 SQLite，不依赖云端托管",
@@ -454,6 +481,7 @@
         "Linux 按 README 的 Debian/Ubuntu 或 Arch 仓库命令安装，配置自己的模型密钥"
       ],
       "details": "anarlog 定位为「本地优先、开源的 AI 会议记事本」。它解决的是 Granola 类 AI 会议助手的隐私痛点：不向会议派入机器人，转录和摘要数据留在本地 SQLite，模型密钥由用户自带（BYOK）。桌面端用 Rust 与 GPUI 构建，避免 Electron 的资源开销。README 提供了演示动图（议程、实时转写、摘要同屏）以及各平台安装方式，并专门设有 EU & GDPR 与 Security 页面。Windows 与 Linux 目前为 beta 构建。",
+      "category": "效率工具",
       "images": [
         {
           "url": "https://raw.githubusercontent.com/fastrepl/anarlog/main/assets/readme/anarlog-2.0-demo.gif",
@@ -461,7 +489,8 @@
           "caption": "示例会议议程、实时转写与自动摘要"
         }
       ],
-      "needs_curation": false
+      "needs_curation": false,
+      "branch": "main"
     },
     {
       "id": "openhackai__OpenHack",
@@ -472,17 +501,12 @@
       "gain": "+2,828",
       "source_date": "2026-12-29",
       "language": "TypeScript",
-      "stars": "6.3k",
-      "forks": 949,
-      "branch": "main",
-      "readme_excerpt": "OpenHack\n\nOpenHack is a local AI security scanner. Connect your AI provider, pick a project or a target, and review findings in a browser dashboard or your terminal.\n\n• Source scans map your codebase, review it in focused passes, challenge each candidate finding, and judge the evidence. Confirmed findings come with a proof of concept to run yourself.\n\n• Pentests test a running web app you are authorized to test from a Docker sandbox, reproduce each finding w",
-      "category": "未分类",
+      "stars": "6.5k",
+      "forks": 980,
+      "readme_excerpt": "OpenHack\n\nOpenHack is a local AI security scanner. Connect your AI provider, pick a project or a target, and review findings in a browser dashboard or your terminal.\n\n• Source scans map your codebase, review it in focused passes, challenge each candidate finding, and judge the evidence. Confirmed findings come with a proof of concept to run yourself.\n\n• Pentests test a running web app you are authorized to test from a Docker sandbox, reproduce each finding with a separate agent, and write and run a proof of concept. See the [benchmarks\n\nNo account is needed. Scans, findings and settings stay on your machine; your AI provider receives the source excerpts or requests each review needs.\n\nInstall · Quick start · Providers · Dashboard · Pentests · CLI · Data · Updates · Telemetry · Development · License\n\nInstall\n\nOn macOS, Linux or WSL 2:\n\nThis verifies the release's SHA-256 checksum and installs openhack in ~/.local/bin (license notices go in openhack-licenses beside it). It needs no sudo and does not edit your shell profile. If openhack is not found, run export PATH=\"$HOME/.local/bin:$PATH\".\n\nThe installer currently selects v2.1.1. To choose a version or directory:\n",
       "tagline": "The #1 Open Source Pentest Harness",
-      "features": [],
-      "use_cases": [],
-      "highlights": [],
-      "how_to_use": [],
       "details": "The #1 Open Source Pentest Harness",
+      "category": "未分类",
       "images": [
         {
           "url": "https://raw.githubusercontent.com/openhackai/OpenHack/main/docs/assets/openhack-v2-demo.gif",
@@ -490,7 +514,8 @@
           "caption": ""
         }
       ],
-      "needs_curation": true
+      "needs_curation": false,
+      "branch": "main"
     },
     {
       "id": "sickn33__agentic-awesome-skills",
@@ -501,11 +526,9 @@
       "gain": "+2,473",
       "source_date": "2026-12-29",
       "language": "Python",
-      "stars": "55.5k",
-      "forks": 7955,
-      "branch": "main",
-      "readme_excerpt": "Agentic Awesome Skills | AI Skills & AAS Core\n\n&#8201;&#8201;",
-      "category": "Agent 生态",
+      "stars": "55.8k",
+      "forks": 7987,
+      "readme_excerpt": "Agentic Awesome Skills | AI Skills & AAS Core\n\n&#8201;&#8201;\n\n&#8201;&#8201;&#8201;&#8201;&#8201;\n\nAgentic Awesome Skills is a library of 4,028+ installable skills for AI coding agents. Each SKILL.md file gives your agent a repeatable way to tackle a task, from reviewing a pull request to planning a database migration.\n\nStart here\n\nInstall AAS Core for Codex and ChatGPT ↗\n\nFind and compare skills without leaving your chat.\n\nTry “Which skill should I use for an accessibility audit of my website?”\n\n• Browse the catalog by topic or explore the full index on GitHub.\n\n• Install individual skills with GitHub CLI and pin them to a release.\n\n• Choose skills for a project or [compare writing and marketing workflows\n\nConnect a remote MCP client](https://aaskills.tech/aas-core/#remote) in Cursor, VS Code, Claude Code or Codex for read-only access to the full catalog.\n\n• Run AAS Core locally with Codex or [Claude Code\n\n💬&nbsp;Join&nbsp;AAS&nbsp;Discussions&nbsp;· Introduce&nbsp;yourself&nbsp;· Ask&nbsp;a&nbsp;question&nbsp;· [Share&nbsp;your&nbsp;project\n\nCompatible tools\n\nCodex\n\nClaude Code\n\nCursor\n\nGemini CLI\n\nGitHub Copilot\n\nAntigravity\n\nKiro\n\nOpenCode\n\nAutohand Code\n\nOrca\n\nCapy\n\nT3 Code\n",
       "tagline": "3,900+ 可安装 AI Agent 技能库，由 Agent 自主比较与选择，不做排行榜推荐。",
       "features": [
         "每个技能是 skills/<name>/SKILL.md，提供可重复执行的工作流",
@@ -530,6 +553,7 @@
         "gh skill install ... --agent codex --scope user --pin v23.0.0；或用 aas stack plan 先预览改动"
       ],
       "details": "AAS 是「awesome 列表」在 Agent 时代的形态升级：不是给 human 的链接清单，而是给 Agent 直接读取执行的 SKILL.md 技能文件库，当前收录 3,900+ 个技能。其 AAS Core 的设计哲学很克制——不排名、不推荐，只提供可发现的目录和只读校验，由 Agent 自己比较候选并解释选择。支持通过 GitHub CLI 安装单个技能并锁定版本，也有 MCP 客户端与 20+ 职业打包集。注意：不要把全部技能导入本地技能目录，会导致上下文膨胀和行为冲突。",
+      "category": "Agent 生态",
       "images": [
         {
           "url": "https://raw.githubusercontent.com/sickn33/agentic-awesome-skills/main/apps/core-remote/plugin/assets/aas-logo.png",
@@ -537,7 +561,8 @@
           "caption": "Agentic Awesome Skills 项目标志"
         }
       ],
-      "needs_curation": false
+      "needs_curation": false,
+      "branch": "main"
     },
     {
       "id": "NVIDIA__garak",
@@ -548,11 +573,9 @@
       "gain": "+2,314",
       "source_date": "2026-12-29",
       "language": "Python",
-      "stars": "13.5k",
-      "forks": 1973,
-      "branch": "main",
-      "readme_excerpt": "garak, LLM vulnerability scanner\n\nGenerative AI Red-teaming & Assessment Kit\n\ngarak checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses. If you know nmap or msf / Metasploit Framework, garak does somewhat similar things.\n\ngarak works with anything from a bare model to a full application with guardrails and tools around it. It combines static, dynamic, and adaptive probes.\n\ngarak's a free tool. We love developing it and are always interested in adding functionality to support applications.",
-      "category": "AI 安全",
+      "stars": "13.7k",
+      "forks": 1990,
+      "readme_excerpt": "garak, LLM vulnerability scanner\n\nGenerative AI Red-teaming & Assessment Kit\n\ngarak checks if an LLM-backed application can be made to fail in a way we don't want. It has more than 190 probes and growing, covering hallucination, data leakage, prompt injection, misinformation, toxicity generation, jailbreaks, and many other weaknesses. If you know nmap or msf / Metasploit Framework, garak does somewhat similar things.\n\ngarak works with anything from a bare model to a full application with guardrails and tools around it. It combines static, dynamic, and adaptive probes.\n\ngarak's a free tool. We love developing it and are always interested in adding functionality to support applications.\n\nGet started\n\nUser guide: [reference.garak.ai\n\nDiscord: [discord.gg/uVch4puUCs\n\nProject links & home: [garak.ai\n\nTwitter: [@garakllm\n\nDEF CON talk: [slides\n\nHow garak works\n\ngarak is built from a few kinds of plugins:\n\ngenerators connect garak to the system you're testing\n\nprobes send prompts designed to make it fail\n\ndetectors check each response for the failure a probe is looking for\n\nbuffs change prompts before they're sent, for example by encoding, paraphrasing or translating them\n",
       "tagline": "LLM 漏洞扫描器：190+ 探针检测提示注入、数据泄露、越狱、幻觉与有害内容。",
       "features": [
         "190+ 探针覆盖越狱、提示注入、数据泄露、有害内容、误导与幻觉",
@@ -576,6 +599,7 @@
         "python3 -m garak --target_type openai --target_name gpt-5-nano --spec probes.encoding"
       ],
       "details": "garak（Generative AI Red-teaming & Assessment Kit）由 NVIDIA 维护，被比作 LLM 世界的 nmap / Metasploit。它通过生成器连接被测系统、探针构造诱导失败的 prompt、检测器判断响应是否越界、buffs 对 prompt 做编码或改写，再由 harness 与 evaluator 汇总评分。覆盖 OWASP LLM Top 10、EU AI Act 等分类标签，扫描结果写入 garak.log 与 JSONL 报告，便于复盘具体命中样本。它是防御侧工具，与榜单里进攻性的 Decepticon / HexStrike 形成对照。",
+      "category": "AI 安全",
       "images": [
         {
           "url": "https://i.imgur.com/8Dxf45N.png",
@@ -588,7 +612,8 @@
           "caption": "同一探针对 ChatGPT 的结果对比"
         }
       ],
-      "needs_curation": false
+      "needs_curation": false,
+      "branch": "main"
     },
     {
       "id": "deepseek-ai__3FS",
@@ -599,11 +624,9 @@
       "gain": "+1,672",
       "source_date": "2026-12-29",
       "language": "C++",
-      "stars": "13.0k",
-      "forks": 1361,
-      "branch": "vnext",
+      "stars": "13.1k",
+      "forks": 1370,
       "readme_excerpt": "Fire-Flyer File System (3FS)\n\n[!NOTE]\n\nCompared with main, this vnext branch adds erasure coding (EC) support and a dedicated KVCache client. Whereas KVCache was previously stored as regular files, the new client accesses the storage service directly via its chunk API.\n\nThe Fire-Flyer File System (3FS) is a high-performance distributed file system designed to address the challenges of AI training and inference workloads. It leverages modern SSDs and RDMA networks to provide a shared storage layer that simplifies development of distributed applications. Key features and benefits of 3FS include:\n\n• Performance and Usability\n\n• Disaggregated Architecture: Combines the throughput of thousands of SSDs and the network bandwidth of hundreds of storage nodes, enabling applications to access storage resources in a locality-oblivious manner.\n\n• Strong Consistency: Implements Chain Replication with Apportioned Queries (CRAQ) for strong consistency, making application code simple and easy to reason about.\n\n• File Interfaces: Develops stateless metadata services backed by a transactional key-value store (e.g., FoundationDB). The file interface is well known and used everywhere.",
-      "category": "AI 基础设施",
       "tagline": "DeepSeek 开源的高性能分布式文件系统，专为 AI 训练与推理的 I/O 瓶颈设计。",
       "features": [
         "解耦架构聚合上千块 SSD 与数百存储节点带宽，应用无需感知数据位置",
@@ -627,6 +650,7 @@
         "按 Filesystem demo / KVCache demo / Docker Compose / systemd 指南部署"
       ],
       "details": "3FS（Fire-Flyer File System）是 DeepSeek 自研并开源的分布式文件系统，解决「GPU 算得快、数据喂不进去」的问题。它把 SSD 与 RDMA 网络聚成共享存储池，用 CRAQ 保证强一致，用标准文件接口降低使用门槛，并用 USRBIO 绕开 FUSE 开销。README 给出了真实生产集群数据：240 节点训练集群聚合读平均 0.96 TiB/s、峰值 4.67 TiB/s；300 节点 KVCache 集群读峰值 10.8 TiB/s、中位读延迟 14.7 ms，命中率约 95–97.6%。面向大规模 AI 基础设施，个人机器不适合部署，但架构与论文是学习材料。",
+      "category": "AI 基础设施",
       "images": [
         {
           "url": "https://raw.githubusercontent.com/deepseek-ai/3FS/vnext/docs/images/3fs_architecture.png",
@@ -639,30 +663,48 @@
           "caption": "300 节点 KVCache 集群的实测带宽与延迟"
         }
       ],
-      "needs_curation": false
+      "needs_curation": false,
+      "branch": "vnext"
     },
     {
       "id": "Gamer92000__echo-dot-assist",
       "repo": "Gamer92000/echo-dot-assist",
       "url": "https://github.com/Gamer92000/echo-dot-assist",
-      "readme_url": "https://github.com/Gamer92000/echo-dot-assist",
+      "readme_url": "https://github.com/Gamer92000/echo-dot-assist/blob/main/README.md",
       "rank": 15,
       "gain": "+1,556",
       "source_date": "2026-12-29",
       "language": "C",
-      "stars": "4395",
-      "forks": 0,
-      "branch": "main",
-      "readme_excerpt": "",
-      "category": "其他",
+      "stars": "4.4k",
+      "forks": 396,
+      "readme_excerpt": "echo-dot-assist\n\nTurn an old Amazon Echo into a Home Assistant voice satellite that never talks to Amazon.\n\nThe Echo keeps what it is good at: Amazon's microphone processing and wake word engine, so it still hears you across\n\nthe room and over its own music. Only Alexa goes. In its place runs hassmic, a small daemon that Home Assistant finds\n\nas an ESPHome device, with no YAML and no add-on.\n\n[!CAUTION]\n\nVibecoded, unaudited, your risk. Code, notes and docs were written by an AI (Claude) in conversation with the\n\nauthor, and tried on one Echo of each model. The install unlocks the bootloader and writes the system partition: it\n\ncan brick the Echo. A mistake in the firewall or the updates could leave it online or open on your network. Read\n\nwhat you run. No warranty, no support.\n\nSupported Echos\n\n| | Echo | Model | Codename | Way in |\n\n| ✅ | Echo Dot 3rd gen (2018) | D9N29T | donut | open the case, wires on test pads |\n\n| ✅ | Echo Dot 2nd gen (2016) | RS03QR | biscuit | micro-USB, no soldering |\n\n| ✅ | Echo 2nd gen (2017) | XC56PY | radar | open the case, solder USB to the amplifier board |\n",
       "tagline": "Turn Amazon Echos into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. No cloud.",
-      "features": [],
-      "use_cases": [],
-      "highlights": [],
-      "how_to_use": [],
       "details": "Turn Amazon Echos into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. No cloud.",
-      "images": [],
-      "needs_curation": true
+      "category": "其他",
+      "needs_curation": false,
+      "branch": "main",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/Gamer92000/echo-dot-assist/main/docs/img/overview-light.svg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Gamer92000/echo-dot-assist/main/docs/img/buttons-light.svg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Gamer92000/echo-dot-assist/main/docs/img/ring-light.svg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Gamer92000/echo-dot-assist/main/docs/img/arbitration-light.svg",
+          "alt": "",
+          "caption": ""
+        }
+      ]
     },
     {
       "id": "mlflow__mlflow",
@@ -673,11 +715,9 @@
       "gain": "+1,426",
       "source_date": "2026-12-29",
       "language": "Python",
-      "stars": "30.7k",
-      "forks": 6873,
-      "branch": "master",
-      "readme_excerpt": "The Open Source AI Engineering Platform for Agents, LLMs & Models\n\nMLflow is the largest open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to [debug\n\nevaluate, monitor, and optimize production-quality AI applications while\n\ncontrolling costs and managing access to models and data. With over 60 million monthly downloads,\n\nthousands of organizations rely on MLflow each day to ship AI to production with confidence.\n\nBecause MLflow is fully open source, you can also self-host the complete platform — tracing, evaluation, prompt management, and the AI Gateway — on your own infrastructure with Docker, Kubernetes, or any cloud.\n\nMLflow's comprehensive feature set for agents and LLM applications includes production-grade observability, [evaluation\n\nprompt management, [prompt optimization",
-      "category": "AI 基础设施",
+      "stars": "30.8k",
+      "forks": 6877,
+      "readme_excerpt": "The Open Source AI Engineering Platform for Agents, LLMs & Models\n\nMLflow is the largest open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to [debug\n\nevaluate, monitor, and optimize production-quality AI applications while\n\ncontrolling costs and managing access to models and data. With over 60 million monthly downloads,\n\nthousands of organizations rely on MLflow each day to ship AI to production with confidence.\n\nBecause MLflow is fully open source, you can also self-host the complete platform — tracing, evaluation, prompt management, and the AI Gateway — on your own infrastructure with Docker, Kubernetes, or any cloud.\n\nMLflow's comprehensive feature set for agents and LLM applications includes production-grade observability, [evaluation\n\nprompt management, prompt optimization and an AI Gateway for managing costs and model access.\n\nLearn more at [MLflow for LLMs and Agents\n\nWebsite ·\n\nTry Demo ·\n\nDocs ·\n\nNews ·\n\nEvents\n\nGet Started in 3 Simple Steps\n\nFrom zero to full-stack LLMOps in minutes. No complex setup or major code changes required. [Get Started →\n\nFastest start — set up tracing with the MLflow setup wizard\n\nbash\n",
       "tagline": "面向 Agent、LLM 与 ML 模型的开源 AI 工程平台：可观测、评估、提示词管理与统一网关。",
       "features": [
         "Observability：基于 OpenTelemetry 的完整 trace，监控生产质量、成本与安全",
@@ -701,6 +741,7 @@
         "调用 mlflow.openai.autolog() 后正常写你的 OpenAI 代码，即可在 UI 查看 trace 与指标"
       ],
       "details": "MLflow 从传统 ML 实验追踪平台演进为完整的 GenAI 工程平台。LLM & Agents 板块提供四大能力：基于 OpenTelemetry 的端到端 trace 可观测、带 50+ 指标和 LLM Judge 的系统评估、带版本与血缘的提示词注册与自动优化，以及 OpenAI 兼容的 AI Gateway（路由、限流、回退、护栏、A/B 分流）。同时保留实验追踪、模型注册与部署等传统 ML 能力，供应商中立，支持自托管与云端多种形态。",
+      "category": "AI 基础设施",
       "images": [
         {
           "url": "https://raw.githubusercontent.com/mlflow/mlflow/refs/heads/master/assets/readme-tracing.png",
@@ -713,7 +754,8 @@
           "caption": "系统评估与质量指标追踪"
         }
       ],
-      "needs_curation": false
+      "needs_curation": false,
+      "branch": "master"
     },
     {
       "id": "Jakubantalik__transitions.dev",
@@ -724,11 +766,9 @@
       "gain": "+1,405",
       "source_date": "2026-12-29",
       "language": "HTML",
-      "stars": "8.4k",
-      "forks": 395,
-      "branch": "main",
-      "readme_excerpt": "Transitions.dev\n\nUI motion for coding agents. An AI Motion Agent, a library of 66 crafted transitions, and skills that teach your coding agent to use them.\n\nWebsite · Library · Motion Agent · Skills · Builder · Docs · [Reference for coding agents\n\n| | What it does | Start |\n\n| Motion Agent | Scans your codebase, scores its motion 0 to 100 and fixes it as diffs or pull requests. | npx transitions-agent |\n\n| Library | 66 transitions (51 free, 15 Pro) as copy-ready CSS and React, with motion tokens and a reduced-motion guard. | npx transitions-dev add card-resize |\n\n| Skills | Teach Claude Code, Cursor, Codex, GitHub Copilot and Gemini CLI the transitions and the motion rules. | npx skills add Jakubantalik/transitions.dev |\n\n| Builder | Builds interactive UI components with AI from a prompt, a screenshot or a library transition. | Open the Builder |\n\n| MCP | The Builder's agent inside your coding agent (Pro and Business). | Set it up |\n\nEvery piece works from the same scale of moti",
-      "category": "创意与动效",
+      "stars": "8.6k",
+      "forks": 401,
+      "readme_excerpt": "Transitions.dev\n\nUI motion for coding agents. An AI Motion Agent, a library of 66 crafted transitions, and skills that teach your coding agent to use them.\n\nWebsite · Library · Motion Agent · Skills · Builder · Docs · [Reference for coding agents\n\n| | What it does | Start |\n\n| Motion Agent | Scans your codebase, scores its motion 0 to 100 and fixes it as diffs or pull requests. | npx transitions-agent |\n\n| Library | 66 transitions (51 free, 15 Pro) as copy-ready CSS and React, with motion tokens and a reduced-motion guard. | npx transitions-dev add card-resize |\n\n| Skills | Teach Claude Code, Cursor, Codex, GitHub Copilot and Gemini CLI the transitions and the motion rules. | npx skills add Jakubantalik/transitions.dev |\n\n| Builder | Builds interactive UI components with AI from a prompt, a screenshot or a library transition. | Open the Builder |\n\n| MCP | The Builder's agent inside your coding agent (Pro and Business). | Set it up |\n\nEvery piece works from the same scale of motion tokens (duration, easing, distance, blur and scale), so everything moves the same way.\n\nMotion Agent\n\nOne command scores your motion and maps every finding to the recipe that fixes it.",
       "tagline": "给编码 Agent 的 UI 动效工具集：Motion Agent + 66 个转场库 + 配套 Skills。",
       "features": [
         "Motion Agent：扫描代码库给动效打 0–100 分，并以 diff 或 PR 提出修复",
@@ -752,8 +792,9 @@
         "npx skills add Jakubantalik/transitions.dev 给编码 Agent 安装动效技能"
       ],
       "details": "transitions.dev 把 UI 动效拆成五个可组合部件：给代码库体检的 Motion Agent、66 个转场的片段库、教 Agent 写动效的 Skills、可视化 Builder，以及 Pro 版本的 MCP。所有转场共用一套 motion tokens，保证整个产品的动效「动起来是同一种风格」，且每段代码都自带 reduced-motion 无障碍保护。Motion Agent 的扫描本地、确定性运行，任何修改都要经你确认才落地，也能接入 CI 给每个 PR 打分。",
-      "images": [],
-      "needs_curation": false
+      "category": "创意与动效",
+      "needs_curation": false,
+      "branch": "main"
     }
   ]
 }

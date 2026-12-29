@@ -224,7 +224,7 @@
       "language": "Python",
       "stars": "21.7k",
       "forks": 2888,
-      "readme_excerpt": "",
+      "readme_excerpt": "🌅 Horizon\n\nEnjoy the News itself. Leave others to Horizon\n\n📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达\n\n📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Groups\n\nScreenshots\n\nRanked Daily Briefing\n\nContext, Summary & Discussion\n\nMore Screenshots\n\nTerminal Output\n\nFeishu Notification\n\nEmail Delivery\n\nWeChat Delivery\n\nWhat's New\n\n• [v2.1.0: Bluesky, GitHub Trending & WeCom Delivery\n\n• [v2.0.0: Custom Profiles\n\nAll releases → · Changelog\n\nWhy Horizon?\n\nGood reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhile ones to you with context and community discussion.\n\nYour taste shapes both what you read and what you want out of it. Breaking news calls for \"why it matters\"; an engineering deep dive calls for \"what I can use.\" Horizon's Processing Profiles give each kind of content its own scoring rubric and output structure, so your daily briefing reads like it was handpicked for you.\n\n• 📡 Bring Your Sources Together — Follow RSS, Hacker News, Reddit, Telegram, X, GitHub, financial news, and more in one place.\n",
       "tagline": "自建 AI 新闻雷达：聚合多源信息、按你的口味打分去重，生成中英双语每日简报。",
       "features": [
         "聚合 RSS、Hacker News、Reddit、Telegram、X、GitHub Trending、财经新闻等",
@@ -280,7 +280,7 @@
       "language": "TypeScript",
       "stars": "6.3k",
       "forks": 949,
-      "readme_excerpt": "OpenHack\n\nOpenHack is a local AI security scanner. Connect your AI provider, pick a project or a target, and review findings in a browser dashboard or your terminal.\n\n• Source scans map your codebase, review it in focused passes, challenge each candidate finding, and judge the evidence. Confirmed findings come with a proof of concept to run yourself.\n\n• Pentests test a running web app you are authorized to test from a Docker sandbox, reproduce each finding w",
+      "readme_excerpt": "OpenHack\n\nOpenHack is a local AI security scanner. Connect your AI provider, pick a project or a target, and review findings in a browser dashboard or your terminal.\n\n• Source scans map your codebase, review it in focused passes, challenge each candidate finding, and judge the evidence. Confirmed findings come with a proof of concept to run yourself.\n\n• Pentests test a running web app you are authorized to test from a Docker sandbox, reproduce each finding with a separate agent, and write and run a proof of concept. See the [benchmarks\n\nNo account is needed. Scans, findings and settings stay on your machine; your AI provider receives the source excerpts or requests each review needs.\n\nInstall · Quick start · Providers · Dashboard · Pentests · CLI · Data · Updates · Telemetry · Development · License\n\nInstall\n\nOn macOS, Linux or WSL 2:\n\nThis verifies the release's SHA-256 checksum and installs openhack in ~/.local/bin (license notices go in openhack-licenses beside it). It needs no sudo and does not edit your shell profile. If openhack is not found, run export PATH=\"$HOME/.local/bin:$PATH\".\n\nThe installer currently selects v2.1.1. To choose a version or directory:\n",
       "tagline": "The #1 Open Source Pentest Harness",
       "category": "未分类",
       "features": [],
@@ -406,7 +406,7 @@
       "language": "Python",
       "stars": "102.7k",
       "forks": 14922,
-      "readme_excerpt": "",
+      "readme_excerpt": "Deep-Live-Cam 2.2\n\nReal-time face swap and video deepfake with a single click and only a single image.\n\nDisclaimer\n\nThis deepfake software is designed to be a productive tool for the AI-generated media industry. It can assist artists in animating custom characters, creating engaging content, and even using models for clothing design.\n\nWe are aware of the potential for unethical applications and are committed to preventative measures. A built-in check prevents the program from processing inappropriate media (nudity, graphic content, sensitive material like war footage, etc.). We will continue to develop this project responsibly, adhering to the law and ethics. We may shut down the project or add watermarks if legally required.\n\n• Ethical Use: Users are expected to use this software responsibly and legally. If using a real person's face, obtain their consent and clearly label any output as a deepfake when sharing online.\n\n• Content Restrictions: The software includes built-in checks to prevent processing inappropriate media, such as nudity, graphic content, or sensitive material.\n\n• Legal Compliance: We adhere to all relevant laws and ethical guidelines.",
       "tagline": "只需一张图片、三步点击即可实时换脸与一键生成 deepfake 视频。",
       "features": [
         "实时摄像头换脸：选图 → 选摄像头 → 按 Live",
