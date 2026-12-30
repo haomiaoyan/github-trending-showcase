@@ -15,6 +15,12 @@
 
   var $ = function (id) { return document.getElementById(id); };
 
+  function fetchJSON(url) {
+    var sep = url.indexOf('?') === -1 ? '?' : '&';
+    return fetch(url + sep + '_=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); });
+  }
+
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
@@ -117,12 +123,9 @@
     state.snapshots.forEach(function (s, i) { if (s.date === date) idx = i; });
     var prev = idx >= 0 ? state.snapshots[idx + 1] : null;
     var prevReq = prev
-      ? fetch('data/snapshots/' + prev.date + '.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+      ? fetchJSON('data/snapshots/' + prev.date + '.json').catch(function () { return null; })
       : Promise.resolve(null);
-    return Promise.all([
-      fetch(url).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }),
-      prevReq
-    ]).then(function (res) {
+    return Promise.all([fetchJSON(url), prevReq]).then(function (res) {
       var d = res[0], pd = res[1];
       state.data = d;
       state.date = d.source_date || date;
@@ -399,8 +402,7 @@
   function boot() {
     initTheme();
     bindEvents();
-    fetch('data/index.json')
-      .then(function (r) { return r.ok ? r.json() : { snapshots: [] }; })
+    fetchJSON('data/index.json')
       .catch(function () { return { snapshots: [] }; })
       .then(function (idx) {
         state.snapshots = (idx.snapshots || []).slice().sort(function (a, b) {
