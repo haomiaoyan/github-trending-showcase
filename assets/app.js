@@ -9,7 +9,8 @@
     view: 'grid',
     selected: [],
     date: null,
-    snapshots: []
+    snapshots: [],
+    newRepos: []
   };
 
   var $ = function (id) { return document.getElementById(id); };
@@ -112,12 +113,23 @@
 
   function loadSnapshot(date) {
     var url = date ? 'data/snapshots/' + date + '.json' : 'data/projects.json';
-    return fetch(url)
-      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-      .then(function (d) {
-        state.data = d;
-        state.date = d.source_date || date;
-        state.selected = [];
+    var idx = -1;
+    state.snapshots.forEach(function (s, i) { if (s.date === date) idx = i; });
+    var prev = idx >= 0 ? state.snapshots[idx + 1] : null;
+    var prevReq = prev
+      ? fetch('data/snapshots/' + prev.date + '.json').then(function (r) { return r.ok ? r.json() : null; }).catch(function () { return null; })
+      : Promise.resolve(null);
+    return Promise.all([
+      fetch(url).then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }),
+      prevReq
+    ]).then(function (res) {
+      var d = res[0], pd = res[1];
+      state.data = d;
+      state.date = d.source_date || date;
+      var prevRepos = pd ? (pd.projects || []).map(function (p) { return p.repo; }) : [];
+      state.newRepos = (d.projects || []).map(function (p) { return p.repo; })
+        .filter(function (r) { return prevRepos.indexOf(r) === -1; });
+      state.selected = [];
         updateCompareBtn();
         renderPeriodTabs();
         renderHeader();
@@ -178,6 +190,7 @@
     var checked = state.selected.indexOf(p.id) !== -1;
     var owner = (p.repo || '').split('/')[0];
     var textCard = !img;
+    var isNew = state.newRepos.indexOf(p.repo) !== -1;
     var overlay = '<span class="preview-badge">#' + p.rank + '</span>' +
       '<button type="button" class="card-pick' + (checked ? ' on' : '') + '" data-id="' + esc(p.id) +
       '" title="' + (checked ? '取消对比' : '加入对比') + '" aria-label="加入对比">' + (checked ? '✓' : '+') + '</button>';
@@ -188,7 +201,9 @@
         '<h3 class="card-title"><a href="' + esc(p.url) + '" target="_blank" rel="noopener">' + esc(p.repo) + ' ↗</a></h3>' +
         '<p class="card-tagline">' + esc(p.tagline) + '</p>' +
         '<div class="card-foot">' +
-          '<span class="owner">' + esc(owner) + (p.needs_curation ? ' <span class="pending-tag">待补充</span>' : '') + '</span>' +
+          '<span class="owner">' + esc(owner) +
+            (isNew ? ' <span class="new-tag">新进</span>' : '') +
+            (p.needs_curation ? ' <span class="pending-tag">待补充</span>' : '') + '</span>' +
           '<div class="foot-right">' +
             (p.language ? '<span><span class="lang-dot" style="background:' + langColor(p.language) + '"></span> ' + esc(p.language) + '</span>' : '') +
             '<span class="gain">★ ' + esc((p.gain || '').replace('+', '')) + '</span>' +
@@ -266,7 +281,8 @@
     $('modalBody').innerHTML =
       '<h2 id="modalTitle">' + esc(p.repo) + '</h2>' +
       '<p class="modal-sub">#' + p.rank + ' · ' + esc(p.gain) + ' · ' + esc(p.language || '—') +
-      ' · ⭐ ' + esc(p.stars) + ' · ' + esc(p.category) + '</p>' +
+      ' · ⭐ ' + esc(p.stars) + ' · ' + esc(p.category) +
+      (state.newRepos.indexOf(p.repo) !== -1 ? ' · <span class="new-tag">新进</span>' : '') + '</p>' +
       '<p class="tagline-box">' + esc(p.tagline) + '</p>' +
       (imgs ? '<div class="section"><h3>效果预览</h3><div class="gallery-grid">' + imgs + '</div></div>' : '') +
       (p.needs_curation ? '<p class="pending-note">' +
