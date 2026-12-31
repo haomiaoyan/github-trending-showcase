@@ -250,12 +250,14 @@ a:hover{text-decoration:underline}
 .site-footer{border-top:1px solid var(--border);background:var(--surface);color:var(--muted);font-size:12px}
 .site-footer .wrap{display:flex;justify-content:space-between;gap:16px;padding-top:18px;padding-bottom:18px;flex-wrap:wrap}
 
-.modal-backdrop{position:fixed;inset:0;background:rgba(12,14,20,.62);z-index:50;display:flex;
-  align-items:center;justify-content:center;padding:24px;backdrop-filter:blur(3px);
+.modal-backdrop{position:fixed;inset:0;background:rgba(12,14,20,.74);z-index:50;display:flex;
+  align-items:center;justify-content:center;padding:24px;
   animation:fadeIn var(--dur-2) var(--ease-out)}
 .modal-backdrop[hidden]{display:none}
+body.modal-open .card,body.modal-open .card-preview{animation-play-state:paused}
 .modal{background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:14px;
-  width:100%;max-width:880px;max-height:90vh;overflow-y:auto;padding:28px 32px;position:relative;
+  width:100%;max-width:880px;max-height:90vh;overflow-y:auto;overscroll-behavior:contain;
+  contain:paint;padding:28px 32px;position:relative;
   box-shadow:0 20px 60px rgba(0,0,0,.28);
   animation:modalIn var(--dur-3) var(--ease-spring) backwards}
 .modal-close{position:absolute;top:16px;right:18px;width:32px;height:32px;border:1px solid var(--border);

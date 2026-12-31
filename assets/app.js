@@ -305,6 +305,7 @@
     $('detailModal').hidden = false;
     $('detailModal').querySelector('.modal').scrollTop = 0;
     document.body.style.overflow = 'hidden';
+    document.body.classList.add('modal-open');
   }
 
   function openCompare() {
@@ -330,12 +331,14 @@
     $('compareBody').innerHTML = html;
     $('compareModal').hidden = false;
     document.body.style.overflow = 'hidden';
+    document.body.classList.add('modal-open');
   }
 
   function closeModals() {
     $('detailModal').hidden = true;
     $('compareModal').hidden = true;
     document.body.style.overflow = '';
+    document.body.classList.remove('modal-open');
   }
 
   function stepPeriod(dir) {
