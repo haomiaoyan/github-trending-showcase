@@ -1,6 +1,13 @@
 {
   "snapshots": [
     {
+      "date": "2026-12-31",
+      "period": "weekly",
+      "count": 13,
+      "top": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "generated_at": "2026-12-31 11:41"
+    },
+    {
       "date": "2026-12-30",
       "period": "weekly",
       "count": 18,

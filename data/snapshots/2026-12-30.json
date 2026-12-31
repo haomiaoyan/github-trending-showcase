@@ -24,7 +24,23 @@
       "highlights": [],
       "how_to_use": [],
       "details": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-      "images": [],
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/nextlevelbuilder/ui-ux-pro-max-skill/main/screenshots/website.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://cdn.nextlevelbuilder.io/skills/3dviz/harness-village.gif",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://cdn.nextlevelbuilder.io/skills/3dviz/wordmark.svg",
+          "alt": "",
+          "caption": ""
+        }
+      ],
       "needs_curation": true
     },
     {
@@ -146,7 +162,7 @@
       "stars": "31.2k",
       "forks": 5472,
       "branch": "main",
-      "readme_excerpt": "Decepticon — Autonomous Red Team Agent\n\nWhat you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack. Published v2.2.2 Compose uses decepticon-langgraph and langgraph dev. Live source Compose starts decepticon-quantum-agent and execs decepticon-quantum-server. The desktop app is not released, and there is no mobile app. Neither is part of the current OSS installer.\n\nDecepticon Desktop — Early Access\n\nComing soon to macOS, Windows, and Linux. Join the waitlist to be among the first notified when early access opens.\n\n[Join the Desktop waitlist →\n\n\"Another AI hacker? Let us guess — it runs nmap and writes a report.\"\n\nOpen-source CLI demo\n\nRoadmap\n\nProduct priority, in order. A later item does not ship ahead of an earlier one. Status is the public source state, not a release date.\n\n1. Port Decepticon to Rust. In progress. The installable release is still the Python CLI and Compose stack. Live source Compose starts the Quantum image.\n\n2. Migrate the agent runtime to Quantum Agent. The same cutover as the Rust port, not a second rewrite. Tracked as the v3.0.0 parity gate.",
+      "readme_excerpt": "Install\n\nRequired: Docker with Compose v2, running.\n\nmacOS, Linux, WSL2\n\nWindows (PowerShell)\n\nonboard sets up your model and API key. Manual install: setup guide.\n\nWhat you can install: The latest final OSS release provides the terminal CLI and its Docker Compose stack. Published v2.2.2 also includes an optional web dashboard, started with /web; current main has removed it (#1172). Published v2.2.2 Compose uses decepticon-langgraph and langgraph dev. Live source Compose starts decepticon-quantum-agent and execs decepticon-quantum-server. The desktop app is not released, and there is no mobile app. Neither is part of the current OSS installer.\n\nCLI commands, coding agents and the Python SDK\n\nInside the interactive CLI\n\nType / to browse commands, select with Up/Down, then press Enter. Tab completes\n\nthe selected command; aliases also appear in help and autocomplete.\n\n| Command | Use |\n\n| /help, /shortcuts | Discover commands or keyboard shortcuts |\n\n| /model, /status | Choose a configured model or inspect session connections |\n\n| /plan | Enter optional Plan mode, then send your planning message |\n\n| /mode red, /mode blue | Return to Red or select Blue investigation |\n",
       "category": "未分类",
       "tagline": "Autonomous Hacking Agent for Red Team",
       "features": [],
@@ -337,7 +353,28 @@
       "highlights": [],
       "how_to_use": [],
       "details": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
-      "images": [],
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/./src/banner.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/./src/v040/aria-in-scene.gif",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/./src/pixel-v07/cast.gif",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/main/./src/bones/giant.webp",
+          "alt": "",
+          "caption": ""
+        }
+      ],
       "needs_curation": true
     },
     {
@@ -634,7 +671,7 @@
       "stars": "16.9k",
       "forks": 0,
       "branch": "main",
-      "readme_excerpt": "",
+      "readme_excerpt": "OR-Tools - Google Optimization Tools\n\nGoogle's software suite for combinatorial optimization.\n\nTable of Contents\n\nAbout OR-Tools\n\nCodemap\n\nInstallation\n\nQuick Start\n\nDocumentation\n\nContributing\n\nLicense\n\nAbout OR-Tools\n\nGoogle Optimization Tools (a.k.a., OR-Tools) is an open-source, fast and\n\nportable software suite for solving combinatorial optimization problems.\n\nThe suite contains:\n\nTwo constraint programming solver (CP and CP-SAT).\n\nTwo linear programming solvers (Glop and PDLP).\n\nWrappers around commercial and other open source solvers, including mixed\n\ninteger solvers (MPSolver and MathOpt).\n\nBin packing, set covering, and knapsack algorithms.\n\nAlgorithms for the Traveling Salesman Problem and Vehicle Routing Problem;\n\nGraph algorithms (shortest paths, min cost flow, max flow, linear sum\n\nassignment).\n\nWe wrote OR-Tools in C++, but provide wrappers in Python, C#, and Java.\n\nCodemap\n\nThis software suite is composed of the following components:\n\nCMakeLists.txt Top-level for\n\nCMake based build.\n\ncmake Subsidiary CMake files, CI and build system documentation.\n\nMODULE.bazel Top-level for\n\nBazel based build.\n\nbazel Subsidiary Bazel files, CI and build system documentation.\n",
       "category": "其他",
       "tagline": "Google's Operations Research tools:",
       "features": [],
@@ -665,7 +702,28 @@
       "highlights": [],
       "how_to_use": [],
       "details": "Turn Amazon Echos into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. No cloud.",
-      "images": [],
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/Gamer92000/echo-dot-assist/main/docs/img/overview-light.svg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Gamer92000/echo-dot-assist/main/docs/img/buttons-light.svg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Gamer92000/echo-dot-assist/main/docs/img/ring-light.svg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/Gamer92000/echo-dot-assist/main/docs/img/arbitration-light.svg",
+          "alt": "",
+          "caption": ""
+        }
+      ],
       "needs_curation": true
     },
     {
@@ -731,7 +789,7 @@
       "stars": "8.8k",
       "forks": 0,
       "branch": "main",
-      "readme_excerpt": "",
+      "readme_excerpt": "Anthropic Sandbox Runtime (srt)\n\nA lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.\n\nsrt uses native OS sandboxing primitives (sandbox-exec on macOS, bubblewrap on Linux) and proxy-based network filtering. It can be used to sandbox the behaviour of agents, local MCP servers, bash commands and arbitrary processes.\n\nBeta Research Preview\n\nThe Sandbox Runtime is a research preview developed for Claude Code to enable safer AI agents. It's being made available as an early open source preview to help the broader ecosystem build more secure agentic systems. As this is an early research preview, APIs and configuration formats may evolve. We welcome feedback and contributions to make AI agents safer by default!\n\nInstallation\n\nBasic Usage\n\nOverview\n\nThis package provides a standalone sandbox implementation that can be used as both a CLI tool and a library. It's designed with a secure-by-default philosophy tailored for common developer use cases: processes start with minimal access, and you explicitly poke only the holes you need.\n\nKey capabilities:\n",
       "category": "创意与动效",
       "tagline": "A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.",
       "features": [],
