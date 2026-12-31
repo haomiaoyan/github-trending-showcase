@@ -31,7 +31,9 @@ jobs:
           LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
           LLM_BASE_URL: ${{ secrets.LLM_BASE_URL }}
           LLM_MODEL: ${{ secrets.LLM_MODEL }}
-        run: python scripts/fetch_projects.py --live
+        run: |
+          TODAY=$(TZ=Asia/Shanghai date +%Y-%m-%d)
+          python scripts/fetch_projects.py --live --expected-date "$TODAY"
 
       - name: Backfill missing README excerpts and images
         env:
@@ -47,5 +49,5 @@ jobs:
             echo "No data changes today."
             exit 0
           fi
-          git commit -m "chore: refresh trending data $(date -u +%Y-%m-%d)"
+          git commit -m "chore: refresh trending data $(TZ=Asia/Shanghai date +%Y-%m-%d)"
           git push

@@ -28,6 +28,7 @@ import os
 import re
 import sys
 import time
+from datetime import datetime, timedelta, timezone
 import urllib.error
 import urllib.request
 from pathlib import Path
@@ -45,6 +46,13 @@ ZH_READMES = (
 )
 EN_READMES = ("README.md", "readme.md", "README.MD")
 TRENDING_URL = "https://github.com/trending?since=weekly"
+
+BJT = timezone(timedelta(hours=8))
+
+
+def bjt_now():
+    return datetime.now(BJT)
+
 
 BADGE_HOSTS = (
     "img.shields.io", "shields.io", "api.star-history.com", "star-history.com",
@@ -87,7 +95,7 @@ def parse_live_trending(html):
     for idx, r in enumerate(rows, 1):
         r["rank"] = idx
         r["gain"] = "+" + format(r["gain"], ",")
-        r["date"] = time.strftime("%Y-%m-%d")
+        r["date"] = bjt_now().strftime("%Y-%m-%d")
     return rows
 
 
@@ -528,6 +536,8 @@ def main():
     ap.add_argument("--llm-base", default=os.environ.get("LLM_BASE_URL", "https://api.openai.com/v1"))
     ap.add_argument("--llm-model", default=os.environ.get("LLM_MODEL", "gpt-4o-mini"))
     ap.add_argument("--out", default=str(DATA_DIR / "projects.json"))
+    ap.add_argument("--expected-date", default=os.environ.get("EXPECTED_DATE"),
+                    help="Abort without writing if today's Beijing date differs (guards delayed CI runs)")
     args = ap.parse_args()
 
     out = Path(args.out)
@@ -553,14 +563,19 @@ def main():
     if args.live:
         print("Fetching " + TRENDING_URL)
         rows = parse_live_trending(http_get(TRENDING_URL, timeout=30).decode("utf-8"))
-        source_date = time.strftime("%Y-%m-%d")
+        source_date = bjt_now().strftime("%Y-%m-%d")
         source_period = "weekly"
         source_metric = "本周真实新增 star"
     else:
         rows = read_vault_notes(args.vault, args.date)
-        source_date = args.date or (rows[-1]["date"] if rows else time.strftime("%Y-%m-%d"))
+        source_date = args.date or (rows[-1]["date"] if rows else bjt_now().strftime("%Y-%m-%d"))
         source_period = "weekly"
         source_metric = "本周真实新增 star"
+
+    if args.expected_date and source_date != args.expected_date:
+        print("Skip: Beijing date %s != expected %s (delayed scheduled run); no files written." %
+              (source_date, args.expected_date))
+        return
 
     seen = {}
     for r in rows:
@@ -621,7 +636,7 @@ def main():
         time.sleep(0.15)
 
     payload = {
-        "generated_at": time.strftime("%Y-%m-%d %H:%M"),
+        "generated_at": bjt_now().strftime("%Y-%m-%d %H:%M"),
         "source_date": source_date,
         "source_period": source_period,
         "source_metric": source_metric,
