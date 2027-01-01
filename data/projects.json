@@ -1,61 +1,21 @@
 {
-  "generated_at": "2027-01-01 15:48",
+  "generated_at": "2027-01-01 19:35",
   "source_date": "2027-01-01",
   "source_period": "weekly",
   "source_metric": "本周真实新增 star",
   "projects": [
     {
-      "id": "ccch1mneyyy__dsh-Go",
-      "repo": "ccch1mneyyy/dsh-Go",
-      "url": "https://github.com/ccch1mneyyy/dsh-Go",
-      "readme_url": "https://github.com/ccch1mneyyy/dsh-Go/blob/main/README.zh.md",
-      "rank": 1,
-      "gain": "+13,294",
-      "source_date": "2027-01-01",
-      "language": "Dart",
-      "stars": "87.8k",
-      "forks": 3616,
-      "readme_excerpt": "基于 DeepSeek Harness 的社区客户端，也支持接入其他编码 Agent，覆盖 Android · iOS · 鸿蒙 · Windows · macOS · Linux（使用指南 · 架构地图）。\n\n&emsp;&emsp;\n\nAndroid arm64 APK（支持应用内更新） · iOS 未签名 IPA · 鸿蒙 未签名 HAP · Windows x64 安装包与便携包 · macOS dmg（Apple 芯片与 Intel） · Linux x64 一键运行 AppImage 与 tar.gz。\n\nDSH 和其他 Agent，一个 App 全用上\n\n手机上直接用原生界面和 DSH 聊，也能随时切到电脑上的 Claude Code、Codex、Antigravity、Gemini CLI、OpenCode、Qwen Code、Goose、Pi 以及自定义 ACP。\n\n在模型渠道里填一次 API Key，就能共享给兼容的各个后端；电脑没装 DSH 也没关系，SSH 连上去就能跑独立 Agent 主机。\n\n蜂巢\n\n把手机、Windows、Mac 和 Linux 主机上的 Agent 放在同一张图里，没有固定主从，大家平起平坐互相传话。\n\n拉个房间就能分工做（共享任务看板、自动认领推进）或者各想各的（各自作答再汇总），每个席位单独管权限，需要拍板的命令统一收口到等你决定。\n\n伙伴小屋、门廊和鲸屿\n\n全屏 Live2D 空间，记忆留在手机本地。平时闲聊，干活时也能直接让她帮你在蜂巢里拉人处理，做完再叫你。\n\n去门廊串门收发手账明信片、领一座自己的 3D 鲸屿；用不上的功能随时在精简模式里关掉就行。\n\n主题配色和桌宠\n\n六套主题色、壁纸取色、四款桌面图标和三种图标风格。Deepy 和鲸娘干活时敲代码、做完翻跟头、闲下来打盹，打开「App 外显示」还能跟你到桌面。\n\n互动动画：淡定吃糖\n\n还有这些功能\n\n• 本机或远程都能跑：移动端内置 DSH 0.3.0-rc.2 引擎，覆盖 Android（Ubuntu）、iOS（NodeMobile + 可选 Alpine Linux）和鸿蒙（Node + 可选 Linux）；Windows / macOS / Linux 桌面端自带 Node 22 与加密局域网网关，也随时可经 SSH 或 DSHarness Remote 切到远程电脑。\n\n• 原生聊天体验：干活中途随时插话或排队，同一个会话在原生界面和官方网页版之间一键互切，支持流式交互卡片、HTML 小应用、语音输入和实时语音通话。\n\n• 插件、连接器和 MCP：内置插件市场，支持飞书、企业微信、钉钉、Notion、Linear 等连接器，也提供自定义 MCP 服务器的原生配置（可从 Codex / Claude Code 导入）。\n",
-      "tagline": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "details": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
-      "category": "未分类",
-      "images": [
-        {
-          "url": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/docs/assets/pet-deepy-typing-zh-light.gif",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "url": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/docs/assets/pet-deepy-happy-zh-light.gif",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "url": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/docs/assets/pet-girl-typing-zh-light.gif",
-          "alt": "",
-          "caption": ""
-        },
-        {
-          "url": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-Go/main/docs/assets/pet-girl-happy-zh-light.gif",
-          "alt": "",
-          "caption": ""
-        }
-      ],
-      "needs_curation": false,
-      "branch": "main"
-    },
-    {
       "id": "BitterSecurity__Decepticon",
       "repo": "BitterSecurity/Decepticon",
       "url": "https://github.com/BitterSecurity/Decepticon",
       "readme_url": "https://github.com/BitterSecurity/Decepticon/blob/main/README.md",
-      "rank": 2,
+      "rank": 1,
       "gain": "+9,499",
       "source_date": "2027-01-01",
       "language": "Python",
-      "stars": "33.4k",
-      "forks": 5907,
-      "readme_excerpt": "\"Another AI hacker? Let us guess — it runs nmap and writes a report.\"\n\nJoin the Decepticon Desktop waitlist →\n\nEarly access for macOS, Windows and Linux\n\nInstall · Claude Code &amp; Codex · Python SDK · Benchmark · Why Decepticon? · Documentation\n\nDemo\n\n[Explore the interactive preview\n\nInstall\n\nRequired: Docker with Compose v2 must be running before installation.\n\nmacOS, Linux or WSL2\n\nWindows (PowerShell)\n\ndecepticon onboard sets up your model and API key. See the setup guide for manual installation. Latest release · CLI reference\n\nUse Decepticon only with explicit written authorization from the system owner.\n\nUse from Claude Code or Codex\n\nAfter starting Decepticon, register its MCP server in your coding agent:\n\nUse the command for the coding agent you have installed, then run\n\ndecepticon skill install to add the operator guide to both agents. See the\n\nexternal agent guide for the Agent Skill,\n\ntool workflow, and source installation path.\n\nUse as a library (pip)\n\nBuilding on top of the agents — a product, a research integration, or a custom orchestrator? Install the SDK from PyPI:\n\nThe decepticon client SDK requires separate runtime services.",
+      "stars": "33.5k",
+      "forks": 5929,
+      "readme_excerpt": "\"Another AI hacker? Let us guess — it runs nmap and writes a report.\"\n\nJoin the Decepticon Desktop waitlist →\n\nEarly access for macOS, Windows and Linux\n\nInstall · Claude Code &amp; Codex · Python SDK · Benchmark · Why Decepticon? · Documentation\n\nDemo\n\n[Explore the interactive preview\n\nInstall\n\nGeneral support for the legacy OSS web dashboard has ended. The terminal is the supported OSS interface. Security coverage\n\nRequired: Docker with Compose v2 must be running before installation.\n\nmacOS, Linux or WSL2\n\nWindows (PowerShell)\n\ndecepticon onboard sets up your model and API key. See the setup guide for manual installation. Latest release · CLI reference\n\nUse Decepticon only with explicit written authorization from the system owner.\n\nUse from Claude Code or Codex\n\nAfter starting Decepticon, register its MCP server in your coding agent:\n\nUse the command for the coding agent you have installed, then run\n\ndecepticon skill install to add the operator guide to both agents. See the\n\nexternal agent guide for the Agent Skill,\n\ntool workflow, and source installation path.\n\nUse as a library (pip)\n",
       "tagline": "Autonomous Hacking Agent for Red Team",
       "details": "Autonomous Hacking Agent for Red Team",
       "category": "未分类",
@@ -89,13 +49,13 @@
       "repo": "0x0funky/agent-sprite-forge",
       "url": "https://github.com/0x0funky/agent-sprite-forge",
       "readme_url": "https://github.com/0x0funky/agent-sprite-forge/blob/main/README.zh-CN.md",
-      "rank": 3,
+      "rank": 2,
       "gain": "+8,531",
       "source_date": "2027-01-01",
       "language": "Python",
-      "stars": "16.2k",
-      "forks": 1315,
-      "readme_excerpt": "Agent Sprite Forge\n\n语言：English | 繁體中文 | 简体中文 | 日本語 | 한국어 | Français | Tiếng Việt | Türkçe\n\n让 AI agent 做 2D 游戏美术的 skills，画风你决定：角色、动作、地图，还有用浏览器就能玩的游戏。\n\nClaude Code、Codex、Grok、Antigravity 都能用。只订一家 AI 就能做，不用 API key。\n\n八种画风 ·\n\n动图展示 ·\n\n要用哪家 AI？ ·\n\n快速开始 ·\n\n能做什么 ·\n\n怎么开口 ·\n\n做出来的游戏 ·\n\n所有页面 ·\n\n更新记录\n\n视频里的场景、主角、魔王、装备和特效，都是用 ASF 做的（1 分 52 秒，有声音）。\n\nClaude 指挥、Codex 作画，部分动作参考 Grok 视频。\n\n▶ 视频里的游戏《百骸》，用浏览器就能试玩\n\n免费试玩，有两只魔王，界面是繁体中文和英文。这是我们自己还在开发的游戏，代码和美术不属于这个 repository，也不在它的许可证范围里。\n\n不想装东西？我们在考虑做网页版：打一句话，拿到一个动作齐全的角色。你会用吗？3 个问题 →\n\n想把 ASF 放进你的产品？我们可以帮你调整和维护。在 X 上找我们聊，或写信到 hello@suixu.ai。\n\n一场战斗，八种画风\n\n想要什么画风，用说的，或给一张图。下面是同一个猎人打同一只魔兽，做成八种画风：人物、场景、动作、特效，每一种都重新画过。\n\n每砍一刀，就打开下一种画风\n\nClaude 指挥、修图，Codex 作画，没用视频模型。\n\n8 位、16 位\n\n8 位的猎人只有 29 像素高、8 种颜色；16 位的 48 像素高、44 种颜色。\n\n掌机可爱风、Hi-bit\n\n一张头大、颜色清爽，小屏幕也看得清楚；一张是大颗的像素，火光会在人身上移动。\n\nHD-2D、精致手游\n\n一张是像素人物站上有真实景深的舞台；一张像素更小，每条皮带、每撮毛都画出来。\n\n黑白两色、水墨\n\n一张只有两种颜色，中间没有灰；一张用像素画出笔触，全图只有一种红。\n\n这是我们试过的八种，不是菜单：ASF 没有自己的画风。agent 会先把你游戏里的一个小场景画成三、四种画风，你挑一种，之后都照它画。八种是怎么做的（英文）。运镜，还有 Hi-bit 那张会动的光，是我们另外写的小程序，不是 ASF 的功能。\n\n整场战斗的视频（1 分 1 秒，有声音）。\n\n视频里的每一样，分开看\n\n最上面那支视频里的东西，一样一样拆开放在这里，图会自己动，不用点播放。美术取自我们开发中的游戏《百骸》，由程序安排演出。\n\n一场战斗，11 层\n\n远景、地面、鸟居、神木、石灯、花草、月亮、魔王、伙伴、主角、特效，拆开再合起来。 怎么做的\n\n平面的画，也能打光\n",
+      "stars": "16.4k",
+      "forks": 1329,
+      "readme_excerpt": "Agent Sprite Forge\n\n语言：English | 繁體中文 | 简体中文 | 日本語 | 한국어 | Français | Tiếng Việt | Türkçe\n\n让 AI agent 做 2D 游戏美术的 skills，画风你决定：角色、动作、地图，还有用浏览器就能玩的游戏。\n\nClaude Code、Codex、Grok、Antigravity 都能用。只订一家 AI 就能做，不用 API key。\n\n八种画风 ·\n\n动图展示 ·\n\n要用哪家 AI？ ·\n\n快速开始 ·\n\n能做什么 ·\n\n怎么开口 ·\n\n做出来的游戏 ·\n\n所有页面 ·\n\n更新记录\n\n视频里的场景、主角、魔王、装备和特效，都是用 ASF 做的（1 分 52 秒，有声音）。\n\nClaude 指挥、Codex 作画，部分动作参考 Grok 视频。\n\nSponsored · Sprite Fusion\n\n▶ 视频里的游戏《百骸》，用浏览器就能试玩\n\n免费试玩，有两只魔王，界面是繁体中文和英文。这是我们自己还在开发的游戏，代码和美术不属于这个 repository，也不在它的许可证范围里。\n\n不想装东西？我们在考虑做网页版：打一句话，拿到一个动作齐全的角色。你会用吗？3 个问题 →\n\n想把 ASF 放进你的产品？我们可以帮你调整和维护。在 X 上找我们聊，或写信到 hello@suixu.ai。\n\n一场战斗，八种画风\n\n想要什么画风，用说的，或给一张图。下面是同一个猎人打同一只魔兽，做成八种画风：人物、场景、动作、特效，每一种都重新画过。\n\n每砍一刀，就打开下一种画风\n\nClaude 指挥、修图，Codex 作画，没用视频模型。\n\n8 位、16 位\n\n8 位的猎人只有 29 像素高、8 种颜色；16 位的 48 像素高、44 种颜色。\n\n掌机可爱风、Hi-bit\n\n一张头大、颜色清爽，小屏幕也看得清楚；一张是大颗的像素，火光会在人身上移动。\n\nHD-2D、精致手游\n\n一张是像素人物站上有真实景深的舞台；一张像素更小，每条皮带、每撮毛都画出来。\n\n黑白两色、水墨\n\n一张只有两种颜色，中间没有灰；一张用像素画出笔触，全图只有一种红。\n\n这是我们试过的八种，不是菜单：ASF 没有自己的画风。agent 会先把你游戏里的一个小场景画成三、四种画风，你挑一种，之后都照它画。八种是怎么做的（英文）。运镜，还有 Hi-bit 那张会动的光，是我们另外写的小程序，不是 ASF 的功能。\n\n整场战斗的视频（1 分 1 秒，有声音）。\n\n视频里的每一样，分开看\n\n最上面那支视频里的东西，一样一样拆开放在这里，图会自己动，不用点播放。美术取自我们开发中的游戏《百骸》，由程序安排演出。\n\n一场战斗，11 层\n\n远景、地面、鸟居、神木、石灯、花草、月亮、魔王、伙伴、主角、特效，拆开再合起来。",
       "tagline": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "details": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
       "category": "Agent 生态",
@@ -107,12 +67,12 @@
       "repo": "Panniantong/Agent-Reach",
       "url": "https://github.com/Panniantong/Agent-Reach",
       "readme_url": "https://github.com/Panniantong/Agent-Reach/blob/main/README.md",
-      "rank": 4,
+      "rank": 3,
       "gain": "+8,475",
       "source_date": "2027-01-01",
       "language": "Python",
-      "stars": "131.9k",
-      "forks": 11838,
+      "stars": "132.0k",
+      "forks": 11845,
       "readme_excerpt": "👁️ Agent Reach\n\n让你的 AI 读懂小红书、B站、YouTube、Reddit —— 不只是搜个标题\n\n免费开源，本地一键装进 Claude Code、Codex、Cursor、OpenClaw、WorkBuddy 等常用 Agent\n\n用 ChatGPT、Claude App 等网页/手机端？也可以直接用 云端版（免安装）\n\n免费本地安装 · 云端版\n\n简体中文 &ensp;\n\nEnglish &ensp;\n\n日本語 &ensp;\n\n한국어 &ensp;\n\nEspañol &ensp;\n\nPortuguês&nbsp;(Brasil) &ensp;\n\nالعربية\n\n💬 有问题、想要新平台、或者想看看别人怎么用？来 Discord 社区 聊聊。\n\n❤️赞助商\n\n想出现在这里？\n\n点击展开\n\nBright Data 亮数据 | 全球领先的数据采集基础设施。Scraper Studio 智能爬取器让你用自然语言一键生成爬虫，无需写代码；Unlocker 网站解锁器自动绕过反爬虫机制，轻松采集 Amazon、Google、LinkedIn、TikTok 等复杂网站数据。内置 350+ 现成 API 集成，覆盖电商、社交、搜索、地图等全品类数据源，直接调用开箱即用。1.5 亿+ 全球真实住宅 IP 保障采集稳定性。每月免费 5,000 次请求，立即免费注册。\n\nRapidProxy 是专为开发者打造的数据采集代理解决方案，提供稳定可靠的住宅代理服务。拥有 9000 万+ 全球住宅 IP，覆盖 200+ 国家和地区，支持智能轮换与精准地理定位，可用于网页抓取、AI 数据采集与训练、SEO 监控、电商数据分析等场景，帮助提升数据采集效率与稳定性。支持 Playwright、Selenium、Puppeteer 等主流自动化框架，流量永久有效，价格低至 $0.55/GB，支持免费测试。\n\nBrowserAct 支持从 Amazon、LinkedIn、X、Google Maps 等复杂网站提取你需要的任意数据。你只需用自然语言描述抓取需求，Agent 就会基于真实浏览器自动探索并测试页面流程，生成可靠、可复用的数据采集 Bot，并返回结构化结果。无需手动构建爬虫，无需编写代码。BrowserAct 内置隐身浏览、验证码处理和高质量住宅代理，帮助你更稳定地完成复杂网页数据采集。新用户注册即送 1000 积分，立即免费试用。\n\n在腾讯云 Lighthouse 秒级部署 OpenClaw 全能助手，可通过对话丝滑接入 Agent Reach，给你的 OpenClaw 一键装上互联网能力。\n\n为什么需要 Agent Reach？\n\n现在的 AI 大多自带网页搜索，但遇到下面这些还是经常抓瞎：\n",
       "tagline": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
       "details": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
@@ -147,12 +107,12 @@
       "repo": "Thysrael/Horizon",
       "url": "https://github.com/Thysrael/Horizon",
       "readme_url": "https://github.com/Thysrael/Horizon/blob/main/README.md",
-      "rank": 5,
+      "rank": 4,
       "gain": "+8,402",
       "source_date": "2027-01-01",
       "language": "Python",
       "stars": "25.1k",
-      "forks": 3210,
+      "forks": 3219,
       "readme_excerpt": "🌅 Horizon\n\nEnjoy the News itself. Leave others to Horizon\n\n📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 构建你专属的 AI 新闻雷达\n\n📖 Live Demo · ✨ What's New · 📋 Configuration Guide · 💬 QQ Groups\n\nEnglish · 简体中文 · 繁體中文 · 日本語 · Français · 한국어 · Türkçe\n\nScreenshots\n\nRanked Daily Briefing\n\nContext, Summary & Discussion\n\nMore Screenshots\n\nTerminal Output\n\nFeishu Notification\n\nEmail Delivery\n\nWeChat Delivery\n\nWhat's New\n\n• [v2.1.0: Bluesky, GitHub Trending & WeCom Delivery\n\n• [v2.0.0: Custom Profiles\n\nAll releases → · Changelog\n\nWhy Horizon?\n\nGood reads are scattered across feeds, forums, and timelines, while your attention is finite. Horizon collects, filters, and deduplicates them, then brings the worthwhile ones to you with context and community discussion.\n\nYour taste shapes both what you read and what you want out of it. Breaking news calls for \"why it matters\"; an engineering deep dive calls for \"what I can use.\" Horizon's Processing Profiles give each kind of content its own scoring rubric and output structure, so your daily briefing reads like it was handpicked for you.\n",
       "tagline": "自建 AI 新闻雷达：聚合多源信息、按你的口味打分去重，生成中英双语每日简报。",
       "features": [
@@ -203,12 +163,12 @@
       "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
       "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
       "readme_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill/blob/main/README.zh.md",
-      "rank": 6,
+      "rank": 5,
       "gain": "+8,164",
       "source_date": "2027-01-01",
       "language": "Python",
-      "stars": "177.5k",
-      "forks": 18322,
+      "stars": "177.6k",
+      "forks": 18334,
       "readme_excerpt": "[UI UX Pro Max\n\n🇦🇿 Azərbaycanca |\n\n🇸🇦 العربية |\n\n🇮🇩 Bahasa Indonesia |\n\n🇯🇵 日本語 |\n\n🇰🇷 한국어 |\n\n🇻🇳 Tiếng Việt |\n\n🇨🇳 简体中文 |\n\n🇭🇰 繁體中文 |\n\n🇺🇸 English |\n\n🇺🇦 Українська |\n\n🇫🇷 Français |\n\n🇮🇷 فارسی |\n\n🇹🇷 Türkçe\n\n一个为跨多平台和框架构建专业 UI/UX 提供设计智能的 AI 技能。\n\n如果这个项目对你有帮助，请考虑支持：\n\n其他项目\n\nNextLevelBuilder.io | GoClaw.sh | AgentKit.best | TOSE.sh\n\n了解我们的新技能：\n\n将想法转化为值得探索的 3D 场景。\n\n仅作视觉灵感参考，并非基准测试。 这是作者在本技能诞生之前录制的项目，界面包含越南语。属于历史影像，并非英文演示或本技能的运行时测试 — 详见 media provenance。\n\n🤌 官网：https://3dviz.dev/\n\nv2.0 新特性\n\n智能设计系统生成\n\nv2.0 的旗舰特性是设计系统生成器——一个 AI 驱动的推理引擎，可在数秒内分析你的项目需求并生成完整、定制化的设计系统。\n\n设计系统生成的工作原理\n\n194 条行业特定推理规则\n\n推理引擎包含针对以下领域的专门规则：\n\n| 分类 | 示例 |\n\n| 科技与 SaaS | SaaS、微 SaaS、B2B 服务、开发者工具 / IDE、AI/聊天机器人平台、网络安全平台 |\n\n| 金融 | 金融科技/加密货币、银行、保险、个人财务追踪、发票与账单工具 |\n\n| 医疗健康 | 医疗诊所、药房、牙科、兽医、心理健康、用药提醒 |\n\n| 电子商务 | 综合电商、奢侈品、二手交易平台 (P2P)、订阅盒、外卖配送 |\n\n| 服务 | 美容/水疗、餐饮、酒店、法律、家政服务、预约与预订 |\n\n| 创意 | 作品集、代理公司、摄影、游戏、音乐流媒体、照片/视频编辑器 |\n\n| 生活方式 | 习惯追踪、食谱与烹饪、冥想、天气、日记、情绪追踪 |\n\n| 新兴技术 | Web3/NFT、空间计算、量子计算、自动驾驶无人机编队 |\n\n每条规则包括：\n\n• 推荐模式 - 落地页结构\n\n• 风格优先级 - 最匹配的 UI 风格\n\n• 配色氛围 - 适合行业的调色板\n\n• 字体氛围 - 匹配品牌个性的字体\n\n• 关键效果 - 动画与交互\n\n• 反模式 - 不要做哪些（例如银行业的\"AI 紫/粉渐变\"）\n\n功能特性\n\n• 80 种可搜索 UI 风格（51 种 active） - 玻璃拟态、粘土拟态、极简主义、粗野主义、新拟态、便当盒网格、深色模式、AI 原生 UI 等\n",
       "tagline": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
       "details": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
@@ -221,12 +181,12 @@
       "repo": "kalil0321/reverse-api-engineer",
       "url": "https://github.com/kalil0321/reverse-api-engineer",
       "readme_url": "https://github.com/kalil0321/reverse-api-engineer/blob/main/README.zh.md",
-      "rank": 7,
+      "rank": 6,
       "gain": "+7,424",
       "source_date": "2027-01-01",
       "language": "Python",
-      "stars": "17.6k",
-      "forks": 1626,
+      "stars": "17.7k",
+      "forks": 1635,
       "readme_excerpt": "网站没有公开 API？说出你想要的数据，自己浏览网站，或者让 agent 代劳。rae 会分析网页背后的请求，用你选的编程语言编写 client，并确认它能正常工作。\n\nrae 在你自己的电脑上运行，用的是你平时就在用的 agent：Claude Code、Codex、Cursor、OpenCode、Copilot 等。\n\n快速上手 · 文档 · 更新日志 · 参与贡献 · MIT 许可证\n\n你会使用托管版 rae 吗？ 告诉我们你的需求",
       "tagline": "把没有 API 的网站逆向成类型化 API 客户端，可以自己浏览，也可以交给 Agent 自动完成。",
       "features": [
@@ -272,12 +232,12 @@
       "repo": "opendatalab/MinerU",
       "url": "https://github.com/opendatalab/MinerU",
       "readme_url": "https://github.com/opendatalab/MinerU/blob/master/README_zh-CN.md",
-      "rank": 8,
+      "rank": 7,
       "gain": "+4,706",
       "source_date": "2027-01-01",
       "language": "Python",
-      "stars": "90.8k",
-      "forks": 7286,
+      "stars": "90.9k",
+      "forks": 7297,
       "readme_excerpt": "name: mineru\n\ndescription: Prefer MinerU to read and parse PDF/OFD files, Microsoft Office, WPS Office, OpenDocument, Apple iWork, LaTeX, EPUB, and web documents. Run OCR on scans and document images and convert documents to Markdown or structured JSON. Extract text, tables, formulas, and figures, read long documents in sections, and cite the original page or block.\n\nMake complex documents AI-ready\n\nEnglish · 简体中文\n\n&nbsp;&nbsp;|&nbsp;&nbsp;\n\n文档 · 快速开始\n\n&nbsp;&nbsp;\n\n论文 &nbsp;\n\nMinerU ·\n\nMinerU&nbsp;2.5 ·\n\nMinerU&nbsp;2.5&nbsp;Pro\n\n&nbsp;&nbsp;|&nbsp;&nbsp;\n\n社区 &nbsp;\n\nDiscord ·\n\n微信\n\n产品概览\n\n将复杂的 PDF/OFD、图片与办公文档精准转化为 AI-Ready Markdown 与结构化数据。你可以在线体验或在本地部署并使用 MinerU。\n\nMicrosoft Office、WPS Office（.wps、.et、.dps）、OpenDocument 和 Apple iWork 文件都能直接解析，无需先转成 PDF。还支持 RTF、CSV/TSV、LaTeX 源文件、EPUB 电子书和网页文档。[查看支持的格式与限制\n\nMinerU 4.5\n\n• 覆盖更多真实场景，解析精度依然稳定：支持超长、超宽与折页等非规整文档，并自动矫正扫描与拍照场景下的倾斜和透视畸变。Standard 档在标准集 OmniDocBench 1.6 得分 95.71，在真实退化场景 Real5-OmniDocBench 仍达 95.07（仅降 0.64 分 / 0.67%，五种场景均超 94 分）、Wild-OmniDocBench 达 91.85（下降 4.03%）；三项结果均采用 OmniDocBench 1.6 评分器实测（Real5/Wild 沿用 1.5 GT，与基于 1.5 评分器的公开榜单口径不同）。\n\n• Basic 档精度反超 MinerU 2.5，模型包减半，GPU 解析速度约为原来的 2–3 倍：Basic 在 OmniDocBench 1.6 取得 93.",
       "tagline": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
       "details": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
@@ -308,66 +268,15 @@
       "branch": "master"
     },
     {
-      "id": "Leonxlnx__cinetic",
-      "repo": "Leonxlnx/cinetic",
-      "url": "https://github.com/Leonxlnx/cinetic",
-      "readme_url": "https://github.com/Leonxlnx/cinetic/blob/main/README.md",
-      "rank": 9,
-      "gain": "+4,689",
-      "source_date": "2027-01-01",
-      "language": "TypeScript",
-      "stars": "17.1k",
-      "forks": 1106,
-      "readme_excerpt": "Watch with sound · 40 seconds · 1080p60 ·\n\nCaptions ·\n\nCredits ·\n\nFilm source\n\nCinetic Studio is a motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. Cinetic Studio helps it write the script, animate the artwork, cut to music and check the export. You get the film and the code to change it.\n\nNew in 3.1 · Put a moving shot inside a word, bend type along a path and time each word to your voice. The motion design guide shows how to build a scene around a single line.\n\nInstall Studio ·\n\nTry the edit ·\n\nStudy the cut ·\n\nField guide\n\nInstall Studio\n\nFor the version in this checkout, copy skills/cinetic-studio into your agent’s skills directory. Keep the folder name and contents intact.\n\nFor the version on the default branch, run this in your terminal.\n\nThe published downloads include a ZIP and a .skill file. Pick one installation method.\n\nCodex and Claude Code plugins\n\nBoth plugins include Studio and the Cinetic 2 Remotion kit. For new films, ask your agent to use Cinetic Studio. Existing projects can continue using cinetic.\n\nCodex CLI · Run these commands in your terminal.\n",
-      "tagline": "给编码 Agent 的动效设计技能：一句 brief 生成带音乐、配音和可编辑源码的发布短片。",
-      "features": [
-        "Cinetic Studio 帮 Agent 写脚本、做动画、卡音乐并检查导出",
-        "交付成片的同时交付可修改的完整代码",
-        "3.1 新增文字内嵌镜头、沿路径弯曲排版、按人声逐词对齐",
-        "内置图形叙事、合成特效、节奏审查等导演指南与可运行示例"
-      ],
-      "use_cases": [
-        "为产品发布、功能演示或版本更新制作 20–60 秒宣传片",
-        "把复杂概念做成无旁白也能看懂的解释动画",
-        "用可编辑源码二次修改已有影片的配色、文案与节奏"
-      ],
-      "highlights": [
-        "默认 1920×1080 60fps，可自定义尺寸与时长",
-        "自带时序编辑器 Phrasing：拖单词到波形上即可对齐配音",
-        "提供 Codex / Claude Code 插件与独立 ZIP / .skill 下载"
-      ],
-      "how_to_use": [
-        "终端运行 npx skills add Leonxlnx/cinetic --skill cinetic-studio 安装技能",
-        "或在 Claude Code 中 /plugin marketplace add Leonxlnx/cinetic 后安装插件",
-        "给 Agent 一句 brief（如「做一个 20 秒功能片，含音乐与可编辑源码」）即可"
-      ],
-      "details": "Cinetic 把「用代码做电影级动效」封装成 Agent 可执行的技能包。与只输出视频的生成工具不同，它的核心卖点是成片 + 可编辑源码：你可以改一个词、换一个配色、重渲染单帧，甚至复用官方的 10 章节发布片源码。本地渲染依赖 Python 3.10+ 与 FFmpeg（libx264/ffprobe），并可用 numpy、scipy、skia-python 等做绘图、音频与审片。项目还附带可直接打开的交互式研究页（studies.html、phrasing.html），不装环境也能先在浏览器里体验动效与卡点。",
-      "category": "创意与动效",
-      "images": [
-        {
-          "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3.1-launch.gif",
-          "alt": "Cinetic 3.1 发布短片演示",
-          "caption": "40 秒 1080p60 发布片预览：文字与动画跟随光标流动"
-        },
-        {
-          "url": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif",
-          "alt": "Cinetic v3 发布片预览",
-          "caption": "初代 v3 发布片预览"
-        }
-      ],
-      "needs_curation": false,
-      "branch": "main"
-    },
-    {
       "id": "sergebulaev__linkedin-skills",
       "repo": "sergebulaev/linkedin-skills",
       "url": "https://github.com/sergebulaev/linkedin-skills",
       "readme_url": "https://github.com/sergebulaev/linkedin-skills/blob/main/README.md",
-      "rank": 10,
+      "rank": 8,
       "gain": "+2,947",
       "source_date": "2027-01-01",
       "language": "Python",
-      "stars": "9.8k",
+      "stars": "9.9k",
       "forks": 1243,
       "readme_excerpt": "LinkedIn Marketing Skills for Claude Code and Codex\n\nClaude skills for LinkedIn. 12 Claude Code and Codex skills that write LinkedIn posts, comments, and replies in your voice. They draft content, strip AI tells, and wait for your approval before anything gets published. No coding required.\n\nOn another platform too? The same team ships matching marketing skill bundles for X (Twitter) · Instagram · YouTube · TikTok · Threads · Facebook. Same voice engine, same approve-before-publish flow.\n\nInstall\n\nPick whichever way you use Claude Code or Codex:\n\nCodex CLI\n\nTo test a local clone before publishing changes:\n\nclaude.ai (web)\n\n1. Open claude.ai and click Customize in the sidebar\n\n2. Open the Plugins tab\n\n3. Click Add\n\n4. Choose Add marketplace → Add from a repository\n\n5. Paste sergebulaev/linkedin-skills there and sync\n\n6. Find the plugin under Discover, then click Add\n\n7. Done. The skills activate automatically when you ask about LinkedIn.\n\nNote: Skills/Plugins require a paid Claude plan (Pro, Max, Team, or Enterprise) with code execution enabled.\n\nClaude Desktop (Mac / Windows)\n\n1. Open Claude Desktop\n\n2. Click Customize in the left sidebar, then open the Plugins tab\n\n3.",
       "tagline": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
@@ -393,12 +302,12 @@
       "repo": "anhao/ai-pose-gallery-zh",
       "url": "https://github.com/anhao/ai-pose-gallery-zh",
       "readme_url": "https://github.com/anhao/ai-pose-gallery-zh/blob/main/README.md",
-      "rank": 11,
+      "rank": 9,
       "gain": "+2,643",
       "source_date": "2027-01-01",
       "language": "TypeScript",
-      "stars": "13.8k",
-      "forks": 3459,
+      "stars": "13.9k",
+      "forks": 3475,
       "readme_excerpt": "AI 角色参考与合成工作台 · 中文版（4合1）\n\n中文 | 한국어\n\n原创角色卡（1,000 张：13 大分类，正/侧/背三视图 + 隐形人台服装拆解） + 姿势库（1,439 张素体白模 + 1,439 张深度图 Depth） + 服装库（3,224 套：ギア写实 1,407 + Shisei 中国历代 57 套/227 视角 + ギア动漫 1,320 + CharaDB 二次元 440） + 人像库（1,499 位） = 7,162 条参考数据 / 14,022 张本地高清图，另有 1,760 张来源站点参考图，支持 中文 / English / ไทย / 한국어 四语界面，内置 零安装 Remote MCP 服务（/mcp）、角色卡创作台（/character-studio）、双模式 AI 角色合成工作台 与 原生 ComfyUI 自定义节点插件（customnodes）。\n\n手机端预览\n\n在线演示：\n\nRemote MCP 端点（零安装直连）： https://ai-pose-gallery.anhao.app/mcp（详见下方 Remote MCP 接入指南 或网页端 /mcp-guide）\n\n原始站点：\n\n• 姿势库（白模）：\n\n• 姿势深度图库（Depth）：\n\n• 服装库：\n\n• 人像库：\n\n原有图库作者： ギア（@giaaibusi）；二次元服装作者：たき AI（@takiauto · [CharaDB\n\n中文版维护： Anhao · [X @anhaoai\n\nGitHub：\n\n⚠️ 免责声明（必读）：\n\n1. 学习与创作限定：本项目及配套插件/工作流仅供个人学习、人体动态研究、合法艺术创作与技术交流使用，严禁用于任何违反法律法规、生成违法违规/淫秽色情内容或侵害他人合法权益（如未经授权的真人肖像换脸）的用途。\n\n2. NSFW 敏感内容提示：图库包含部分 18+ 成人向人体素体姿势与内衣/性感穿搭参考，系统默认开启「安全模式 (SFW)」隐藏，未成年人严禁解锁或访问。\n\n3. 来源与版权声明：原有姿势、现实服装、人像参考图源自原作者 ギア（@giaaibusi） 公开站点；440 套二次元服装源自 たき AI（@takiauto） 的 CharaDB（详见其 [LICENSE\n\n这是什么\n\n原站是ギア（@giaaibusi）发布的三大 AI 绘画参考图库（姿势、服装、人像），元数据全部为日文，且分散在三个独立站点。本仓库（v2.0）完成了三站合一、全量中文化、AI 角色合成工作台与 ComfyUI 原生插件升级：\n\n1.",
       "tagline": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
       "details": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
@@ -429,16 +338,60 @@
       "branch": "main"
     },
     {
+      "id": "OpenBMB__VoxCPM",
+      "repo": "OpenBMB/VoxCPM",
+      "url": "https://github.com/OpenBMB/VoxCPM",
+      "readme_url": "https://github.com/OpenBMB/VoxCPM/blob/main/README_zh.md",
+      "rank": 10,
+      "gain": "+2,554",
+      "source_date": "2027-01-01",
+      "language": "Python",
+      "stars": "47.2k",
+      "forks": 5328,
+      "readme_excerpt": "VoxCPM2：基于连续表征的多语言语音合成、创意音色设计与高保真声音克隆\n\nEnglish | 中文\n\n👋 欢迎加入社区，参与讨论与交流！\n\n飞书群\n\n&nbsp;|&nbsp;\n\nDiscord\n\n&nbsp;|&nbsp;\n\n📚 MiniCPM 知识库\n\nVoxCPM 是一个无离散音频分词器（Tokenizer-Free）的语音合成系统，通过端到端的扩散自回归架构直接生成连续语音表征，绕过对音频的离散编码步骤，实现高度自然且富有表现力的语音合成。\n\nVoxCPM2 是最新的版本 — 基于 MiniCPM-4 基座构建，总计 20亿 参数，在超过 200万小时 的多语种音频数据上训练，支持 30种全球语言+9种中文方言、音色设计、可控声音克隆，原生输出 48kHz 高质量音频。\n\n✨ 核心特性\n\n• 🌍 30种语言语音合成 — 直接输入原始文本即可合成（支持语言详见下文），无需额外语言标签\n\n• 🎨 音色设计 — 用自然语言描述（性别、年龄、音色、情绪、语速……）凭空创建全新音色，无需参考音频\n\n• 🎛️ 可控声音克隆 — 从参考音频片段克隆任意声音，可叠加风格指令控制情绪、语速和表现力，同时保持原始音色\n\n• 🎙️ 极致克隆 — 提供参考音频及其文本内容，模型接着参考音频进行无缝续写，从而精准还原声音细节特征（与 VoxCPM1.5 一致）\n\n• 🔊 48kHz 高质量音频 — 输入 16kHz 参考音频，通过 AudioVAE V2 的非对称编解码设计直接输出 48kHz 高质量音频，内置超分能力\n\n• 🧠 语境感知合成 — 根据文本内容自动推断合适的韵律和表现力\n\n• ⚡ 实时流式合成 — 在 NVIDIA RTX 4090 上 RTF 低至 ~0.3，通过 Nano-vLLM 或 vLLM-Omni（官方 vLLM 全模态服务，原生支持 VoxCPM2，提供 PagedAttention 与 OpenAI 兼容 API）加速后可达 ~0.13\n\n• 📜 完全开源，商用就绪 — 权重和代码基于 Apache-2.0 协议发布，免费商用\n\n🌍 支持的语言（30种）\n\n阿拉伯语、缅甸语、中文、丹麦语、荷兰语、英语、芬兰语、法语、德语、希腊语、希伯来语、印地语、印尼语、意大利语、日语、高棉语、韩语、老挝语、马来语、挪威语、波兰语、葡萄牙语、俄语、西班牙语、斯瓦希里语、瑞典语、菲律宾语、泰语、土耳其语、越南语\n\n中国方言：四川话、粤语、吴语、东北话、河南话、陕西话、山东话、天津话、闽南话\n\n最新动态\n\n[2026.04] 🔥 发布 VoxCPM2 — 20亿参数，30种语言，音色设计与可控声音克隆，48kHz 音频输出！模型权重 | 使用文档 | 在线体验 | 官网体验 (适用国内访问) | [技术报告\n\n[2025.12] 🎉 开源 VoxCPM1.",
+      "tagline": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "category": "未分类",
+      "features": [],
+      "use_cases": [],
+      "highlights": [],
+      "how_to_use": [],
+      "details": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/OpenBMB/VoxCPM/main/assets/voxcpm2_model.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/OpenBMB/VoxCPM/main/assets/voxcpm_logo.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/OpenBMB/VoxCPM/main/./assets/feishu-logo.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://raw.githubusercontent.com/OpenBMB/VoxCPM/main/./assets/discord-logo.png",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
+      "branch": "main"
+    },
+    {
       "id": "shinyobjectz__raea",
       "repo": "shinyobjectz/raea",
       "url": "https://github.com/shinyobjectz/raea",
       "readme_url": "https://github.com/shinyobjectz/raea/blob/main/README.md",
-      "rank": 12,
+      "rank": 11,
       "gain": "+2,488",
       "source_date": "2027-01-01",
       "language": "TypeScript",
-      "stars": "9.9k",
-      "forks": 704,
+      "stars": "10.0k",
+      "forks": 712,
       "readme_excerpt": "Install ·\n\nWebsite ·\n\nGuide ·\n\nBenchmark ·\n\nReleases\n\nRender Anything makes videos, ads, motion graphics and games on your own computer. Your AI agent does the editing, and you say what to change. The engine and its command are called raea.\n\nThe picture above is a film it drew: 180 frames in 0.8 seconds, from one file of code.\n\nGet it\n\nMac (Apple silicon) and Linux (x8664):\n\nWindows 10 and 11, in PowerShell:\n\nIt's free and needs no account. Claude Code, Codex and other agents that can run a command learn how to use it from the skill that comes with it. Then ask for something:\n\nCut these clips into a 15-second ad with captions. Try three openings, in 9:16 and 1:1.\n\nLinux uses the system's FFmpeg, and its sound for music: sudo apt install ffmpeg libasound2t64 libpipewire-0.3-0. Used raea before? See what changed.\n\nEvery version, in one place\n\nraea serve opens your work in the browser.\n\n• Cut by the words. raea hears who says what. Your agent picks lines, not timecodes, and captions follow when the cut changes.\n\n• One cut, every version. Openings, offers, lengths and sizes share it, so one change reaches them all.\n\n• Comment on the picture. Pause, point and write.",
       "tagline": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
       "details": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
@@ -469,39 +422,99 @@
       "branch": "main"
     },
     {
-      "id": "google__or-tools",
-      "repo": "google/or-tools",
-      "url": "https://github.com/google/or-tools",
-      "readme_url": "https://github.com/google/or-tools/blob/main/README.md",
-      "rank": 13,
-      "gain": "+2,299",
-      "source_date": "2027-01-01",
-      "language": "C++",
-      "stars": "17.1k",
-      "forks": 2823,
-      "readme_excerpt": "OR-Tools - Google Optimization Tools\n\nGoogle's software suite for combinatorial optimization.\n\nTable of Contents\n\nAbout OR-Tools\n\nCodemap\n\nInstallation\n\nQuick Start\n\nDocumentation\n\nContributing\n\nLicense\n\nAbout OR-Tools\n\nGoogle Optimization Tools (a.k.a., OR-Tools) is an open-source, fast and\n\nportable software suite for solving combinatorial optimization problems.\n\nThe suite contains:\n\nTwo constraint programming solver (CP and CP-SAT).\n\nTwo linear programming solvers (Glop and PDLP).\n\nWrappers around commercial and other open source solvers, including mixed\n\ninteger solvers (MPSolver and MathOpt).\n\nBin packing, set covering, and knapsack algorithms.\n\nAlgorithms for the Traveling Salesman Problem and Vehicle Routing Problem;\n\nGraph algorithms (shortest paths, min cost flow, max flow, linear sum\n\nassignment).\n\nWe wrote OR-Tools in C++, but provide wrappers in Python, C#, and Java.\n\nCodemap\n\nThis software suite is composed of the following components:\n\nCMakeLists.txt Top-level for\n\nCMake based build.\n\ncmake Subsidiary CMake files, CI and build system documentation.\n\nMODULE.bazel Top-level for\n\nBazel based build.\n\nbazel Subsidiary Bazel files, CI and build system documentation.\n",
-      "tagline": "Google's Operations Research tools:",
-      "details": "Google's Operations Research tools:",
-      "category": "未分类",
-      "needs_curation": false,
-      "branch": "main"
-    },
-    {
       "id": "Gamer92000__echo-dot-assist",
       "repo": "Gamer92000/echo-dot-assist",
       "url": "https://github.com/Gamer92000/echo-dot-assist",
       "readme_url": "https://github.com/Gamer92000/echo-dot-assist/blob/main/README.md",
-      "rank": 14,
+      "rank": 12,
       "gain": "+1,532",
       "source_date": "2027-01-01",
       "language": "C",
       "stars": "4.9k",
-      "forks": 431,
+      "forks": 433,
       "readme_excerpt": "echo-dot-assist\n\nTurn an old Amazon Echo into a Home Assistant voice satellite that never talks to Amazon.\n\nThe Echo keeps what it is good at: Amazon's microphone processing and wake word engine, so it still hears you across\n\nthe room and over its own music. Only Alexa goes. In its place runs hassmic, a small daemon that Home Assistant finds\n\nas an ESPHome device, with no YAML and no add-on.\n\n[!CAUTION]\n\nVibecoded, unaudited, your risk. Code, notes and docs were written by an AI (Claude) in conversation with the\n\nauthor, and tried on one Echo of each model. The install unlocks the bootloader and writes the system partition: it\n\ncan brick the Echo. A mistake in the firewall or the updates could leave it online or open on your network. Read\n\nwhat you run. No warranty, no support.\n\nSupported Echos\n\n| | Echo | Model | Codename | Way in |\n\n| ✅ | Echo Dot 3rd gen (2018) | D9N29T | donut | open the case, wires on test pads |\n\n| ✅ | Echo Dot 2nd gen (2016) | RS03QR | biscuit | micro-USB, no soldering |\n\n| ✅ | Echo 2nd gen (2017) | XC56PY | radar | open the case, solder USB to the amplifier board |\n",
       "tagline": "Turn Amazon Echos into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. No cloud.",
       "details": "Turn Amazon Echos into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. No cloud.",
       "category": "其他",
       "needs_curation": false,
+      "branch": "main"
+    },
+    {
+      "id": "NVIDIA__warp",
+      "repo": "NVIDIA/warp",
+      "url": "https://github.com/NVIDIA/warp",
+      "readme_url": "https://github.com/NVIDIA/warp/blob/main/README.md",
+      "rank": 13,
+      "gain": "+1,529",
+      "source_date": "2027-01-01",
+      "language": "Python",
+      "stars": "9.0k",
+      "forks": 891,
+      "readme_excerpt": "NVIDIA Warp\n\nDocumentation | [Changelog\n\nWarp is a Python framework for GPU-accelerated simulation, robotics, and machine learning. Warp takes\n\nregular Python functions and JIT compiles them to efficient kernel code that can run on the CPU or GPU.\n\nWarp comes with a rich set of primitives for physics simulation, robotics, geometry processing,\n\nand more. Warp kernels are differentiable and can be used as part of machine-learning pipelines\n\nwith frameworks such as PyTorch, JAX and Paddle.\n\nA selection of physical simulations computed with Warp\n\nQuick Start\n\nSimulate one million particles under gravitational attraction, in 20 lines:\n\nInstalling\n\nWarp requires Python 3.11 or newer. We publish warp-lang wheels on PyPI for Windows (x86-64 and experimental Arm64), Linux (x86-64 and AArch64), and macOS (Apple Silicon). The Windows and Linux wheels support CPU execution and CUDA acceleration. The macOS wheels support CPU execution but not Metal acceleration.\n\nPyPI and nightly wheels for Linux and Windows use CUDA Toolkit 13.4. They require an NVIDIA R580-series or newer driver and a Turing (sm75) or newer GPU for CUDA acceleration.",
+      "tagline": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "category": "未分类",
+      "features": [],
+      "use_cases": [],
+      "highlights": [],
+      "how_to_use": [],
+      "details": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+      "images": [
+        {
+          "url": "https://github.com/NVIDIA/warp/raw/main/docs/img/header.jpg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://media.githubusercontent.com/media/NVIDIA/warp/refs/heads/main/docs/img/examples/core_dem.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://media.githubusercontent.com/media/NVIDIA/warp/refs/heads/main/docs/img/examples/core_fluid.png",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://media.githubusercontent.com/media/NVIDIA/warp/refs/heads/main/docs/img/examples/core_graph_capture.png",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
+      "branch": "main"
+    },
+    {
+      "id": "bytedance__deer-flow",
+      "repo": "bytedance/deer-flow",
+      "url": "https://github.com/bytedance/deer-flow",
+      "readme_url": "https://github.com/bytedance/deer-flow/blob/main/README_zh.md",
+      "rank": 14,
+      "gain": "+1,368",
+      "source_date": "2027-01-01",
+      "language": "Python",
+      "stars": "88.5k",
+      "forks": 12679,
+      "readme_excerpt": "🦌 DeerFlow - 2.0\n\n2026 年 2 月 28 日，DeerFlow 2 发布后登上 GitHub Trending 第 1 名。非常感谢社区的支持，这是大家一起做到的。\n\nDeerFlow（Deep Exploration and Efficient Research Flow）是一个开源的 super agent harness。它把 sub-agents、memory 和 sandbox 组织在一起，再配合可扩展的 skills，让 agent 可以完成几乎任何事情。\n\n[!NOTE]\n\nDeerFlow 2.0 是一次彻底重写。 它和 v1 没有共用代码。如果你要找的是最初的 Deep Research 框架，可以前往 1.x 分支。那里仍然欢迎贡献；当前的主要开发已经转向 2.0。\n\n官网\n\n想了解更多，或者直接看真实演示，可以访问[官网\n\n首页精选案例已配置为免登录白名单只读演示。\n\n姐妹项目\n\n• LLM Space - 认识 DeerFlow 背后的秘密武器——一款桌面工具，用于原型化 agent 想法、检查 harness 的每个步骤、回放失败用例并基准测试性能。\n\nBytePlus Agent Plan 与火山引擎方舟 Coding Plan\n\n• BytePlus Agent Plan（个人版 & 企业版）：一把 API Key 打通 DeerFlow 全链路——旗舰对话模型（dola-seed-2.1-turbo、deepseek-v4-pro、deepseek-v4.1-flash）、Seedream 5.0/5.5 生图与 PPT 视觉生成（image-generation / ppt-generation），以及 Seedance 2.5 原生音画同步视频生成（video-generation，Large / Max / 企业共享包可用），统一以透明的 AFP（Agent Fuel Points）计量。\n\n• 了解 BytePlus Agent Plan · 控制台 · 个人版文档 · [企业版文档\n\n• [中国大陆地区的开发者请点击这里（火山引擎 Coding Plan）\n\nInfoQuest\n\nInfoQuest 的 reader、网页搜索与图片搜索采用 30 秒 HTTP 连接/读取非活动超时。抓取配置中的 timeout 和 navigationtimeout 仍为独立的服务端参数，不控制本地 HTTP 超时。\n\nDeerFlow 新近集成了 BytePlus 自研的智能搜索与抓取工具集——[InfoQuest（支持免费在线体验）\n\n目录\n\n• 🦌 DeerFlow - 2.0\n\n• 官网\n\n• 姐妹项目\n\n• BytePlus Agent Plan 与火山引擎方舟 Coding Plan\n",
+      "tagline": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "category": "未分类",
+      "features": [],
+      "use_cases": [],
+      "highlights": [],
+      "how_to_use": [],
+      "details": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+      "images": [
+        {
+          "url": "https://raw.githubusercontent.com/bytedance/deer-flow/main/docs/tui/tui-preview.svg",
+          "alt": "",
+          "caption": ""
+        },
+        {
+          "url": "https://sf16-sg.tiktokcdn.com/obj/eden-sg/hubseh7bsbps/20251208-160108.png",
+          "alt": "",
+          "caption": ""
+        }
+      ],
+      "needs_curation": true,
       "branch": "main"
     }
   ]
