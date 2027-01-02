@@ -1,6 +1,13 @@
 {
   "snapshots": [
     {
+      "date": "2027-01-02",
+      "period": "weekly",
+      "count": 14,
+      "top": "BitterSecurity/Decepticon",
+      "generated_at": "2027-01-02 15:25"
+    },
+    {
       "date": "2027-01-01",
       "period": "weekly",
       "count": 14,
